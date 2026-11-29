@@ -2,15 +2,22 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.7.5",
+      "version": "0.7.6",
       "date": "2026-11-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.7.5",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.7.6",
+      "notes": "- Ajout de **MCP-NET** (analyse réseau audiovisuel) au catalogue.\n- Nouveau bouton **Notes de version** à côté du manuel : l'historique des changements de chaque app.\n- La publication envoie les notes de la version (CHANGELOG.md du projet) dans la Release GitHub et dans le manifeste.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.5/MCP-Launcher-0.7.5-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.5/MCP-Launcher-0.7.5-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.5/MCP-Launcher-0.7.5-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.6/MCP-Launcher-0.7.6-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.6/MCP-Launcher-0.7.6-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.6/MCP-Launcher-0.7.6-x64.exe"
       },
       "history": [
+        {
+          "version": "0.7.6",
+          "date": "2026-11-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.7.6",
+          "notes": "- Ajout de **MCP-NET** (analyse réseau audiovisuel) au catalogue.\n- Nouveau bouton **Notes de version** à côté du manuel : l'historique des changements de chaque app.\n- La publication envoie les notes de la version (CHANGELOG.md du projet) dans la Release GitHub et dans le manifeste."
+        },
         {
           "version": "0.7.5",
           "date": "2026-11-29",
@@ -371,5 +378,5 @@
       ]
     }
   },
-  "updated": "2026-11-29T22:45:56.104Z"
+  "updated": "2026-11-29T23:24:25.606Z"
 }
