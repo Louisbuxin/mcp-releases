@@ -2,16 +2,22 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.7.6",
-      "date": "2026-11-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.7.6",
-      "notes": "- Ajout de **MCP-NET** (analyse réseau audiovisuel) au catalogue.\n- Nouveau bouton **Notes de version** à côté du manuel : l'historique des changements de chaque app.\n- La publication envoie les notes de la version (CHANGELOG.md du projet) dans la Release GitHub et dans le manifeste.",
+      "version": "0.7.7",
+      "date": "2026-12-12",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.7.7",
+      "notes": "- MCP-CAM-SCOPE : bouton **Windows** en mode développeur (installeur Windows construit depuis le Mac).",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.6/MCP-Launcher-0.7.6-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.6/MCP-Launcher-0.7.6-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.6/MCP-Launcher-0.7.6-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.7/MCP-Launcher-0.7.7-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.7/MCP-Launcher-0.7.7-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.7/MCP-Launcher-0.7.7-x64.exe"
       },
       "history": [
+        {
+          "version": "0.7.7",
+          "date": "2026-12-12",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.7.7",
+          "notes": "- MCP-CAM-SCOPE : bouton **Windows** en mode développeur (installeur Windows construit depuis le Mac)."
+        },
         {
           "version": "0.7.6",
           "date": "2026-11-29",
@@ -408,5 +414,5 @@
       ]
     }
   },
-  "updated": "2026-12-12T23:48:10.714Z"
+  "updated": "2026-12-12T23:49:43.208Z"
 }
