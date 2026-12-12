@@ -118,24 +118,32 @@
     },
     "scope": {
       "name": "MCP-CAM-SCOPE",
-      "version": "0.1.0",
-      "date": "2026-11-25",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.1.0",
+      "version": "0.2.0",
+      "date": "2026-12-12",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.2.0",
+      "notes": "- Version Windows (installeur x64) : entrées NDI (runtime NDI Tools / NDI Runtime) et capture système (cartes HDMI / SDI vues comme caméras).\n- Appairage de la saturation et de la teinte.\n- Libellés R, G, B plus gros dans tous les scopes ; lettres du vectorscope jamais couvertes.\n- Double diamant : anneau de couleur continu, lettres à l'extérieur.\n- Messages d'erreur des entrées affichés en entier.\n- macOS : demande d'autorisation « Réseau local » propre à MCP-CAM-SCOPE (flux NDI distants, vMix…).",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.1.0/MCP-CAM-SCOPE-0.1.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.1.0/MCP-CAM-SCOPE-0.1.0.dmg"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-0.2.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-0.2.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-0.2.0-x64.exe"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.1.0/MCP-CAM-SCOPE-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.1.0/MCP-CAM-SCOPE-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.1.0/MCP-CAM-SCOPE-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.1.0/MCP-CAM-SCOPE-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-Manual-EN.pdf"
         }
       },
       "history": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-12",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.2.0",
+          "notes": "- Version Windows (installeur x64) : entrées NDI (runtime NDI Tools / NDI Runtime) et capture système (cartes HDMI / SDI vues comme caméras).\n- Appairage de la saturation et de la teinte.\n- Libellés R, G, B plus gros dans tous les scopes ; lettres du vectorscope jamais couvertes.\n- Double diamant : anneau de couleur continu, lettres à l'extérieur.\n- Messages d'erreur des entrées affichés en entier.\n- macOS : demande d'autorisation « Réseau local » propre à MCP-CAM-SCOPE (flux NDI distants, vMix…)."
+        },
         {
           "version": "0.1.0",
           "date": "2026-11-25",
@@ -395,5 +403,5 @@
       ]
     }
   },
-  "updated": "2026-12-12T23:47:33.305Z"
+  "updated": "2026-12-12T23:47:48.733Z"
 }
