@@ -442,7 +442,27 @@
           "notes": "- Catalogue de 553 enceintes : d&b, Meyer Sound, NEXO, CODA Audio, Adamson, RCF, Yamaha, QSC, L-Acoustics. Recherche par marque et par type.\n- Accroche : cadres des fabricants, 1 point, 2 points ou posé au sol ; poids total et charge par moteur ; à un point, l'angle suit le trou choisi.\n- Grappes mixtes : plusieurs modèles dans la même accroche (Kara sous K1, S10 sous E15…), pièces de liaison comprises.\n- Ouverture réglable par boîte : volets, coupleurs, pavillons tournés, y compris asymétriques.\n- Sub arrays : ligne, gauche / droite, arc électronique ou physique, pile cardioïde, gradient, end-fire, colonne accrochée.\n- Rendu : niveaux interpolés et courbes d'égal niveau au lieu de carrés, bords exacts des zones, grille jusqu'à 60 000 points.\n- Rapport : composition, angles, cadre et charges de chaque accroche."
         }
       ]
+    },
+    "matrix": {
+      "name": "MCP-MATRIX",
+      "version": "0.1.1",
+      "date": "2026-12-15",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.1.1",
+      "notes": "- Première version installable (Mac et Windows) : ports, touches des postes, party lines, groupes, préférences, écoutes forcées, Global Advanced, attachements et labels d'une Clear-Com Matrix Plus 3.\n- Ouvre et enregistre les fichiers .cfg de PGM-WIN.\n- **Lire la matrice** et **Comparer** : même protocole que PGM-WIN, sans rien modifier dans la matrice.\n- Sauvegarde automatique de la matrice avant le premier envoi (dossier Documents/MCP-MATRIX).\n- Émulateur de matrice intégré et journal série exportable.\n- Pas encore essayé sur une vraie matrice.",
+      "assets": {
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.1.1/MCP-MATRIX-0.1.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.1.1/MCP-MATRIX-0.1.1-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.1.1/MCP-MATRIX-Setup-0.1.1-x64.exe"
+      },
+      "history": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-15",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.1.1",
+          "notes": "- Première version installable (Mac et Windows) : ports, touches des postes, party lines, groupes, préférences, écoutes forcées, Global Advanced, attachements et labels d'une Clear-Com Matrix Plus 3.\n- Ouvre et enregistre les fichiers .cfg de PGM-WIN.\n- **Lire la matrice** et **Comparer** : même protocole que PGM-WIN, sans rien modifier dans la matrice.\n- Sauvegarde automatique de la matrice avant le premier envoi (dossier Documents/MCP-MATRIX).\n- Émulateur de matrice intégré et journal série exportable.\n- Pas encore essayé sur une vraie matrice."
+        }
+      ]
     }
   },
-  "updated": "2026-12-15T22:32:25.070Z"
+  "updated": "2026-12-15T22:33:16.547Z"
 }
