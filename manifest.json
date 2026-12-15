@@ -424,7 +424,25 @@
           "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.1.2"
         }
       ]
+    },
+    "pa-design": {
+      "name": "MCP PA Design",
+      "version": "0.2.0",
+      "date": "2026-12-15",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.2.0",
+      "notes": "- Catalogue de 553 enceintes : d&b, Meyer Sound, NEXO, CODA Audio, Adamson, RCF, Yamaha, QSC, L-Acoustics. Recherche par marque et par type.\n- Accroche : cadres des fabricants, 1 point, 2 points ou posé au sol ; poids total et charge par moteur ; à un point, l'angle suit le trou choisi.\n- Grappes mixtes : plusieurs modèles dans la même accroche (Kara sous K1, S10 sous E15…), pièces de liaison comprises.\n- Ouverture réglable par boîte : volets, coupleurs, pavillons tournés, y compris asymétriques.\n- Sub arrays : ligne, gauche / droite, arc électronique ou physique, pile cardioïde, gradient, end-fire, colonne accrochée.\n- Rendu : niveaux interpolés et courbes d'égal niveau au lieu de carrés, bords exacts des zones, grille jusqu'à 60 000 points.\n- Rapport : composition, angles, cadre et charges de chaque accroche.",
+      "assets": {
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.2.0/MCP-PA-Design-0.2.0-arm64.dmg"
+      },
+      "history": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-15",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.2.0",
+          "notes": "- Catalogue de 553 enceintes : d&b, Meyer Sound, NEXO, CODA Audio, Adamson, RCF, Yamaha, QSC, L-Acoustics. Recherche par marque et par type.\n- Accroche : cadres des fabricants, 1 point, 2 points ou posé au sol ; poids total et charge par moteur ; à un point, l'angle suit le trou choisi.\n- Grappes mixtes : plusieurs modèles dans la même accroche (Kara sous K1, S10 sous E15…), pièces de liaison comprises.\n- Ouverture réglable par boîte : volets, coupleurs, pavillons tournés, y compris asymétriques.\n- Sub arrays : ligne, gauche / droite, arc électronique ou physique, pile cardioïde, gradient, end-fire, colonne accrochée.\n- Rendu : niveaux interpolés et courbes d'égal niveau au lieu de carrés, bords exacts des zones, grille jusqu'à 60 000 points.\n- Rapport : composition, angles, cadre et charges de chaque accroche."
+        }
+      ]
     }
   },
-  "updated": "2026-12-15T21:18:19.137Z"
+  "updated": "2026-12-15T22:32:25.070Z"
 }
