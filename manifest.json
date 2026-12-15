@@ -2,16 +2,21 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.7.7",
-      "date": "2026-12-12",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.7.7",
-      "notes": "- MCP-CAM-SCOPE : bouton **Windows** en mode développeur (installeur Windows construit depuis le Mac).",
+      "version": "0.7.9",
+      "date": "2026-12-15",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.7.9",
+      "notes": "- Ajout de **MCP PA Design** (études de sonorisation) au catalogue.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.7/MCP-Launcher-0.7.7-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.7/MCP-Launcher-0.7.7-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.7/MCP-Launcher-0.7.7-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.9/MCP-Launcher-0.7.9-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.7.9/MCP-Launcher-0.7.9-x64.dmg"
       },
       "history": [
+        {
+          "version": "0.7.9",
+          "date": "2026-12-15",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.7.9",
+          "notes": "- Ajout de **MCP PA Design** (études de sonorisation) au catalogue."
+        },
         {
           "version": "0.7.7",
           "date": "2026-12-12",
@@ -414,5 +419,5 @@
       ]
     }
   },
-  "updated": "2026-12-12T23:49:43.208Z"
+  "updated": "2026-12-15T20:49:00.037Z"
 }
