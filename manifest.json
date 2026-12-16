@@ -432,15 +432,21 @@
     },
     "pa-design": {
       "name": "MCP PA Design",
-      "version": "0.3.1",
+      "version": "0.6.2",
       "date": "2026-12-16",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.3.1",
-      "notes": "- Pied : en pieds et livres, le curseur de hauteur ne saute plus au maximum. L'enceinte suit le curseur pendant le réglage.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.6.2",
+      "notes": "- Grappe sur un seul point : le site ne se règle plus à la main (champ, anneau de rotation, coupe). Il découle du trou du moteur et du centre de gravité.\n- Calage automatique à un point : garde le trou choisi et cherche les angles avec l'inclinaison réelle.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.3.1/MCP-PA-Design-0.3.1-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.3.1/MCP-PA-Design-Setup-0.3.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.6.2/MCP-PA-Design-0.6.2-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.6.2/MCP-PA-Design-Setup-0.6.2-x64.exe"
       },
       "history": [
+        {
+          "version": "0.6.2",
+          "date": "2026-12-16",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.6.2",
+          "notes": "- Grappe sur un seul point : le site ne se règle plus à la main (champ, anneau de rotation, coupe). Il découle du trou du moteur et du centre de gravité.\n- Calage automatique à un point : garde le trou choisi et cherche les angles avec l'inclinaison réelle."
+        },
         {
           "version": "0.3.1",
           "date": "2026-12-16",
@@ -476,5 +482,5 @@
       ]
     }
   },
-  "updated": "2026-12-16T01:31:03.196Z"
+  "updated": "2026-12-16T02:54:36.170Z"
 }
