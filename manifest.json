@@ -385,17 +385,22 @@
     },
     "led": {
       "name": "MCP-LED",
-      "version": "0.1.4",
-      "date": "2026-11-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.1.4",
+      "version": "0.1.5",
+      "date": "2026-12-16",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.1.5",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.1.4/MCP-LED-0.1.4-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.1.4/MCP-LED-Setup-0.1.4-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.1.5/MCP-LED-0.1.5-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.1.5/MCP-LED-Setup-0.1.5-x64.exe"
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.1.4/monochrome-mcp-led-0.1.0.tgz"
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.1.5/monochrome-mcp-led-0.1.0.tgz"
       },
       "history": [
+        {
+          "version": "0.1.5",
+          "date": "2026-12-16",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.1.5"
+        },
         {
           "version": "0.1.4",
           "date": "2026-11-29",
@@ -464,5 +469,5 @@
       ]
     }
   },
-  "updated": "2026-12-15T22:33:16.547Z"
+  "updated": "2026-12-16T01:09:07.668Z"
 }
