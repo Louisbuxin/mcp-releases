@@ -432,15 +432,21 @@
     },
     "pa-design": {
       "name": "MCP PA Design",
-      "version": "0.8.0",
+      "version": "0.9.2",
       "date": "2026-12-16",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.8.0",
-      "notes": "- Fiche d'accroche par grappe, en option dans la page Rapport (le rapport complet ne change pas) : trous à utiliser, charges, hauteurs, angles et poids, une page par grappe, export PDF.\n- Graphique selon la distance : pentes de référence 0, −3 et −6 dB par doublement, en option. Un clic sur une courbe choisit le point par lequel elles passent. Reprises dans le rapport.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.9.2",
+      "notes": "- Diffusion latérale dans le grave : calculée d'après les haut-parleurs de chaque boîte. La 0.9.0 et la 0.9.1 resserraient trop le grave des boîtes à un seul haut-parleur de grave (NEXO GEO M et GEO S, L-Acoustics A10 et A15).\n- Moteur comparé à NEXO NS-1 4.1.8 sur 5 GEO M1210, dans l'axe et sur les côtés.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.8.0/MCP-PA-Design-0.8.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.8.0/MCP-PA-Design-Setup-0.8.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.2/MCP-PA-Design-0.9.2-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.2/MCP-PA-Design-Setup-0.9.2-x64.exe"
       },
       "history": [
+        {
+          "version": "0.9.2",
+          "date": "2026-12-16",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.9.2",
+          "notes": "- Diffusion latérale dans le grave : calculée d'après les haut-parleurs de chaque boîte. La 0.9.0 et la 0.9.1 resserraient trop le grave des boîtes à un seul haut-parleur de grave (NEXO GEO M et GEO S, L-Acoustics A10 et A15).\n- Moteur comparé à NEXO NS-1 4.1.8 sur 5 GEO M1210, dans l'axe et sur les côtés."
+        },
         {
           "version": "0.8.0",
           "date": "2026-12-16",
@@ -488,5 +494,5 @@
       ]
     }
   },
-  "updated": "2026-12-16T03:20:26.593Z"
+  "updated": "2026-12-16T17:08:09.415Z"
 }
