@@ -415,14 +415,19 @@
     },
     "net": {
       "name": "MCP-NET",
-      "version": "0.1.2",
-      "date": "2026-11-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.1.2",
+      "version": "0.1.5",
+      "date": "2026-12-18",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.1.5",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.1.2/MCP-NET-0.1.2-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.1.2/MCP-NET-Setup-0.1.2-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.1.5/MCP-NET-0.1.5-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.1.5/MCP-NET-Setup-0.1.5-x64.exe"
       },
       "history": [
+        {
+          "version": "0.1.5",
+          "date": "2026-12-18",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.1.5"
+        },
         {
           "version": "0.1.2",
           "date": "2026-11-29",
@@ -500,5 +505,5 @@
       ]
     }
   },
-  "updated": "2026-12-18T17:26:39.864Z"
+  "updated": "2026-12-18T21:05:44.436Z"
 }
