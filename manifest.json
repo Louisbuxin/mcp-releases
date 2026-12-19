@@ -437,15 +437,21 @@
     },
     "pa-design": {
       "name": "MCP PA Design",
-      "version": "0.9.6",
-      "date": "2026-12-18",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.9.6",
-      "notes": "- Import DWG / DXF : l'échelle est vérifiée sur les cotes du plan (84', 26'-4\", 12,5 m…). Elles priment sur l'unité déclarée, souvent fausse dans les plans nord-américains. Sans cotes, un plan en pieds-pouces passe en pouces quand l'unité déclarée donnerait une salle invraisemblable.\n- Import DWG / DXF : le plan est toujours centré sur l'origine, sans se laisser décaler par un cartouche ou un trait perdu loin de la salle.\n- Modèle importé : option « Monter des murs depuis les lignes », avec la hauteur, sur les calques cochés. Les murs comptent comme obstacles.",
+      "version": "0.9.8",
+      "date": "2026-12-19",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.9.8",
+      "notes": "- Plans de coupe : position (X, Y, Z) et orientation libres (azimut, site, roulis), avec la poignée Déplacer / Tourner de la vue comme un solide. Orientations rapides horizontale / verticale. Les anciens plans sont convertis à l'ouverture.\n- Courbe de phase : chaque groupe a sa propre courbe (référence, groupe comparé et les autres), avec le retard d'arrivée de la référence retiré. L'écart entre les deux groupes reste en pointillé, et la fréquence de raccord est marquée.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.6/MCP-PA-Design-0.9.6-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.6/MCP-PA-Design-Setup-0.9.6-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.8/MCP-PA-Design-0.9.8-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.8/MCP-PA-Design-Setup-0.9.8-x64.exe"
       },
       "history": [
+        {
+          "version": "0.9.8",
+          "date": "2026-12-19",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.9.8",
+          "notes": "- Plans de coupe : position (X, Y, Z) et orientation libres (azimut, site, roulis), avec la poignée Déplacer / Tourner de la vue comme un solide. Orientations rapides horizontale / verticale. Les anciens plans sont convertis à l'ouverture.\n- Courbe de phase : chaque groupe a sa propre courbe (référence, groupe comparé et les autres), avec le retard d'arrivée de la référence retiré. L'écart entre les deux groupes reste en pointillé, et la fréquence de raccord est marquée."
+        },
         {
           "version": "0.9.6",
           "date": "2026-12-18",
@@ -505,5 +511,5 @@
       ]
     }
   },
-  "updated": "2026-12-18T21:05:44.436Z"
+  "updated": "2026-12-19T15:39:19.105Z"
 }
