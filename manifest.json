@@ -2,16 +2,21 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.8.0",
-      "date": "2026-12-15",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.8.0",
-      "notes": "- Les apps sont rangées dans trois dossiers, **Vidéo**, **Network** et **Son**, à ouvrir ou fermer d'un clic. Le choix est mémorisé.\n- Un dossier fermé montre les icônes de ses apps, celles qui sont lancées et les mises à jour disponibles.",
+      "version": "0.8.1",
+      "date": "2026-12-21",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.8.1",
+      "notes": "- Mode développeur : bouton **Mettre à jour les sources** dans l'en-tête. Il récupère depuis GitHub le travail fait ailleurs (cloud) avant de construire et tester (`git pull --ff-only`, sans jamais écraser les modifications locales). Invisible sur les postes sans les sources.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.0/MCP-Launcher-0.8.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.0/MCP-Launcher-0.8.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.0/MCP-Launcher-0.8.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.1/MCP-Launcher-0.8.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.1/MCP-Launcher-0.8.1-x64.dmg"
       },
       "history": [
+        {
+          "version": "0.8.1",
+          "date": "2026-12-21",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.8.1",
+          "notes": "- Mode développeur : bouton **Mettre à jour les sources** dans l'en-tête. Il récupère depuis GitHub le travail fait ailleurs (cloud) avant de construire et tester (`git pull --ff-only`, sans jamais écraser les modifications locales). Invisible sur les postes sans les sources."
+        },
         {
           "version": "0.8.0",
           "date": "2026-12-15",
@@ -501,5 +506,5 @@
       ]
     }
   },
-  "updated": "2026-12-21T14:29:20.036689Z"
+  "updated": "2026-12-21T14:41:10.221Z"
 }
