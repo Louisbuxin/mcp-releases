@@ -2,15 +2,27 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.8.1",
+      "version": "0.8.2",
       "date": "2026-12-21",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.8.1",
-      "notes": "- Mode développeur : bouton **Mettre à jour les sources** dans l'en-tête. Il récupère depuis GitHub le travail fait ailleurs (cloud) avant de construire et tester (`git pull --ff-only`, sans jamais écraser les modifications locales). Invisible sur les postes sans les sources.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.8.2",
+      "notes": "- Mode développeur : bouton **Mac + Windows** qui construit les deux installeurs de la version, puis installe l'app sur ce Mac.\n- Publier avertit s'il manque l'installeur Windows (ou Mac) de la version ; « OK » publie quand même.\n- La ligne **Publiée** montre la version en ligne pour chaque système (« Mac 0.2.1 · Windows 0.2.1 »). Chaque publication note désormais ses systèmes dans l'historique du manifeste.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.1/MCP-Launcher-0.8.1-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.1/MCP-Launcher-0.8.1-x64.dmg"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.2/MCP-Launcher-0.8.2-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.2/MCP-Launcher-0.8.2-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.8.2/MCP-Launcher-0.8.2-x64.exe"
       },
       "history": [
+        {
+          "version": "0.8.2",
+          "date": "2026-12-21",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.8.2",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "notes": "- Mode développeur : bouton **Mac + Windows** qui construit les deux installeurs de la version, puis installe l'app sur ce Mac.\n- Publier avertit s'il manque l'installeur Windows (ou Mac) de la version ; « OK » publie quand même.\n- La ligne **Publiée** montre la version en ligne pour chaque système (« Mac 0.2.1 · Windows 0.2.1 »). Chaque publication note désormais ses systèmes dans l'historique du manifeste."
+        },
         {
           "version": "0.8.1",
           "date": "2026-12-21",
@@ -506,5 +518,5 @@
       ]
     }
   },
-  "updated": "2026-12-21T14:41:10.221Z"
+  "updated": "2026-12-21T18:20:29.073Z"
 }
