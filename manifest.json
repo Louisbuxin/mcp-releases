@@ -306,28 +306,40 @@
     },
     "prompt": {
       "name": "MCP-Prompt",
-      "version": "0.2.0",
-      "date": "2026-11-26",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.2.0",
+      "version": "0.2.1",
+      "date": "2026-12-24",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.2.1",
+      "notes": "- **Charte Monochrome Project** : l'interface de régie passe en noir et blanc, comme les autres apps MCP. Logo PROMPT en pastilles, titres Montserrat, texte Roboto (polices embarquées, sans Internet), onglets et boutons actifs blancs.\n- La couleur sert aux états : vert (lecture, source connectée), ambre (LEARN, activité), rouge (erreur, écran noir).\n- L'écran du prompter ne change pas : police et couleurs du texte restent celles réglées dans « Affichage & sorties ».",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.0/MCP-Prompt-0.2.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.0/MCP-Prompt-0.2.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.0/MCP-Prompt-0.2.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-0.2.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-0.2.1-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-0.2.1-x64.exe"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.0/MCP-Prompt-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.0/MCP-Prompt-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.0/MCP-Prompt-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.0/MCP-Prompt-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.0/monochrome-mcp-prompt-1.0.0.tgz"
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/monochrome-mcp-prompt-1.0.0.tgz"
       },
       "history": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-24",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.2.1",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "notes": "- **Charte Monochrome Project** : l'interface de régie passe en noir et blanc, comme les autres apps MCP. Logo PROMPT en pastilles, titres Montserrat, texte Roboto (polices embarquées, sans Internet), onglets et boutons actifs blancs.\n- La couleur sert aux états : vert (lecture, source connectée), ambre (LEARN, activité), rouge (erreur, écran noir).\n- L'écran du prompter ne change pas : police et couleurs du texte restent celles réglées dans « Affichage & sorties »."
+        },
         {
           "version": "0.2.0",
           "date": "2026-11-26",
@@ -527,5 +539,5 @@
       ]
     }
   },
-  "updated": "2026-12-24T14:20:45.124Z"
+  "updated": "2026-12-24T14:35:00.785Z"
 }
