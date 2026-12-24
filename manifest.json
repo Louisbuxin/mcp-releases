@@ -582,7 +582,35 @@
           "notes": "- Première version installable (Mac et Windows) : ports, touches des postes, party lines, groupes, préférences, écoutes forcées, Global Advanced, attachements et labels d'une Clear-Com Matrix Plus 3.\n- Ouvre et enregistre les fichiers .cfg de PGM-WIN.\n- **Lire la matrice** et **Comparer** : même protocole que PGM-WIN, sans rien modifier dans la matrice.\n- Sauvegarde automatique de la matrice avant le premier envoi (dossier Documents/MCP-MATRIX).\n- Émulateur de matrice intégré et journal série exportable.\n- Pas encore essayé sur une vraie matrice."
         }
       ]
+    },
+    "jingle": {
+      "name": "MCP-Jingle",
+      "version": "0.1.0",
+      "date": "2026-12-24",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.1.0",
+      "notes": "- Première version : lancer des jingles depuis des pages de pads, à la souris ou depuis un contrôleur, avec départ immédiat.\n- Lecture des formats courants (WAV, MP3, M4A, FLAC, OGG, Opus) ; les autres (WMA, AIFF, CAF, AC3, MOV…) sont convertis automatiquement.\n- Éditeur par jingle : points d'entrée et de sortie, fondus, gain, normalisation, égaliseur, compresseur, pré-écoute.\n- Sorties vers plusieurs cartes son ; un jingle peut partir vers une ou plusieurs sorties.\n- **Enregistrer une copie avec les sons** : le show et tous ses fichiers audio dans un seul dossier.\n- **Importer depuis un autre show** MCP-Jingle, jingle par jingle, avec leurs réglages.\n- LEARN clavier, MIDI, OSC, Stream Deck, Art-Net et sACN.\n- Module Companion.",
+      "assets": {
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/MCP-Jingle-0.1.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/MCP-Jingle-0.1.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/MCP-Jingle-Setup-0.1.0-x64.exe"
+      },
+      "companion": {
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/monochrome-mcp-jingle-1.0.0.tgz"
+      },
+      "history": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-24",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.1.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "notes": "- Première version : lancer des jingles depuis des pages de pads, à la souris ou depuis un contrôleur, avec départ immédiat.\n- Lecture des formats courants (WAV, MP3, M4A, FLAC, OGG, Opus) ; les autres (WMA, AIFF, CAF, AC3, MOV…) sont convertis automatiquement.\n- Éditeur par jingle : points d'entrée et de sortie, fondus, gain, normalisation, égaliseur, compresseur, pré-écoute.\n- Sorties vers plusieurs cartes son ; un jingle peut partir vers une ou plusieurs sorties.\n- **Enregistrer une copie avec les sons** : le show et tous ses fichiers audio dans un seul dossier.\n- **Importer depuis un autre show** MCP-Jingle, jingle par jingle, avec leurs réglages.\n- LEARN clavier, MIDI, OSC, Stream Deck, Art-Net et sACN.\n- Module Companion."
+        }
+      ]
     }
   },
-  "updated": "2026-12-24T17:40:51.402Z"
+  "updated": "2026-12-24T17:59:40.265Z"
 }
