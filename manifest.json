@@ -2,16 +2,27 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.10.0",
+      "version": "0.10.1",
       "date": "2026-12-24",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.10.0",
-      "notes": "- Mode développeur : barre **Déploiement** pour traiter toutes les apps d'un coup.\n- Indicateur **À construire** quand la version des sources n'a pas encore d'installeur, avec le système concerné (Mac, Windows), et compteur sur chaque dossier.\n- **Tout construire** : construit les versions en attente (Mac et Windows), l'une après l'autre, sans les installer.\n- **Tout publier** : publie toutes les versions construites qui ne sont pas encore en ligne.\n- **Construire + publier** : les deux à la suite. Une app dont la construction échoue n'est pas publiée, les autres continuent.\n- **Supprimer les anciennes versions** : met à la corbeille les anciens installeurs construits et téléchargés. La dernière version de chaque app est gardée.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.10.1",
+      "notes": "- Ajout de **MCP-Jingle** (lanceur de jingles) et de son module Companion au catalogue, dossier **Son**.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.0/MCP-Launcher-0.10.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.0/MCP-Launcher-0.10.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.0/MCP-Launcher-0.10.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.1/MCP-Launcher-0.10.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.1/MCP-Launcher-0.10.1-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.1/MCP-Launcher-0.10.1-x64.exe"
       },
       "history": [
+        {
+          "version": "0.10.1",
+          "date": "2026-12-24",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.10.1",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "notes": "- Ajout de **MCP-Jingle** (lanceur de jingles) et de son module Companion au catalogue, dossier **Son**."
+        },
         {
           "version": "0.10.0",
           "date": "2026-12-24",
@@ -573,5 +584,5 @@
       ]
     }
   },
-  "updated": "2026-12-24T15:04:14.349Z"
+  "updated": "2026-12-24T17:40:51.402Z"
 }
