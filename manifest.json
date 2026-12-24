@@ -423,7 +423,7 @@
     "net": {
       "name": "MCP-NET",
       "version": "0.2.5",
-      "date": "2026-12-21",
+      "date": "2026-12-24",
       "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.2.5",
       "assets": {
         "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.2.5/MCP-NET-0.2.5-arm64.dmg",
@@ -432,7 +432,7 @@
       "history": [
         {
           "version": "0.2.5",
-          "date": "2026-12-21",
+          "date": "2026-12-24",
           "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.2.5",
           "platforms": [
             "mac-arm64",
@@ -527,5 +527,5 @@
       ]
     }
   },
-  "updated": "2026-12-21T18:23:39.416Z"
+  "updated": "2026-12-24T14:20:45.124Z"
 }
