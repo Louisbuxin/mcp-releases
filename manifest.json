@@ -2,16 +2,27 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "date": "2026-12-24",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.9.0",
-      "notes": "- Mode développeur : indicateur **À publier** quand la dernière version construite n'est pas encore en ligne. La ligne **Construite** précise la version pour chaque système (« Mac 0.2.2 · Windows 0.2.2 »).\n- L'en-tête de chaque dossier compte ses apps à publier, même fermé.\n- Publier dans un dossier local relit aussitôt le manifeste.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.10.0",
+      "notes": "- Mode développeur : barre **Déploiement** pour traiter toutes les apps d'un coup.\n- Indicateur **À construire** quand la version des sources n'a pas encore d'installeur, avec le système concerné (Mac, Windows), et compteur sur chaque dossier.\n- **Tout construire** : construit les versions en attente (Mac et Windows), l'une après l'autre, sans les installer.\n- **Tout publier** : publie toutes les versions construites qui ne sont pas encore en ligne.\n- **Construire + publier** : les deux à la suite. Une app dont la construction échoue n'est pas publiée, les autres continuent.\n- **Supprimer les anciennes versions** : met à la corbeille les anciens installeurs construits et téléchargés. La dernière version de chaque app est gardée.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.9.0/MCP-Launcher-0.9.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.9.0/MCP-Launcher-0.9.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.9.0/MCP-Launcher-0.9.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.0/MCP-Launcher-0.10.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.0/MCP-Launcher-0.10.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.0/MCP-Launcher-0.10.0-x64.exe"
       },
       "history": [
+        {
+          "version": "0.10.0",
+          "date": "2026-12-24",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.10.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "notes": "- Mode développeur : barre **Déploiement** pour traiter toutes les apps d'un coup.\n- Indicateur **À construire** quand la version des sources n'a pas encore d'installeur, avec le système concerné (Mac, Windows), et compteur sur chaque dossier.\n- **Tout construire** : construit les versions en attente (Mac et Windows), l'une après l'autre, sans les installer.\n- **Tout publier** : publie toutes les versions construites qui ne sont pas encore en ligne.\n- **Construire + publier** : les deux à la suite. Une app dont la construction échoue n'est pas publiée, les autres continuent.\n- **Supprimer les anciennes versions** : met à la corbeille les anciens installeurs construits et téléchargés. La dernière version de chaque app est gardée."
+        },
         {
           "version": "0.9.0",
           "date": "2026-12-24",
@@ -562,5 +573,5 @@
       ]
     }
   },
-  "updated": "2026-12-24T14:50:03.726Z"
+  "updated": "2026-12-24T15:04:14.349Z"
 }
