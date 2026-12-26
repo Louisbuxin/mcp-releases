@@ -290,34 +290,55 @@
     },
     "proj": {
       "name": "MCP-Proj",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "date": "2026-12-26",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.3.1",
-      "notes": "- **Configuration protégée** : une copie de sauvegarde (`.bak`) est tenue à côté des réglages. Un fichier illisible est mis de côté, la copie est reprise et un message l'annonce au démarrage. Avant, l'app repartait des réglages par défaut sans rien dire.\n- **Pages web étrangères refusées** : un site ouvert sur un poste du réseau ne peut plus piloter l'app. L'interface, les tablettes, Companion et les scripts ne changent pas. Par un nom de domaine public (`regie.exemple.fr`), l'interface ne répond plus : utiliser l'adresse IP ou un nom local.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.4.0",
+      "notes": "- **Validation guidée** : bouton ◐ d'un projecteur › Maintenance › « Valider les commandes… ». MCP-Proj essaie une commande à la fois, relit la valeur sur le projecteur, demande si l'effet est visible, puis remet le réglage d'origine. Utilisable depuis une tablette, devant l'écran.\n- La réinitialisation usine n'est jamais essayée ; les commandes qui effacent des réglages ne le sont que si on les choisit.\n- **Rapport de validation** à enregistrer : résultats, remarques et échanges avec le projecteur, sans mot de passe, adresse ni numéro de série.\n- Les commandes essayées portent l'étiquette « validée » ou « ne marche pas » à la place de « à valider ».\n- **Corrigé** : la réinitialisation usine ne faisait rien dans l'app de bureau (la demande de confirmation ne s'ouvrait pas).\n- Étiquette « à valider » ajoutée aux commandes sans manuel constructeur : Digital Projection, coupure d'image Vivitek, reset usine Barco ASCII.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-0.3.1-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-0.3.1-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-0.3.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-0.4.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-0.4.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-0.4.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "282b594dc8e15cb287300b32812bf5523de068daf9abedac7df1a6fabc829df9",
-        "mac-x64": "938016b1557b0a128ccf692bf70418fcafefffbc27ffd773f300bbba5a92d748",
-        "win-x64": "2bc7c7d61c3273fc639bc2ca83b48fee47ba32efcc811487e2c2bea06dc6146e"
+        "mac-arm64": "743402da033b30097bd3bd54c17ece6ed11b2f06739fbfae6a3098f21739bc9d",
+        "mac-x64": "04b1393566d737043b29011111fa9fe8883d7b6996a58e626613e0df7bfd8da3",
+        "win-x64": "fed59aa55cc0a6c8d7d50a1480abd167fae9d12af58f049f5f2f14d0d109804e"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/monochrome-mcp-proj-1.0.0.tgz"
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/monochrome-mcp-proj-1.0.0.tgz"
       },
       "history": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-26",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.4.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-0.4.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-0.4.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.4.0/MCP-Proj-0.4.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "743402da033b30097bd3bd54c17ece6ed11b2f06739fbfae6a3098f21739bc9d",
+            "mac-x64": "04b1393566d737043b29011111fa9fe8883d7b6996a58e626613e0df7bfd8da3",
+            "win-x64": "fed59aa55cc0a6c8d7d50a1480abd167fae9d12af58f049f5f2f14d0d109804e"
+          },
+          "notes": "- **Validation guidée** : bouton ◐ d'un projecteur › Maintenance › « Valider les commandes… ». MCP-Proj essaie une commande à la fois, relit la valeur sur le projecteur, demande si l'effet est visible, puis remet le réglage d'origine. Utilisable depuis une tablette, devant l'écran.\n- La réinitialisation usine n'est jamais essayée ; les commandes qui effacent des réglages ne le sont que si on les choisit.\n- **Rapport de validation** à enregistrer : résultats, remarques et échanges avec le projecteur, sans mot de passe, adresse ni numéro de série.\n- Les commandes essayées portent l'étiquette « validée » ou « ne marche pas » à la place de « à valider ».\n- **Corrigé** : la réinitialisation usine ne faisait rien dans l'app de bureau (la demande de confirmation ne s'ouvrait pas).\n- Étiquette « à valider » ajoutée aux commandes sans manuel constructeur : Digital Projection, coupure d'image Vivitek, reset usine Barco ASCII."
+        },
         {
           "version": "0.3.1",
           "date": "2026-12-26",
@@ -748,5 +769,5 @@
       ]
     }
   },
-  "updated": "2026-12-26T22:56:40.149Z"
+  "updated": "2026-12-26T23:02:15.838Z"
 }
