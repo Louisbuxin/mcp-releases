@@ -161,32 +161,64 @@
     },
     "cam": {
       "name": "MCP-Cam",
-      "version": "0.2.1",
-      "date": "2026-12-21",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.2.1",
+      "version": "0.3.0",
+      "date": "2026-12-26",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.3.0",
+      "notes": "- **Scènes globales** : le bouton « Scènes » (pages RCP, Multiview et Tactile) enregistre les réglages d'image de toutes les caméras et les rappelle d'un coup. On choisit les réglages et les caméras à garder ; un compte rendu indique ce qui a été appliqué sur chaque caméra.\n  - Jamais le tally, REC, les positions, l'AWB / ABB ni l'alimentation.\n  - Par défaut, une caméra à l'antenne (tally PGM) n'est pas touchée ; une case permet de l'inclure.\n  - Une caméra dont le protocole a changé depuis l'enregistrement est laissée telle quelle.\n  - Rappel par clavier, MIDI, DMX, OSC ou Phidget (scènes 1 à 16, mode MAP compris), par Companion (module 1.1.0) et par l'API REST.\n- **Copier les réglages** : le groupe « Autres » ne recopie plus l'alimentation (Power) d'une caméra PTZ sur les autres.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-0.2.1-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-0.2.1-x64.exe",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-0.2.1.dmg"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-0.3.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-0.3.0-x64.exe",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-0.3.0.dmg"
+      },
+      "sha256": {
+        "mac-arm64": "04bf3a81058d1813df2f2518b21ef79e145c64c259c0ebe59d8867bb4e661611",
+        "win-x64": "1c1f7edf116f06db86ab2d43115887a49ac82d1d19cb2e6ad3a0c3edbd94e9cf",
+        "mac-x64": "98c3a0a06dd7822e74837922cbcffedf1215d2c78c51bfbe35e3ac7229b9f144"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/monochrome-mcp-cam-1.0.0.tgz"
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/monochrome-mcp-cam-1.0.0.tgz"
       },
       "history": [
         {
+          "version": "0.3.0",
+          "date": "2026-12-26",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.3.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64",
+            "mac-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-0.3.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-0.3.0-x64.exe",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-0.3.0.dmg"
+          },
+          "sha256": {
+            "mac-arm64": "04bf3a81058d1813df2f2518b21ef79e145c64c259c0ebe59d8867bb4e661611",
+            "win-x64": "1c1f7edf116f06db86ab2d43115887a49ac82d1d19cb2e6ad3a0c3edbd94e9cf",
+            "mac-x64": "98c3a0a06dd7822e74837922cbcffedf1215d2c78c51bfbe35e3ac7229b9f144"
+          },
+          "notes": "- **Scènes globales** : le bouton « Scènes » (pages RCP, Multiview et Tactile) enregistre les réglages d'image de toutes les caméras et les rappelle d'un coup. On choisit les réglages et les caméras à garder ; un compte rendu indique ce qui a été appliqué sur chaque caméra.\n  - Jamais le tally, REC, les positions, l'AWB / ABB ni l'alimentation.\n  - Par défaut, une caméra à l'antenne (tally PGM) n'est pas touchée ; une case permet de l'inclure.\n  - Une caméra dont le protocole a changé depuis l'enregistrement est laissée telle quelle.\n  - Rappel par clavier, MIDI, DMX, OSC ou Phidget (scènes 1 à 16, mode MAP compris), par Companion (module 1.1.0) et par l'API REST.\n- **Copier les réglages** : le groupe « Autres » ne recopie plus l'alimentation (Power) d'une caméra PTZ sur les autres."
+        },
+        {
           "version": "0.2.1",
           "date": "2026-12-21",
-          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.2.1"
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.2.1",
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-0.2.1-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-0.2.1-x64.exe",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.2.1/MCP-Cam-0.2.1.dmg"
+          }
         }
       ]
     },
@@ -654,5 +686,5 @@
       ]
     }
   },
-  "updated": "2026-12-26T21:22:40.551Z"
+  "updated": "2026-12-26T21:29:16.541Z"
 }
