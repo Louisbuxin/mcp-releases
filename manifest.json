@@ -224,31 +224,62 @@
     },
     "scope": {
       "name": "MCP-CAM-SCOPE",
-      "version": "0.2.0",
-      "date": "2026-12-12",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.2.0",
-      "notes": "- Version Windows (installeur x64) : entrées NDI (runtime NDI Tools / NDI Runtime) et capture système (cartes HDMI / SDI vues comme caméras).\n- Appairage de la saturation et de la teinte.\n- Libellés R, G, B plus gros dans tous les scopes ; lettres du vectorscope jamais couvertes.\n- Double diamant : anneau de couleur continu, lettres à l'extérieur.\n- Messages d'erreur des entrées affichés en entier.\n- macOS : demande d'autorisation « Réseau local » propre à MCP-CAM-SCOPE (flux NDI distants, vMix…).",
+      "version": "0.5.0",
+      "date": "2026-12-26",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.5.0",
+      "notes": "- **Signaux HLG, PQ et log** : chaque entrée a son type de signal (S-Log3, V-Log, C-Log2 / 3, LogC3 / 4, Log3G10, Blackmagic Gen 5, HLG, PQ), avec sa matrice et ses niveaux (fenêtre Entrées).\n- **Conversion en Rec.709**, intégrée ou par un **LUT .cube** importé : sur l'image seule, ou aussi sur les scopes et les mesures. Une caméra en log peut ainsi être appairée à une caméra Rec.709.\n- Waveform et parade : repères **gris 18 %** et **blanc** de chaque courbe, graduation en **diaphragmes (EV)** ; colonne EV dans les mesures.\n- Image : bouton **Brut** pour revoir le signal reçu ; vectorscope : cibles BT.2020 quand le signal l'est.\n- Un avertissement signale les mesures et appairages entre signaux différents. Le rapport PDF indique le signal mesuré.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-0.2.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-0.2.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-0.2.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-0.5.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-0.5.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-0.5.0-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "77811e6122f33ba1d6e13b6c5d331386d37673a313bed83435f345ea7c80d459",
+        "mac-x64": "359d955ba9dba51fc8cc8dd5b5cd9a783b7dacabbd7df9c0175f051ab62de87a",
+        "win-x64": "7d1389803fb47d8b04b2efed027303e6fd51dc6049da3c802eef5b5007be5a46"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-Manual-EN.pdf"
         }
       },
       "history": [
         {
+          "version": "0.5.0",
+          "date": "2026-12-26",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.5.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-0.5.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-0.5.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-0.5.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "77811e6122f33ba1d6e13b6c5d331386d37673a313bed83435f345ea7c80d459",
+            "mac-x64": "359d955ba9dba51fc8cc8dd5b5cd9a783b7dacabbd7df9c0175f051ab62de87a",
+            "win-x64": "7d1389803fb47d8b04b2efed027303e6fd51dc6049da3c802eef5b5007be5a46"
+          },
+          "notes": "- **Signaux HLG, PQ et log** : chaque entrée a son type de signal (S-Log3, V-Log, C-Log2 / 3, LogC3 / 4, Log3G10, Blackmagic Gen 5, HLG, PQ), avec sa matrice et ses niveaux (fenêtre Entrées).\n- **Conversion en Rec.709**, intégrée ou par un **LUT .cube** importé : sur l'image seule, ou aussi sur les scopes et les mesures. Une caméra en log peut ainsi être appairée à une caméra Rec.709.\n- Waveform et parade : repères **gris 18 %** et **blanc** de chaque courbe, graduation en **diaphragmes (EV)** ; colonne EV dans les mesures.\n- Image : bouton **Brut** pour revoir le signal reçu ; vectorscope : cibles BT.2020 quand le signal l'est.\n- Un avertissement signale les mesures et appairages entre signaux différents. Le rapport PDF indique le signal mesuré."
+        },
+        {
           "version": "0.2.0",
           "date": "2026-12-12",
           "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.2.0",
-          "notes": "- Version Windows (installeur x64) : entrées NDI (runtime NDI Tools / NDI Runtime) et capture système (cartes HDMI / SDI vues comme caméras).\n- Appairage de la saturation et de la teinte.\n- Libellés R, G, B plus gros dans tous les scopes ; lettres du vectorscope jamais couvertes.\n- Double diamant : anneau de couleur continu, lettres à l'extérieur.\n- Messages d'erreur des entrées affichés en entier.\n- macOS : demande d'autorisation « Réseau local » propre à MCP-CAM-SCOPE (flux NDI distants, vMix…)."
+          "notes": "- Version Windows (installeur x64) : entrées NDI (runtime NDI Tools / NDI Runtime) et capture système (cartes HDMI / SDI vues comme caméras).\n- Appairage de la saturation et de la teinte.\n- Libellés R, G, B plus gros dans tous les scopes ; lettres du vectorscope jamais couvertes.\n- Double diamant : anneau de couleur continu, lettres à l'extérieur.\n- Messages d'erreur des entrées affichés en entier.\n- macOS : demande d'autorisation « Réseau local » propre à MCP-CAM-SCOPE (flux NDI distants, vMix…).",
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-0.2.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-0.2.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.2.0/MCP-CAM-SCOPE-0.2.0-x64.exe"
+          }
         },
         {
           "version": "0.1.0",
@@ -717,5 +748,5 @@
       ]
     }
   },
-  "updated": "2026-12-26T21:35:18.955Z"
+  "updated": "2026-12-26T22:56:40.149Z"
 }
