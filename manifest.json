@@ -749,21 +749,52 @@
     },
     "matrix": {
       "name": "MCP-MATRIX",
-      "version": "0.1.1",
-      "date": "2026-12-15",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.1.1",
-      "notes": "- Première version installable (Mac et Windows) : ports, touches des postes, party lines, groupes, préférences, écoutes forcées, Global Advanced, attachements et labels d'une Clear-Com Matrix Plus 3.\n- Ouvre et enregistre les fichiers .cfg de PGM-WIN.\n- **Lire la matrice** et **Comparer** : même protocole que PGM-WIN, sans rien modifier dans la matrice.\n- Sauvegarde automatique de la matrice avant le premier envoi (dossier Documents/MCP-MATRIX).\n- Émulateur de matrice intégré et journal série exportable.\n- Pas encore essayé sur une vraie matrice.",
+      "version": "0.2.0",
+      "date": "2026-12-26",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.2.0",
+      "notes": "- **Essai en lecture seule** (page *Lire et envoyer*) : vérifie la liaison, trouve le débit, contrôle la version, lit toute la configuration deux fois et compare. Si un .cfg de PGM-WIN est ouvert, il est comparé à la matrice. Le rapport, le journal des trames et la configuration lue sont enregistrés dans Documents/MCP-MATRIX.\n- **Lecture seule d'office** : à chaque connexion à une vraie matrice, aucun envoi ne peut partir tant que vous ne l'avez pas autorisé. L'état est affiché en haut de la fenêtre.\n- En lecture seule, si la matrice n'annonce pas sa configuration active, l'app lit sans en choisir une. Avant, elle choisissait la première.\n- Un câble qui renvoie ses propres trames n'est plus pris pour une matrice.\n- Si la liste des ports série est indisponible, l'émulateur et la passerelle TCP restent proposés.\n- Pas encore essayé sur une vraie matrice.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.1.1/MCP-MATRIX-0.1.1-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.1.1/MCP-MATRIX-0.1.1-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.1.1/MCP-MATRIX-Setup-0.1.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.2.0/MCP-MATRIX-0.2.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.2.0/MCP-MATRIX-0.2.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.2.0/MCP-MATRIX-Setup-0.2.0-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "530f84784710173b5495edbd97beb4a46ccd847d4e4e6be6afb2413a1118df2f",
+        "mac-x64": "ed736fc39f15b50b1d80d251eb4dd42c1eb6402bae56ce50173e358becba253c",
+        "win-x64": "255c95faee375bce8f9f563193ad16252f0ffaac807457242dabe905f529f759"
       },
       "history": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-26",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.2.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.2.0/MCP-MATRIX-0.2.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.2.0/MCP-MATRIX-0.2.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.2.0/MCP-MATRIX-Setup-0.2.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "530f84784710173b5495edbd97beb4a46ccd847d4e4e6be6afb2413a1118df2f",
+            "mac-x64": "ed736fc39f15b50b1d80d251eb4dd42c1eb6402bae56ce50173e358becba253c",
+            "win-x64": "255c95faee375bce8f9f563193ad16252f0ffaac807457242dabe905f529f759"
+          },
+          "notes": "- **Essai en lecture seule** (page *Lire et envoyer*) : vérifie la liaison, trouve le débit, contrôle la version, lit toute la configuration deux fois et compare. Si un .cfg de PGM-WIN est ouvert, il est comparé à la matrice. Le rapport, le journal des trames et la configuration lue sont enregistrés dans Documents/MCP-MATRIX.\n- **Lecture seule d'office** : à chaque connexion à une vraie matrice, aucun envoi ne peut partir tant que vous ne l'avez pas autorisé. L'état est affiché en haut de la fenêtre.\n- En lecture seule, si la matrice n'annonce pas sa configuration active, l'app lit sans en choisir une. Avant, elle choisissait la première.\n- Un câble qui renvoie ses propres trames n'est plus pris pour une matrice.\n- Si la liste des ports série est indisponible, l'émulateur et la passerelle TCP restent proposés.\n- Pas encore essayé sur une vraie matrice."
+        },
         {
           "version": "0.1.1",
           "date": "2026-12-15",
           "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.1.1",
-          "notes": "- Première version installable (Mac et Windows) : ports, touches des postes, party lines, groupes, préférences, écoutes forcées, Global Advanced, attachements et labels d'une Clear-Com Matrix Plus 3.\n- Ouvre et enregistre les fichiers .cfg de PGM-WIN.\n- **Lire la matrice** et **Comparer** : même protocole que PGM-WIN, sans rien modifier dans la matrice.\n- Sauvegarde automatique de la matrice avant le premier envoi (dossier Documents/MCP-MATRIX).\n- Émulateur de matrice intégré et journal série exportable.\n- Pas encore essayé sur une vraie matrice."
+          "notes": "- Première version installable (Mac et Windows) : ports, touches des postes, party lines, groupes, préférences, écoutes forcées, Global Advanced, attachements et labels d'une Clear-Com Matrix Plus 3.\n- Ouvre et enregistre les fichiers .cfg de PGM-WIN.\n- **Lire la matrice** et **Comparer** : même protocole que PGM-WIN, sans rien modifier dans la matrice.\n- Sauvegarde automatique de la matrice avant le premier envoi (dossier Documents/MCP-MATRIX).\n- Émulateur de matrice intégré et journal série exportable.\n- Pas encore essayé sur une vraie matrice.",
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.1.1/MCP-MATRIX-0.1.1-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.1.1/MCP-MATRIX-0.1.1-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.1.1/MCP-MATRIX-Setup-0.1.1-x64.exe"
+          }
         }
       ]
     },
@@ -796,5 +827,5 @@
       ]
     }
   },
-  "updated": "2026-12-26T23:12:11.718Z"
+  "updated": "2026-12-26T23:17:14.813Z"
 }
