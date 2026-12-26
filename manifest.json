@@ -362,29 +362,55 @@
     },
     "prompt": {
       "name": "MCP-Prompt",
-      "version": "0.2.1",
-      "date": "2026-12-24",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.2.1",
-      "notes": "- **Charte Monochrome Project** : l'interface de régie passe en noir et blanc, comme les autres apps MCP. Logo PROMPT en pastilles, titres Montserrat, texte Roboto (polices embarquées, sans Internet), onglets et boutons actifs blancs.\n- La couleur sert aux états : vert (lecture, source connectée), ambre (LEARN, activité), rouge (erreur, écran noir).\n- L'écran du prompter ne change pas : police et couleurs du texte restent celles réglées dans « Affichage & sorties ».",
+      "version": "0.3.0",
+      "date": "2026-12-26",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.3.0",
+      "notes": "- **Import Word (.docx)** : les titres deviennent des sections ; le gras, l'italique et les listes sont gardés. Le texte supprimé en suivi des modifications est ignoré. Les anciens `.doc` sont à enregistrer en `.docx`.\n- **Finir à l'heure** : une durée ou une heure de fin par texte, avec le temps restant et l'avance ou le retard prévus.\n  - « Caler » prend la vitesse qui fait finir à l'heure. « Vitesse auto » la corrige pendant la lecture, dans une limite réglable (25 %). Tout réglage à la main l'arrête.\n  - Le temps restant peut s'afficher sur les sorties. Actions disponibles en LEARN, dans l'API et dans Companion.\n- **Importer pendant la lecture** ajoute le texte à la liste sans changer celui qui défile.\n- **Corrigé** : changer un réglage d'affichage pouvait faire perdre la longueur du texte. Les sauts de section et l'arrêt en fin de texte ne marchaient plus.\n- Les fichiers texte Windows avec accents s'importent correctement.\n- **Module Companion 1.1.0** : vitesse auto, temps restant et retard prévu. À reconstruire et réimporter ; l'ancien module continue de fonctionner.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-0.2.1-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-0.2.1-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-0.2.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-0.3.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-0.3.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-0.3.0-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "df8276034a505eb41f7c2d66126f8f22ca126ee6a048649e16c8ad9c496314f4",
+        "mac-x64": "52e98ef719fcd96e2b1a9fe6d04e5fba4022c248d4011840632f6bac26e01ff7",
+        "win-x64": "e0caa743d8f85088a672ca025f233f97532893a69fe3e1f0384edeff2756feef"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/monochrome-mcp-prompt-1.0.0.tgz"
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/monochrome-mcp-prompt-1.0.0.tgz"
       },
       "history": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-26",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.3.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-0.3.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-0.3.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-0.3.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "df8276034a505eb41f7c2d66126f8f22ca126ee6a048649e16c8ad9c496314f4",
+            "mac-x64": "52e98ef719fcd96e2b1a9fe6d04e5fba4022c248d4011840632f6bac26e01ff7",
+            "win-x64": "e0caa743d8f85088a672ca025f233f97532893a69fe3e1f0384edeff2756feef"
+          },
+          "notes": "- **Import Word (.docx)** : les titres deviennent des sections ; le gras, l'italique et les listes sont gardés. Le texte supprimé en suivi des modifications est ignoré. Les anciens `.doc` sont à enregistrer en `.docx`.\n- **Finir à l'heure** : une durée ou une heure de fin par texte, avec le temps restant et l'avance ou le retard prévus.\n  - « Caler » prend la vitesse qui fait finir à l'heure. « Vitesse auto » la corrige pendant la lecture, dans une limite réglable (25 %). Tout réglage à la main l'arrête.\n  - Le temps restant peut s'afficher sur les sorties. Actions disponibles en LEARN, dans l'API et dans Companion.\n- **Importer pendant la lecture** ajoute le texte à la liste sans changer celui qui défile.\n- **Corrigé** : changer un réglage d'affichage pouvait faire perdre la longueur du texte. Les sauts de section et l'arrêt en fin de texte ne marchaient plus.\n- Les fichiers texte Windows avec accents s'importent correctement.\n- **Module Companion 1.1.0** : vitesse auto, temps restant et retard prévu. À reconstruire et réimporter ; l'ancien module continue de fonctionner."
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-24",
@@ -394,7 +420,12 @@
             "mac-x64",
             "win-x64"
           ],
-          "notes": "- **Charte Monochrome Project** : l'interface de régie passe en noir et blanc, comme les autres apps MCP. Logo PROMPT en pastilles, titres Montserrat, texte Roboto (polices embarquées, sans Internet), onglets et boutons actifs blancs.\n- La couleur sert aux états : vert (lecture, source connectée), ambre (LEARN, activité), rouge (erreur, écran noir).\n- L'écran du prompter ne change pas : police et couleurs du texte restent celles réglées dans « Affichage & sorties »."
+          "notes": "- **Charte Monochrome Project** : l'interface de régie passe en noir et blanc, comme les autres apps MCP. Logo PROMPT en pastilles, titres Montserrat, texte Roboto (polices embarquées, sans Internet), onglets et boutons actifs blancs.\n- La couleur sert aux états : vert (lecture, source connectée), ambre (LEARN, activité), rouge (erreur, écran noir).\n- L'écran du prompter ne change pas : police et couleurs du texte restent celles réglées dans « Affichage & sorties ».",
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-0.2.1-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-0.2.1-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.2.1/MCP-Prompt-0.2.1-x64.exe"
+          }
         },
         {
           "version": "0.2.0",
@@ -623,5 +654,5 @@
       ]
     }
   },
-  "updated": "2026-12-24T18:07:23.187Z"
+  "updated": "2026-12-26T21:22:40.551Z"
 }
