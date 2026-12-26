@@ -636,14 +636,37 @@
     },
     "net": {
       "name": "MCP-NET",
-      "version": "0.2.5",
-      "date": "2026-12-24",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.2.5",
+      "version": "0.3.0",
+      "date": "2026-12-26",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.3.0",
+      "notes": "- Nouvelle page **Référence** : enregistre l'état du réseau quand tout marche, puis signale ce qui a changé.\n  - Comparés : appareils, univers Art-Net et sACN avec leurs sources, sources NDI, appareils Dante, horloge PTP.\n  - Écarts reconnus : appareil absent, adresse IP changée, appareil remplacé ou IP en double, univers muet, source ou priorité sACN différente, élément en plus.\n  - La présence des appareils est vérifiée en continu, sans relancer de scan. Un écart est annoncé seulement s'il dure plus de 5 secondes. Les nouveaux appareils apparaissent après un scan.\n  - Chaque écart peut être accepté, retiré ou ignoré ; les téléphones ne sont pas suivis d'office.\n  - Journal horodaté des absences et des retours, pause de la surveillance, export et import d'une référence par show.\n  - Les écarts rejoignent les alertes (vue d'ensemble, barre de menus, notifications).\n- **NDI, Dante, Bonjour** : un service fermé proprement disparaît tout de suite de la liste, au lieu de rester affiché 10 minutes.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.2.5/MCP-NET-0.2.5-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.2.5/MCP-NET-Setup-0.2.5-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.3.0/MCP-NET-0.3.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.3.0/MCP-NET-Setup-0.3.0-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "7b49cff840681df63f1fa081b2aba6668adce4a79ce3e382792c61c83131bfc7",
+        "win-x64": "3cf38f938e7913f6716baace5659a6f99f8173f6246d0849ec65048e6d08fbf6"
       },
       "history": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-26",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.3.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.3.0/MCP-NET-0.3.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.3.0/MCP-NET-Setup-0.3.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "7b49cff840681df63f1fa081b2aba6668adce4a79ce3e382792c61c83131bfc7",
+            "win-x64": "3cf38f938e7913f6716baace5659a6f99f8173f6246d0849ec65048e6d08fbf6"
+          },
+          "notes": "- Nouvelle page **Référence** : enregistre l'état du réseau quand tout marche, puis signale ce qui a changé.\n  - Comparés : appareils, univers Art-Net et sACN avec leurs sources, sources NDI, appareils Dante, horloge PTP.\n  - Écarts reconnus : appareil absent, adresse IP changée, appareil remplacé ou IP en double, univers muet, source ou priorité sACN différente, élément en plus.\n  - La présence des appareils est vérifiée en continu, sans relancer de scan. Un écart est annoncé seulement s'il dure plus de 5 secondes. Les nouveaux appareils apparaissent après un scan.\n  - Chaque écart peut être accepté, retiré ou ignoré ; les téléphones ne sont pas suivis d'office.\n  - Journal horodaté des absences et des retours, pause de la surveillance, export et import d'une référence par show.\n  - Les écarts rejoignent les alertes (vue d'ensemble, barre de menus, notifications).\n- **NDI, Dante, Bonjour** : un service fermé proprement disparaît tout de suite de la liste, au lieu de rester affiché 10 minutes."
+        },
         {
           "version": "0.2.5",
           "date": "2026-12-24",
@@ -651,7 +674,11 @@
           "platforms": [
             "mac-arm64",
             "win-x64"
-          ]
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.2.5/MCP-NET-0.2.5-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.2.5/MCP-NET-Setup-0.2.5-x64.exe"
+          }
         },
         {
           "version": "0.1.5",
@@ -769,5 +796,5 @@
       ]
     }
   },
-  "updated": "2026-12-26T23:02:15.838Z"
+  "updated": "2026-12-26T23:12:11.718Z"
 }
