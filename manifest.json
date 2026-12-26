@@ -259,29 +259,55 @@
     },
     "proj": {
       "name": "MCP-Proj",
-      "version": "0.3.0",
-      "date": "2026-12-24",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.3.0",
-      "notes": "- **Barco récents (Pulse)** : si le port 9090 est fermé, MCP-Proj essaie tout seul le port chiffré 9091, utilisé par défaut sur les versions récentes. Code d'accès du projecteur accepté dans « Mot de passe ».\n- **Barco anciens** : trois protocoles ajoutés. ASCII 1025 (F10 à F85, projectiondesign, cineo, avielo), binaire 43680 (HDX, HDF, HDQ, FLM, SLM, cinéma DP ; lampe, obturateur et layouts, sans retour d'état) et commandes « op » (RLM W14).\n- **Nouvelles marques** : NEC (7142), Sony (PJ Talk, 53484), Digital Projection et Vivitek (7000).\n- **Christie** : identification « utilisateur:motdepasse » pour les projecteurs en lecture seule, série E et anciens modèles sans `SIN+MAIN`, lecture du modèle sur les versions récentes.\n- **Message d'erreur utile** : quand la connexion échoue, MCP-Proj cherche si l'appareil répond à un autre protocole et l'indique.\n- **Recherche réseau** : tous les nouveaux ports sont balayés, avec vérification du protocole quand le port est ambigu.\n- **Corrigé** : l'optique pouvait continuer à bouger après le relâchement du bouton sur un réseau lent (Barco Pulse, Christie, Panasonic).\n- **Corrigé** : centrage, calibration et réinitialisation usine Barco Pulse n'étaient pas toujours trouvés.\n- Testé contre des projecteurs simulés seulement, pas encore sur du matériel réel. Détail : `docs/protocoles.md`.",
+      "version": "0.3.1",
+      "date": "2026-12-26",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.3.1",
+      "notes": "- **Configuration protégée** : une copie de sauvegarde (`.bak`) est tenue à côté des réglages. Un fichier illisible est mis de côté, la copie est reprise et un message l'annonce au démarrage. Avant, l'app repartait des réglages par défaut sans rien dire.\n- **Pages web étrangères refusées** : un site ouvert sur un poste du réseau ne peut plus piloter l'app. L'interface, les tablettes, Companion et les scripts ne changent pas. Par un nom de domaine public (`regie.exemple.fr`), l'interface ne répond plus : utiliser l'adresse IP ou un nom local.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-0.3.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-0.3.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-0.3.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-0.3.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-0.3.1-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-0.3.1-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "282b594dc8e15cb287300b32812bf5523de068daf9abedac7df1a6fabc829df9",
+        "mac-x64": "938016b1557b0a128ccf692bf70418fcafefffbc27ffd773f300bbba5a92d748",
+        "win-x64": "2bc7c7d61c3273fc639bc2ca83b48fee47ba32efcc811487e2c2bea06dc6146e"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/monochrome-mcp-proj-1.0.0.tgz"
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/monochrome-mcp-proj-1.0.0.tgz"
       },
       "history": [
+        {
+          "version": "0.3.1",
+          "date": "2026-12-26",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.3.1",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-0.3.1-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-0.3.1-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.1/MCP-Proj-0.3.1-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "282b594dc8e15cb287300b32812bf5523de068daf9abedac7df1a6fabc829df9",
+            "mac-x64": "938016b1557b0a128ccf692bf70418fcafefffbc27ffd773f300bbba5a92d748",
+            "win-x64": "2bc7c7d61c3273fc639bc2ca83b48fee47ba32efcc811487e2c2bea06dc6146e"
+          },
+          "notes": "- **Configuration protégée** : une copie de sauvegarde (`.bak`) est tenue à côté des réglages. Un fichier illisible est mis de côté, la copie est reprise et un message l'annonce au démarrage. Avant, l'app repartait des réglages par défaut sans rien dire.\n- **Pages web étrangères refusées** : un site ouvert sur un poste du réseau ne peut plus piloter l'app. L'interface, les tablettes, Companion et les scripts ne changent pas. Par un nom de domaine public (`regie.exemple.fr`), l'interface ne répond plus : utiliser l'adresse IP ou un nom local."
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-24",
@@ -291,7 +317,12 @@
             "mac-x64",
             "win-x64"
           ],
-          "notes": "- **Barco récents (Pulse)** : si le port 9090 est fermé, MCP-Proj essaie tout seul le port chiffré 9091, utilisé par défaut sur les versions récentes. Code d'accès du projecteur accepté dans « Mot de passe ».\n- **Barco anciens** : trois protocoles ajoutés. ASCII 1025 (F10 à F85, projectiondesign, cineo, avielo), binaire 43680 (HDX, HDF, HDQ, FLM, SLM, cinéma DP ; lampe, obturateur et layouts, sans retour d'état) et commandes « op » (RLM W14).\n- **Nouvelles marques** : NEC (7142), Sony (PJ Talk, 53484), Digital Projection et Vivitek (7000).\n- **Christie** : identification « utilisateur:motdepasse » pour les projecteurs en lecture seule, série E et anciens modèles sans `SIN+MAIN`, lecture du modèle sur les versions récentes.\n- **Message d'erreur utile** : quand la connexion échoue, MCP-Proj cherche si l'appareil répond à un autre protocole et l'indique.\n- **Recherche réseau** : tous les nouveaux ports sont balayés, avec vérification du protocole quand le port est ambigu.\n- **Corrigé** : l'optique pouvait continuer à bouger après le relâchement du bouton sur un réseau lent (Barco Pulse, Christie, Panasonic).\n- **Corrigé** : centrage, calibration et réinitialisation usine Barco Pulse n'étaient pas toujours trouvés.\n- Testé contre des projecteurs simulés seulement, pas encore sur du matériel réel. Détail : `docs/protocoles.md`."
+          "notes": "- **Barco récents (Pulse)** : si le port 9090 est fermé, MCP-Proj essaie tout seul le port chiffré 9091, utilisé par défaut sur les versions récentes. Code d'accès du projecteur accepté dans « Mot de passe ».\n- **Barco anciens** : trois protocoles ajoutés. ASCII 1025 (F10 à F85, projectiondesign, cineo, avielo), binaire 43680 (HDX, HDF, HDQ, FLM, SLM, cinéma DP ; lampe, obturateur et layouts, sans retour d'état) et commandes « op » (RLM W14).\n- **Nouvelles marques** : NEC (7142), Sony (PJ Talk, 53484), Digital Projection et Vivitek (7000).\n- **Christie** : identification « utilisateur:motdepasse » pour les projecteurs en lecture seule, série E et anciens modèles sans `SIN+MAIN`, lecture du modèle sur les versions récentes.\n- **Message d'erreur utile** : quand la connexion échoue, MCP-Proj cherche si l'appareil répond à un autre protocole et l'indique.\n- **Recherche réseau** : tous les nouveaux ports sont balayés, avec vérification du protocole quand le port est ambigu.\n- **Corrigé** : l'optique pouvait continuer à bouger après le relâchement du bouton sur un réseau lent (Barco Pulse, Christie, Panasonic).\n- **Corrigé** : centrage, calibration et réinitialisation usine Barco Pulse n'étaient pas toujours trouvés.\n- Testé contre des projecteurs simulés seulement, pas encore sur du matériel réel. Détail : `docs/protocoles.md`.",
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-0.3.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-0.3.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.3.0/MCP-Proj-0.3.0-x64.exe"
+          }
         },
         {
           "version": "0.2.0",
@@ -686,5 +717,5 @@
       ]
     }
   },
-  "updated": "2026-12-26T21:29:16.541Z"
+  "updated": "2026-12-26T21:35:18.955Z"
 }
