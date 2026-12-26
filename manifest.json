@@ -694,20 +694,46 @@
     },
     "pa-design": {
       "name": "MCP PA Design",
-      "version": "0.9.8",
-      "date": "2026-12-19",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.9.8",
-      "notes": "- Plans de coupe : position (X, Y, Z) et orientation libres (azimut, site, roulis), avec la poignée Déplacer / Tourner de la vue comme un solide. Orientations rapides horizontale / verticale. Les anciens plans sont convertis à l'ouverture.\n- Courbe de phase : chaque groupe a sa propre courbe (référence, groupe comparé et les autres), avec le retard d'arrivée de la référence retiré. L'écart entre les deux groupes reste en pointillé, et la fréquence de raccord est marquée.",
+      "version": "0.14.0",
+      "date": "2026-12-26",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.14.0",
+      "notes": "- **Bibliothèque de courbes cibles** : créer une cible (grave, aigu), en importer une ou prendre un relevé. Elles restent sur l'ordinateur, d'une étude à l'autre.\n- **Dossiers de relevés** : ranger par lieu, date ou étape, afficher ou masquer un dossier entier.\n- **Caler plusieurs enceintes à la suite** : « Garder la somme » de deux enceintes calées, puis y caler la suivante.\n- **Fiche des retards** : retard, gain et polarité de chaque enceinte, à copier et dans le rapport.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.8/MCP-PA-Design-0.9.8-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.8/MCP-PA-Design-Setup-0.9.8-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.14.0/MCP-PA-Design-0.14.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.14.0/MCP-PA-Design-Setup-0.14.0-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "8ce1d9174ab7cc2da30e0f51f60ddea968aa2b2c6eb41760d7e49ab9a712a892",
+        "win-x64": "868d421808cfde1b22f22df2bcf07a95504ed34282badfd690ddfc54f8ff18be"
       },
       "history": [
+        {
+          "version": "0.14.0",
+          "date": "2026-12-26",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.14.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.14.0/MCP-PA-Design-0.14.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.14.0/MCP-PA-Design-Setup-0.14.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "8ce1d9174ab7cc2da30e0f51f60ddea968aa2b2c6eb41760d7e49ab9a712a892",
+            "win-x64": "868d421808cfde1b22f22df2bcf07a95504ed34282badfd690ddfc54f8ff18be"
+          },
+          "notes": "- **Bibliothèque de courbes cibles** : créer une cible (grave, aigu), en importer une ou prendre un relevé. Elles restent sur l'ordinateur, d'une étude à l'autre.\n- **Dossiers de relevés** : ranger par lieu, date ou étape, afficher ou masquer un dossier entier.\n- **Caler plusieurs enceintes à la suite** : « Garder la somme » de deux enceintes calées, puis y caler la suivante.\n- **Fiche des retards** : retard, gain et polarité de chaque enceinte, à copier et dans le rapport."
+        },
         {
           "version": "0.9.8",
           "date": "2026-12-19",
           "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.9.8",
-          "notes": "- Plans de coupe : position (X, Y, Z) et orientation libres (azimut, site, roulis), avec la poignée Déplacer / Tourner de la vue comme un solide. Orientations rapides horizontale / verticale. Les anciens plans sont convertis à l'ouverture.\n- Courbe de phase : chaque groupe a sa propre courbe (référence, groupe comparé et les autres), avec le retard d'arrivée de la référence retiré. L'écart entre les deux groupes reste en pointillé, et la fréquence de raccord est marquée."
+          "notes": "- Plans de coupe : position (X, Y, Z) et orientation libres (azimut, site, roulis), avec la poignée Déplacer / Tourner de la vue comme un solide. Orientations rapides horizontale / verticale. Les anciens plans sont convertis à l'ouverture.\n- Courbe de phase : chaque groupe a sa propre courbe (référence, groupe comparé et les autres), avec le retard d'arrivée de la référence retiré. L'écart entre les deux groupes reste en pointillé, et la fréquence de raccord est marquée.",
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.8/MCP-PA-Design-0.9.8-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.9.8/MCP-PA-Design-Setup-0.9.8-x64.exe"
+          }
         },
         {
           "version": "0.9.6",
@@ -827,5 +853,5 @@
       ]
     }
   },
-  "updated": "2026-12-26T23:17:14.813Z"
+  "updated": "2026-12-26T23:20:53.161Z"
 }
