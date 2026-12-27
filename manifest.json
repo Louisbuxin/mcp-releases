@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.14.0",
+      "version": "0.14.1",
       "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.14.0",
-      "notes": "- **Contrôle avant publication** : « Publier » lance d'abord les tests de l'app et vérifie les notes, le numéro de version, les installeurs et les sources. Chaque problème est montré avant de confirmer.\n- Une app construite qui contient un fichier confidentiel ou privé (pilote ARRI, SDK Sony, captures, mots de passe, clés) n'est jamais publiée.\n- « Tout publier » laisse de côté une app dont les tests échouent, et continue avec les autres.\n- **MCP-NET** : le module Companion se télécharge et se publie avec l'app (à partir de MCP-NET 0.6.0).\n- La sauvegarde des réglages inclut le journal des lancements de MCP-Prez Control (1.3.0).",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.14.1",
+      "notes": "- **Mettre à jour les sources** ne bloque plus à cause des fichiers changés par une construction (numéro de version, icônes) : ils sont mis de côté (`git stash`), puis la mise à jour continue.\n- Si un vrai changement local bloque, le message nomme les fichiers en cause et rien n'est touché.\n- Construire le Launcher ne réécrit plus les icônes qui n'ont pas changé.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.0/MCP-Launcher-0.14.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.0/MCP-Launcher-0.14.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.0/MCP-Launcher-0.14.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.1/MCP-Launcher-0.14.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.1/MCP-Launcher-0.14.1-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.1/MCP-Launcher-0.14.1-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "949b709fb0b17459ae27bb4382943a1fee47b1388762788035e6248e1048270b",
-        "mac-x64": "0884cb7e04911ec39df37de1069dc6d402e8a9640e67d24080d25331449cf485",
-        "win-x64": "38d9da6c6317cac563cd50dc82923f1f096d6c77786edbffafe2625c5a6e6984"
+        "mac-arm64": "4337a8f6088488609fed1fbbb31e7c394ec5a85d2951a879b2faef2cd6553b21",
+        "mac-x64": "276673d1125dea2c311385dd11017d391cf07c621311905e33c2c1a8e3be8bab",
+        "win-x64": "4c739392799d235d3b208ae9be2aa8d78a45eb2c17f625310f7abbfe46454d58"
       },
       "history": [
+        {
+          "version": "0.14.1",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.14.1",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.1/MCP-Launcher-0.14.1-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.1/MCP-Launcher-0.14.1-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.1/MCP-Launcher-0.14.1-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "4337a8f6088488609fed1fbbb31e7c394ec5a85d2951a879b2faef2cd6553b21",
+            "mac-x64": "276673d1125dea2c311385dd11017d391cf07c621311905e33c2c1a8e3be8bab",
+            "win-x64": "4c739392799d235d3b208ae9be2aa8d78a45eb2c17f625310f7abbfe46454d58"
+          },
+          "notes": "- **Mettre à jour les sources** ne bloque plus à cause des fichiers changés par une construction (numéro de version, icônes) : ils sont mis de côté (`git stash`), puis la mise à jour continue.\n- Si un vrai changement local bloque, le message nomme les fichiers en cause et rien n'est touché.\n- Construire le Launcher ne réécrit plus les icônes qui n'ont pas changé."
+        },
         {
           "version": "0.14.0",
           "date": "2026-12-27",
@@ -1120,7 +1141,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T16:47:09.003Z",
+  "updated": "2026-12-27T16:57:03.320Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "5cHrNrGDhgxUaaXSnzHtTx14lmKvuLaP5ZYEXa7WCx16PMR1thWd6Fm063aQRfSL78Ca8Nqy+Uk9akg+f199AQ=="
+  "signature": "i5OE5u4kL45ZAEaVBQxTU0KS0Vzw0tuzrZ/XEMmQO5xQRs1o2TVZu5a+QkaHR1vUr0Jj+emQz5ng6PoNyYQiAQ=="
 }
