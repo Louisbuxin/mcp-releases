@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.14.1",
+      "version": "0.15.0",
       "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.14.1",
-      "notes": "- **Mettre à jour les sources** ne bloque plus à cause des fichiers changés par une construction (numéro de version, icônes) : ils sont mis de côté (`git stash`), puis la mise à jour continue.\n- Si un vrai changement local bloque, le message nomme les fichiers en cause et rien n'est touché.\n- Construire le Launcher ne réécrit plus les icônes qui n'ont pas changé.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.15.0",
+      "notes": "- **Plusieurs actions en même temps** : pendant une construction, une publication ou un téléchargement, les boutons des autres apps répondent (lancer, installer, construire, publier, notes de version). Avant, l'écran était redessiné sans arrêt et les clics se perdaient.\n- Une app en cours de construction ou de publication peut être **lancée**.\n- Ce qui ne peut pas se faire ensemble attend son tour, et c'est écrit : MCP-Prez Control et Agent (mêmes sources), et « Mettre à jour les sources » pendant une construction.\n- Deux publications en même temps ne se gênent plus.\n- Quand le Launcher s'installe lui-même, il attend la fin des autres actions avant de se fermer.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.1/MCP-Launcher-0.14.1-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.1/MCP-Launcher-0.14.1-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.1/MCP-Launcher-0.14.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.15.0/MCP-Launcher-0.15.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.15.0/MCP-Launcher-0.15.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.15.0/MCP-Launcher-0.15.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "4337a8f6088488609fed1fbbb31e7c394ec5a85d2951a879b2faef2cd6553b21",
-        "mac-x64": "276673d1125dea2c311385dd11017d391cf07c621311905e33c2c1a8e3be8bab",
-        "win-x64": "4c739392799d235d3b208ae9be2aa8d78a45eb2c17f625310f7abbfe46454d58"
+        "mac-arm64": "dcdcb251bebaf8636a6388f8c4571a3a36a5c277dddf462b865cb92282988d34",
+        "mac-x64": "ca0f6989344f92178404161b65a8eadcb30821e49c2618127796802324eed8c6",
+        "win-x64": "e54c8bcce58bec2134bc15e9c5915a57f1b3f727c3537825429289fa207bbaee"
       },
       "history": [
+        {
+          "version": "0.15.0",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.15.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.15.0/MCP-Launcher-0.15.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.15.0/MCP-Launcher-0.15.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.15.0/MCP-Launcher-0.15.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "dcdcb251bebaf8636a6388f8c4571a3a36a5c277dddf462b865cb92282988d34",
+            "mac-x64": "ca0f6989344f92178404161b65a8eadcb30821e49c2618127796802324eed8c6",
+            "win-x64": "e54c8bcce58bec2134bc15e9c5915a57f1b3f727c3537825429289fa207bbaee"
+          },
+          "notes": "- **Plusieurs actions en même temps** : pendant une construction, une publication ou un téléchargement, les boutons des autres apps répondent (lancer, installer, construire, publier, notes de version). Avant, l'écran était redessiné sans arrêt et les clics se perdaient.\n- Une app en cours de construction ou de publication peut être **lancée**.\n- Ce qui ne peut pas se faire ensemble attend son tour, et c'est écrit : MCP-Prez Control et Agent (mêmes sources), et « Mettre à jour les sources » pendant une construction.\n- Deux publications en même temps ne se gênent plus.\n- Quand le Launcher s'installe lui-même, il attend la fin des autres actions avant de se fermer."
+        },
         {
           "version": "0.14.1",
           "date": "2026-12-27",
@@ -1280,7 +1301,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T17:43:23.298Z",
+  "updated": "2026-12-27T17:54:33.014Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "YYJ4a0HE6c64LH5LxHpWhEjM+aBuFDPDncNy+llUbv43WyvM2/Ov/fX+BpXst9YLDoMOF8Sh9cr17aOb8i0lDw=="
+  "signature": "a/6w7lqsPYI6XdYNYZIik8ZAZkP+H4V3DYkrIs7bV9uEc+XuAI2Mi1+jx7Qo8v4tK64roahU5wQnP6BcE6sNAg=="
 }
