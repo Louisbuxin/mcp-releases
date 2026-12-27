@@ -161,34 +161,56 @@
     },
     "cam": {
       "name": "MCP-Cam",
-      "version": "0.3.0",
-      "date": "2026-12-26",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.3.0",
-      "notes": "- **Scènes globales** : le bouton « Scènes » (pages RCP, Multiview et Tactile) enregistre les réglages d'image de toutes les caméras et les rappelle d'un coup. On choisit les réglages et les caméras à garder ; un compte rendu indique ce qui a été appliqué sur chaque caméra.\n  - Jamais le tally, REC, les positions, l'AWB / ABB ni l'alimentation.\n  - Par défaut, une caméra à l'antenne (tally PGM) n'est pas touchée ; une case permet de l'inclure.\n  - Une caméra dont le protocole a changé depuis l'enregistrement est laissée telle quelle.\n  - Rappel par clavier, MIDI, DMX, OSC ou Phidget (scènes 1 à 16, mode MAP compris), par Companion (module 1.1.0) et par l'API REST.\n- **Copier les réglages** : le groupe « Autres » ne recopie plus l'alimentation (Power) d'une caméra PTZ sur les autres.",
+      "version": "0.5.0",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.5.0",
+      "notes": "- **Annuler le dernier réglage** (↶), caméra par caméra : colonne RCP, page Tactile, raccourci (MIDI, OSC, clavier…), touche de panneau **UNDO** et module Companion 1.3.0. Un potard tourné en continu compte pour un réglage ; une copie ou une scène s'annule d'un coup. Jamais le tally, REC, le PTZ ni les presets.\n- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- Listes facultatives d'adresses IP admises (Réglages) : pour l'OSC, et pour les panneaux et boîtiers réseau, qui entrent sans mot de passe. Non cochées, rien ne change.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-0.3.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-0.3.0-x64.exe",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-0.3.0.dmg"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-0.5.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-0.5.0-x64.exe",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-0.5.0.dmg"
       },
       "sha256": {
-        "mac-arm64": "04bf3a81058d1813df2f2518b21ef79e145c64c259c0ebe59d8867bb4e661611",
-        "win-x64": "1c1f7edf116f06db86ab2d43115887a49ac82d1d19cb2e6ad3a0c3edbd94e9cf",
-        "mac-x64": "98c3a0a06dd7822e74837922cbcffedf1215d2c78c51bfbe35e3ac7229b9f144"
+        "mac-arm64": "0cf76e003859d39e0002432e28b3fdbb29f026c4f0ecef0b53c5c9d919f4b9ee",
+        "win-x64": "f3700c4add3f1cdbdab43967e96caaee2f3f94c06a06dfe7b54ca62d15b0f532",
+        "mac-x64": "558ffe0980bda2137cb1426fc06a023d18a22e2b12e7e8c05a8bc588d75d7cac"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/MCP-Cam-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.3.0/monochrome-mcp-cam-1.0.0.tgz"
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/monochrome-mcp-cam-1.0.0.tgz",
+        "sha256": "ca3adf78ab380c06a47ad4b0db70a3b4323cc383ddd7317bc7084b2fdaa8ba5a"
       },
       "history": [
+        {
+          "version": "0.5.0",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.5.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64",
+            "mac-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-0.5.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-0.5.0-x64.exe",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.5.0/MCP-Cam-0.5.0.dmg"
+          },
+          "sha256": {
+            "mac-arm64": "0cf76e003859d39e0002432e28b3fdbb29f026c4f0ecef0b53c5c9d919f4b9ee",
+            "win-x64": "f3700c4add3f1cdbdab43967e96caaee2f3f94c06a06dfe7b54ca62d15b0f532",
+            "mac-x64": "558ffe0980bda2137cb1426fc06a023d18a22e2b12e7e8c05a8bc588d75d7cac"
+          },
+          "notes": "- **Annuler le dernier réglage** (↶), caméra par caméra : colonne RCP, page Tactile, raccourci (MIDI, OSC, clavier…), touche de panneau **UNDO** et module Companion 1.3.0. Un potard tourné en continu compte pour un réglage ; une copie ou une scène s'annule d'un coup. Jamais le tally, REC, le PTZ ni les presets.\n- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- Listes facultatives d'adresses IP admises (Réglages) : pour l'OSC, et pour les panneaux et boîtiers réseau, qui entrent sans mot de passe. Non cochées, rien ne change."
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-26",
@@ -875,7 +897,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T15:58:16.241Z",
+  "updated": "2026-12-27T16:05:09.619Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "Ys3IpRSYvkUScys3ghLK+ra9q1nz9fjIxAP6A24w1L5D+wyzcKdiJNSzgIUrgubqQhLNH6SUJ+T5q2Ti/LmcAQ=="
+  "signature": "YGfniCIKBPUBM5bjIGxoOlv1g+f3vWVe0eP81y2a1ctk287EOaAyngCSC6I13aUN7Qu4wpwNbw8VqEXaSTxMDw=="
 }
