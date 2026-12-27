@@ -477,34 +477,56 @@
     },
     "prompt": {
       "name": "MCP-Prompt",
-      "version": "0.3.0",
-      "date": "2026-12-26",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.3.0",
-      "notes": "- **Import Word (.docx)** : les titres deviennent des sections ; le gras, l'italique et les listes sont gardés. Le texte supprimé en suivi des modifications est ignoré. Les anciens `.doc` sont à enregistrer en `.docx`.\n- **Finir à l'heure** : une durée ou une heure de fin par texte, avec le temps restant et l'avance ou le retard prévus.\n  - « Caler » prend la vitesse qui fait finir à l'heure. « Vitesse auto » la corrige pendant la lecture, dans une limite réglable (25 %). Tout réglage à la main l'arrête.\n  - Le temps restant peut s'afficher sur les sorties. Actions disponibles en LEARN, dans l'API et dans Companion.\n- **Importer pendant la lecture** ajoute le texte à la liste sans changer celui qui défile.\n- **Corrigé** : changer un réglage d'affichage pouvait faire perdre la longueur du texte. Les sauts de section et l'arrêt en fin de texte ne marchaient plus.\n- Les fichiers texte Windows avec accents s'importent correctement.\n- **Module Companion 1.1.0** : vitesse auto, temps restant et retard prévu. À reconstruire et réimporter ; l'ancien module continue de fonctionner.",
+      "version": "0.5.2",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.5.2",
+      "notes": "- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- OSC : liste facultative des **postes admis** (adresses IP). Vide, tout le réseau reste admis, comme avant.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-0.3.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-0.3.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-0.3.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-0.5.2-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-0.5.2-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-0.5.2-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "df8276034a505eb41f7c2d66126f8f22ca126ee6a048649e16c8ad9c496314f4",
-        "mac-x64": "52e98ef719fcd96e2b1a9fe6d04e5fba4022c248d4011840632f6bac26e01ff7",
-        "win-x64": "e0caa743d8f85088a672ca025f233f97532893a69fe3e1f0384edeff2756feef"
+        "mac-arm64": "681a3b6053b91e63761b858546662b3f104eee86f243a6b745a0557a8de944e5",
+        "mac-x64": "8bfb4f0538b4fbd017ccb8117d3b05ee44cfa902c609770fd89a60cf16fad4f7",
+        "win-x64": "b717c395b341a9ca038dce904f3f935304454bb5a3030bc5cfb5976ecbab0769"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/MCP-Prompt-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.3.0/monochrome-mcp-prompt-1.0.0.tgz"
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/monochrome-mcp-prompt-1.0.0.tgz",
+        "sha256": "d3aa896b6f760dd31c145ccd888d85c04471a31109418ee732a64a5881aced66"
       },
       "history": [
+        {
+          "version": "0.5.2",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.5.2",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-0.5.2-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-0.5.2-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.5.2/MCP-Prompt-0.5.2-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "681a3b6053b91e63761b858546662b3f104eee86f243a6b745a0557a8de944e5",
+            "mac-x64": "8bfb4f0538b4fbd017ccb8117d3b05ee44cfa902c609770fd89a60cf16fad4f7",
+            "win-x64": "b717c395b341a9ca038dce904f3f935304454bb5a3030bc5cfb5976ecbab0769"
+          },
+          "notes": "- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- OSC : liste facultative des **postes admis** (adresses IP). Vide, tout le réseau reste admis, comme avant."
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-26",
@@ -853,5 +875,7 @@
       ]
     }
   },
-  "updated": "2026-12-26T23:20:53.161Z"
+  "updated": "2026-12-27T15:58:16.241Z",
+  "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
+  "signature": "Ys3IpRSYvkUScys3ghLK+ra9q1nz9fjIxAP6A24w1L5D+wyzcKdiJNSzgIUrgubqQhLNH6SUJ+T5q2Ti/LmcAQ=="
 }
