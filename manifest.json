@@ -1103,21 +1103,42 @@
     },
     "matrix": {
       "name": "MCP-MATRIX",
-      "version": "0.2.0",
-      "date": "2026-12-26",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.2.0",
-      "notes": "- **Essai en lecture seule** (page *Lire et envoyer*) : vérifie la liaison, trouve le débit, contrôle la version, lit toute la configuration deux fois et compare. Si un .cfg de PGM-WIN est ouvert, il est comparé à la matrice. Le rapport, le journal des trames et la configuration lue sont enregistrés dans Documents/MCP-MATRIX.\n- **Lecture seule d'office** : à chaque connexion à une vraie matrice, aucun envoi ne peut partir tant que vous ne l'avez pas autorisé. L'état est affiché en haut de la fenêtre.\n- En lecture seule, si la matrice n'annonce pas sa configuration active, l'app lit sans en choisir une. Avant, elle choisissait la première.\n- Un câble qui renvoie ses propres trames n'est plus pris pour une matrice.\n- Si la liste des ports série est indisponible, l'émulateur et la passerelle TCP restent proposés.\n- Pas encore essayé sur une vraie matrice.",
+      "version": "0.3.0",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.3.0",
+      "notes": "- **Annuler / rétablir** (↶ ↷, ou Cmd/Ctrl+Z) : les 100 dernières modifications, y compris « Nouveau », « Ouvrir » et « Lire la matrice ». Ne change que la configuration ouverte : ce qui est déjà envoyé à la matrice y reste.\n- **Labels en CSV** (pages Labels) : exporter, modifier dans Excel ou Numbers, importer. Tout le fichier est vérifié avant ; à la moindre erreur rien ne change et la ligne est indiquée.\n- **Étiquettes des touches** (page *Touches des postes*) : bandes à la taille des touches, pour un poste ou tous, à imprimer et découper.\n- Une modification refusée ne laisse plus rien à moitié fait.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.2.0/MCP-MATRIX-0.2.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.2.0/MCP-MATRIX-0.2.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.2.0/MCP-MATRIX-Setup-0.2.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.3.0/MCP-MATRIX-0.3.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.3.0/MCP-MATRIX-0.3.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.3.0/MCP-MATRIX-Setup-0.3.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "530f84784710173b5495edbd97beb4a46ccd847d4e4e6be6afb2413a1118df2f",
-        "mac-x64": "ed736fc39f15b50b1d80d251eb4dd42c1eb6402bae56ce50173e358becba253c",
-        "win-x64": "255c95faee375bce8f9f563193ad16252f0ffaac807457242dabe905f529f759"
+        "mac-arm64": "326e913cb0274e858a498b006bb4954112a524122b3f21b41c906b24882e854e",
+        "mac-x64": "5fc5f38f7172807df7f3692f11ce8be847951df43538b0f87effafda24560c8c",
+        "win-x64": "80583ff04239109b04fbcd6abf00fa223f85215443f04d629c822c0b86911611"
       },
       "history": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.3.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.3.0/MCP-MATRIX-0.3.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.3.0/MCP-MATRIX-0.3.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.3.0/MCP-MATRIX-Setup-0.3.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "326e913cb0274e858a498b006bb4954112a524122b3f21b41c906b24882e854e",
+            "mac-x64": "5fc5f38f7172807df7f3692f11ce8be847951df43538b0f87effafda24560c8c",
+            "win-x64": "80583ff04239109b04fbcd6abf00fa223f85215443f04d629c822c0b86911611"
+          },
+          "notes": "- **Annuler / rétablir** (↶ ↷, ou Cmd/Ctrl+Z) : les 100 dernières modifications, y compris « Nouveau », « Ouvrir » et « Lire la matrice ». Ne change que la configuration ouverte : ce qui est déjà envoyé à la matrice y reste.\n- **Labels en CSV** (pages Labels) : exporter, modifier dans Excel ou Numbers, importer. Tout le fichier est vérifié avant ; à la moindre erreur rien ne change et la ligne est indiquée.\n- **Étiquettes des touches** (page *Touches des postes*) : bandes à la taille des touches, pour un poste ou tous, à imprimer et découper.\n- Une modification refusée ne laisse plus rien à moitié fait."
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-26",
@@ -1227,7 +1248,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T17:24:37.976Z",
+  "updated": "2026-12-27T17:36:33.737Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "e/uVXMksVp44BScQFEKpN+fhS+QWuKTeHfpFJJz5RxNOgPib+H3VzMAI2VHFtp594bKpxZkbzIsyfYABO2i4Dg=="
+  "signature": "ptdjx6ytGOEbAAlhxpJighPfvRtgioFspmbHL1xzU2kZsSw2qFU7YxShIakN+oXAdd0FiPWCnK6Egz99KdKDBQ=="
 }
