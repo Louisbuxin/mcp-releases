@@ -790,19 +790,37 @@
     },
     "net": {
       "name": "MCP-NET",
-      "version": "0.3.0",
-      "date": "2026-12-26",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.3.0",
-      "notes": "- Nouvelle page **Référence** : enregistre l'état du réseau quand tout marche, puis signale ce qui a changé.\n  - Comparés : appareils, univers Art-Net et sACN avec leurs sources, sources NDI, appareils Dante, horloge PTP.\n  - Écarts reconnus : appareil absent, adresse IP changée, appareil remplacé ou IP en double, univers muet, source ou priorité sACN différente, élément en plus.\n  - La présence des appareils est vérifiée en continu, sans relancer de scan. Un écart est annoncé seulement s'il dure plus de 5 secondes. Les nouveaux appareils apparaissent après un scan.\n  - Chaque écart peut être accepté, retiré ou ignoré ; les téléphones ne sont pas suivis d'office.\n  - Journal horodaté des absences et des retours, pause de la surveillance, export et import d'une référence par show.\n  - Les écarts rejoignent les alertes (vue d'ensemble, barre de menus, notifications).\n- **NDI, Dante, Bonjour** : un service fermé proprement disparaît tout de suite de la liste, au lieu de rester affiché 10 minutes.",
+      "version": "0.6.0",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.6.0",
+      "notes": "- **Rapport PDF** (Vue d'ensemble › Alertes) : alertes, appareils présents avec leur switch et leur port, écarts avec la référence, switchs, univers Art-Net et sACN, NDI, Dante, PTP, latence et dernier test Internet.\n- **Module Companion** : état du réseau, écarts avec la référence, appareil absent, latence et Internet sur les boutons du Stream Deck ; lancer un scan. Il se construit dans `companion-module-monochrome-mcp-net` (`npm install`, `npm run package`), puis s'installe depuis le Launcher.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.3.0/MCP-NET-0.3.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.3.0/MCP-NET-Setup-0.3.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.6.0/MCP-NET-0.6.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.6.0/MCP-NET-Setup-0.6.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "7b49cff840681df63f1fa081b2aba6668adce4a79ce3e382792c61c83131bfc7",
-        "win-x64": "3cf38f938e7913f6716baace5659a6f99f8173f6246d0849ec65048e6d08fbf6"
+        "mac-arm64": "af60b9b869028772f72172b1fec352adc152705b2fca0e4a9922512d4b710269",
+        "win-x64": "46f39340ab91c3627491d0701e1804174bb7edd6d314ddd644bf856776e475bd"
       },
       "history": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.6.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.6.0/MCP-NET-0.6.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.6.0/MCP-NET-Setup-0.6.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "af60b9b869028772f72172b1fec352adc152705b2fca0e4a9922512d4b710269",
+            "win-x64": "46f39340ab91c3627491d0701e1804174bb7edd6d314ddd644bf856776e475bd"
+          },
+          "notes": "- **Rapport PDF** (Vue d'ensemble › Alertes) : alertes, appareils présents avec leur switch et leur port, écarts avec la référence, switchs, univers Art-Net et sACN, NDI, Dante, PTP, latence et dernier test Internet.\n- **Module Companion** : état du réseau, écarts avec la référence, appareil absent, latence et Internet sur les boutons du Stream Deck ; lancer un scan. Il se construit dans `companion-module-monochrome-mcp-net` (`npm install`, `npm run package`), puis s'installe depuis le Launcher."
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-26",
@@ -1007,7 +1025,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T16:26:26.311Z",
+  "updated": "2026-12-27T16:29:58.095Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "mnu9aQgquogqpy7OXECeM521uqKndkW8Q6DRlJoy5yhUu+Dp6kfc4Es++hCtinkOrQQbGLJMqsZPDdNBij/1AQ=="
+  "signature": "rN7oOOIhj8tiiRv5kybt5y2i2j8nVo2mLVqnUVsJVWQ5ZOOvIs39DOxohXRarrTBFnu4FGuOeiiqC7dD66quCQ=="
 }
