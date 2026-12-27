@@ -2,16 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.10.2",
-      "date": "2026-12-24",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.10.2",
-      "notes": "- Construire installe d'abord les dépendances du projet quand il en manque (`npm install`). Une nouvelle app se construit sans passer par le Terminal ; corrige « electron-builder: command not found ».",
+      "version": "0.14.0",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.14.0",
+      "notes": "- **Contrôle avant publication** : « Publier » lance d'abord les tests de l'app et vérifie les notes, le numéro de version, les installeurs et les sources. Chaque problème est montré avant de confirmer.\n- Une app construite qui contient un fichier confidentiel ou privé (pilote ARRI, SDK Sony, captures, mots de passe, clés) n'est jamais publiée.\n- « Tout publier » laisse de côté une app dont les tests échouent, et continue avec les autres.\n- **MCP-NET** : le module Companion se télécharge et se publie avec l'app (à partir de MCP-NET 0.6.0).\n- La sauvegarde des réglages inclut le journal des lancements de MCP-Prez Control (1.3.0).",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.2/MCP-Launcher-0.10.2-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.2/MCP-Launcher-0.10.2-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.2/MCP-Launcher-0.10.2-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.0/MCP-Launcher-0.14.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.0/MCP-Launcher-0.14.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.0/MCP-Launcher-0.14.0-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "949b709fb0b17459ae27bb4382943a1fee47b1388762788035e6248e1048270b",
+        "mac-x64": "0884cb7e04911ec39df37de1069dc6d402e8a9640e67d24080d25331449cf485",
+        "win-x64": "38d9da6c6317cac563cd50dc82923f1f096d6c77786edbffafe2625c5a6e6984"
       },
       "history": [
+        {
+          "version": "0.14.0",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.14.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.0/MCP-Launcher-0.14.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.0/MCP-Launcher-0.14.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.14.0/MCP-Launcher-0.14.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "949b709fb0b17459ae27bb4382943a1fee47b1388762788035e6248e1048270b",
+            "mac-x64": "0884cb7e04911ec39df37de1069dc6d402e8a9640e67d24080d25331449cf485",
+            "win-x64": "38d9da6c6317cac563cd50dc82923f1f096d6c77786edbffafe2625c5a6e6984"
+          },
+          "notes": "- **Contrôle avant publication** : « Publier » lance d'abord les tests de l'app et vérifie les notes, le numéro de version, les installeurs et les sources. Chaque problème est montré avant de confirmer.\n- Une app construite qui contient un fichier confidentiel ou privé (pilote ARRI, SDK Sony, captures, mots de passe, clés) n'est jamais publiée.\n- « Tout publier » laisse de côté une app dont les tests échouent, et continue avec les autres.\n- **MCP-NET** : le module Companion se télécharge et se publie avec l'app (à partir de MCP-NET 0.6.0).\n- La sauvegarde des réglages inclut le journal des lancements de MCP-Prez Control (1.3.0)."
+        },
         {
           "version": "0.10.2",
           "date": "2026-12-24",
@@ -21,7 +47,12 @@
             "mac-x64",
             "win-x64"
           ],
-          "notes": "- Construire installe d'abord les dépendances du projet quand il en manque (`npm install`). Une nouvelle app se construit sans passer par le Terminal ; corrige « electron-builder: command not found »."
+          "notes": "- Construire installe d'abord les dépendances du projet quand il en manque (`npm install`). Une nouvelle app se construit sans passer par le Terminal ; corrige « electron-builder: command not found ».",
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.2/MCP-Launcher-0.10.2-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.2/MCP-Launcher-0.10.2-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.10.2/MCP-Launcher-0.10.2-x64.exe"
+          }
         },
         {
           "version": "0.10.1",
@@ -1089,7 +1120,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T16:41:41.925Z",
+  "updated": "2026-12-27T16:47:09.003Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "oxXYC0Oi4nvHWgvJRtvlsUMv6qDEa0AL0xceExj3L3rux0eFpaUolA3s688nXEhEZBOA5dBtOs9QH6x8UmhdAg=="
+  "signature": "5cHrNrGDhgxUaaXSnzHtTx14lmKvuLaP5ZYEXa7WCx16PMR1thWd6Fm063aQRfSL78Ca8Nqy+Uk9akg+f199AQ=="
 }
