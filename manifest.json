@@ -298,31 +298,52 @@
     },
     "scope": {
       "name": "MCP-CAM-SCOPE",
-      "version": "0.5.0",
-      "date": "2026-12-26",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.5.0",
-      "notes": "- **Signaux HLG, PQ et log** : chaque entrée a son type de signal (S-Log3, V-Log, C-Log2 / 3, LogC3 / 4, Log3G10, Blackmagic Gen 5, HLG, PQ), avec sa matrice et ses niveaux (fenêtre Entrées).\n- **Conversion en Rec.709**, intégrée ou par un **LUT .cube** importé : sur l'image seule, ou aussi sur les scopes et les mesures. Une caméra en log peut ainsi être appairée à une caméra Rec.709.\n- Waveform et parade : repères **gris 18 %** et **blanc** de chaque courbe, graduation en **diaphragmes (EV)** ; colonne EV dans les mesures.\n- Image : bouton **Brut** pour revoir le signal reçu ; vectorscope : cibles BT.2020 quand le signal l'est.\n- Un avertissement signale les mesures et appairages entre signaux différents. Le rapport PDF indique le signal mesuré.",
+      "version": "0.5.1",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.5.1",
+      "notes": "- Electron 45.8.2 (correctifs de sécurité). Versions des outils de construction figées (`package-lock.json`).",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-0.5.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-0.5.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-0.5.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-0.5.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-0.5.1-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-0.5.1-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "77811e6122f33ba1d6e13b6c5d331386d37673a313bed83435f345ea7c80d459",
-        "mac-x64": "359d955ba9dba51fc8cc8dd5b5cd9a783b7dacabbd7df9c0175f051ab62de87a",
-        "win-x64": "7d1389803fb47d8b04b2efed027303e6fd51dc6049da3c802eef5b5007be5a46"
+        "mac-arm64": "b44c7812925fa31d1344e66d31e241792fc2e27e8e1b3574ea9f6fea0c300e2c",
+        "mac-x64": "0edd618122263093e2fd224cb7cebe0b6ee75ec50cd80c379811a9ac5c16d0b2",
+        "win-x64": "0c48e5d9b060152779f7172883c9fcee03025e9c8f4471776bbfc0cda00d6e41"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.0/MCP-CAM-SCOPE-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-Manual-EN.pdf"
         }
       },
       "history": [
+        {
+          "version": "0.5.1",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.5.1",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-0.5.1-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-0.5.1-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-0.5.1-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "b44c7812925fa31d1344e66d31e241792fc2e27e8e1b3574ea9f6fea0c300e2c",
+            "mac-x64": "0edd618122263093e2fd224cb7cebe0b6ee75ec50cd80c379811a9ac5c16d0b2",
+            "win-x64": "0c48e5d9b060152779f7172883c9fcee03025e9c8f4471776bbfc0cda00d6e41"
+          },
+          "notes": "- Electron 45.8.2 (correctifs de sécurité). Versions des outils de construction figées (`package-lock.json`)."
+        },
         {
           "version": "0.5.0",
           "date": "2026-12-26",
@@ -1206,7 +1227,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T17:19:14.097Z",
+  "updated": "2026-12-27T17:24:37.976Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "dlsnGLTUvAbn1+g8wcmS9mvt4m3K8jrb7/wJzZ1inUDQwZuueO8jWh4Dbk5PKziYPoV6dFQh4N1IDYEXBYg3DA=="
+  "signature": "e/uVXMksVp44BScQFEKpN+fhS+QWuKTeHfpFJJz5RxNOgPib+H3VzMAI2VHFtp594bKpxZkbzIsyfYABO2i4Dg=="
 }
