@@ -1041,9 +1041,55 @@
           "notes": "- Première version : lancer des jingles depuis des pages de pads, à la souris ou depuis un contrôleur, avec départ immédiat.\n- Lecture des formats courants (WAV, MP3, M4A, FLAC, OGG, Opus) ; les autres (WMA, AIFF, CAF, AC3, MOV…) sont convertis automatiquement.\n- Éditeur par jingle : points d'entrée et de sortie, fondus, gain, normalisation, égaliseur, compresseur, pré-écoute.\n- Sorties vers plusieurs cartes son ; un jingle peut partir vers une ou plusieurs sorties.\n- **Enregistrer une copie avec les sons** : le show et tous ses fichiers audio dans un seul dossier.\n- **Importer depuis un autre show** MCP-Jingle, jingle par jingle, avec leurs réglages.\n- LEARN clavier, MIDI, OSC, Stream Deck, Art-Net et sACN.\n- Module Companion."
         }
       ]
+    },
+    "dmx": {
+      "name": "MCP-DMX",
+      "version": "0.6.1",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/dmx-v0.6.1",
+      "notes": "- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- OSC : liste facultative des **postes admis** (adresses IP). Vide, tout le réseau reste admis, comme avant.",
+      "assets": {
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-0.6.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-0.6.1-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-Setup-0.6.1-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "924663342290de0e768e4548a4032ddfaded2ccf8a3923aea9981a4254654cf0",
+        "mac-x64": "300e06ab046039c5438fe085876dc067b2a394d3f81377098ca1eb46d4674b79",
+        "win-x64": "d7cf7c7900845f309375c511525d401503976a07e712c01b47cbc995323b0b2b"
+      },
+      "docs": {
+        "manual": {
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-Manual-EN.pdf"
+        }
+      },
+      "history": [
+        {
+          "version": "0.6.1",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/dmx-v0.6.1",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-0.6.1-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-0.6.1-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-Setup-0.6.1-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "924663342290de0e768e4548a4032ddfaded2ccf8a3923aea9981a4254654cf0",
+            "mac-x64": "300e06ab046039c5438fe085876dc067b2a394d3f81377098ca1eb46d4674b79",
+            "win-x64": "d7cf7c7900845f309375c511525d401503976a07e712c01b47cbc995323b0b2b"
+          },
+          "notes": "- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- OSC : liste facultative des **postes admis** (adresses IP). Vide, tout le réseau reste admis, comme avant."
+        }
+      ]
     }
   },
-  "updated": "2026-12-27T16:36:12.578Z",
+  "updated": "2026-12-27T16:41:41.925Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "XFWli6Oy+BiW93Hc5cc8idguNx/cb+xd8EkD3LjYq+TTKG1BZvb1DjnznivfNk7v/DnlqsSc/4SLIQBIFyXOAg=="
+  "signature": "oxXYC0Oi4nvHWgvJRtvlsUMv6qDEa0AL0xceExj3L3rux0eFpaUolA3s688nXEhEZBOA5dBtOs9QH6x8UmhdAg=="
 }
