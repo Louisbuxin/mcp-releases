@@ -546,34 +546,67 @@
     },
     "prez": {
       "name": "MCP-Prez Control",
-      "version": "1.1.0",
-      "date": "2026-11-25",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.1.0",
+      "version": "1.3.0",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.3.0",
+      "notes": "- **Vidéos** (MP4, M4V, MOV en H.264, WebM) : choisies comme une présentation, lues en plein écran avec le son dans Edge ou Chrome. Lecture, pause, retour au début, noir ; temps lu et durée sur la carte. Ni ProRes, ni HAP. Demande l'Agent 1.3.0 sur le poste.\n- **Poste de secours** (⚙ › Poste de secours) : il ouvre le même fichier que le poste principal et le suit slide par slide, même quand l'orateur avance avec sa télécommande. Si le principal ne répond plus, il garde l'image et se commande seul. Les animations à l'intérieur d'une slide ne sont pas reproduites.\n- **Journal des lancements** (Conducteur › Journal) : quoi, où, à quelle heure, avec les refus et les pannes. Export CSV.\n- Manuels français et anglais complétés : conducteur, vidéo, secours, journal.",
       "assets": {
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez_Control-Setup.exe",
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez_Control-macOS-arm64.pkg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez_Control-macOS-x64.pkg"
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez_Control-Setup.exe",
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez_Control-macOS-arm64.pkg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez_Control-macOS-x64.pkg"
+      },
+      "sha256": {
+        "win-x64": "b8708b3ae5f3702f59f610a00cdc492d426701a48f4be36cec8db4f5dea6ff4c",
+        "mac-arm64": "1a3e7df8b45c635a3383cf19555cfbbfc85162a1074110129dd22d8bce818535",
+        "mac-x64": "beb4be47428f5722ada34a7cf9da200f060170fe945b6af0b320cf5f5dc3044d"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez-Manual-EN.pdf"
         }
+      },
+      "companion": {
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/monochrome-mcp-prez-1.0.0.tgz",
+        "sha256": "bd5d363cae783759236ab43793cb7d11aae6596f0623f9e94d7975a7d3551ec1"
       },
       "history": [
         {
+          "version": "1.3.0",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.3.0",
+          "platforms": [
+            "win-x64",
+            "mac-arm64",
+            "mac-x64"
+          ],
+          "assets": {
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez_Control-Setup.exe",
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez_Control-macOS-arm64.pkg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.3.0/MCP-Prez_Control-macOS-x64.pkg"
+          },
+          "sha256": {
+            "win-x64": "b8708b3ae5f3702f59f610a00cdc492d426701a48f4be36cec8db4f5dea6ff4c",
+            "mac-arm64": "1a3e7df8b45c635a3383cf19555cfbbfc85162a1074110129dd22d8bce818535",
+            "mac-x64": "beb4be47428f5722ada34a7cf9da200f060170fe945b6af0b320cf5f5dc3044d"
+          },
+          "notes": "- **Vidéos** (MP4, M4V, MOV en H.264, WebM) : choisies comme une présentation, lues en plein écran avec le son dans Edge ou Chrome. Lecture, pause, retour au début, noir ; temps lu et durée sur la carte. Ni ProRes, ni HAP. Demande l'Agent 1.3.0 sur le poste.\n- **Poste de secours** (⚙ › Poste de secours) : il ouvre le même fichier que le poste principal et le suit slide par slide, même quand l'orateur avance avec sa télécommande. Si le principal ne répond plus, il garde l'image et se commande seul. Les animations à l'intérieur d'une slide ne sont pas reproduites.\n- **Journal des lancements** (Conducteur › Journal) : quoi, où, à quelle heure, avec les refus et les pannes. Export CSV.\n- Manuels français et anglais complétés : conducteur, vidéo, secours, journal."
+        },
+        {
           "version": "1.1.0",
           "date": "2026-11-25",
-          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.1.0"
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.1.0",
+          "assets": {
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez_Control-Setup.exe",
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez_Control-macOS-arm64.pkg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/MCP-Prez_Control-macOS-x64.pkg"
+          }
         }
-      ],
-      "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.1.0/monochrome-mcp-prez-1.0.0.tgz"
-      }
+      ]
     },
     "prez-agent": {
       "name": "MCP-Prez Agent",
@@ -1141,7 +1174,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T16:57:03.320Z",
+  "updated": "2026-12-27T17:16:36.736Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "i5OE5u4kL45ZAEaVBQxTU0KS0Vzw0tuzrZ/XEMmQO5xQRs1o2TVZu5a+QkaHR1vUr0Jj+emQz5ng6PoNyYQiAQ=="
+  "signature": "QPWofo4Xwdz3rVXy8Kwf+pQo5FgQLZUwZjXxOTqCzxOq4jFwSOyJ3vxugymTR2AUloEpF+Smn51s6rpSt+TvCg=="
 }
