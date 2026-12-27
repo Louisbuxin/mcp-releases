@@ -1175,19 +1175,46 @@
     },
     "jingle": {
       "name": "MCP-Jingle",
-      "version": "0.1.0",
-      "date": "2026-12-24",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.1.0",
-      "notes": "- Première version : lancer des jingles depuis des pages de pads, à la souris ou depuis un contrôleur, avec départ immédiat.\n- Lecture des formats courants (WAV, MP3, M4A, FLAC, OGG, Opus) ; les autres (WMA, AIFF, CAF, AC3, MOV…) sont convertis automatiquement.\n- Éditeur par jingle : points d'entrée et de sortie, fondus, gain, normalisation, égaliseur, compresseur, pré-écoute.\n- Sorties vers plusieurs cartes son ; un jingle peut partir vers une ou plusieurs sorties.\n- **Enregistrer une copie avec les sons** : le show et tous ses fichiers audio dans un seul dossier.\n- **Importer depuis un autre show** MCP-Jingle, jingle par jingle, avec leurs réglages.\n- LEARN clavier, MIDI, OSC, Stream Deck, Art-Net et sACN.\n- Module Companion.",
+      "version": "0.6.0",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.6.0",
+      "notes": "- **Envois OSC et MIDI** au départ d'un jingle (éditeur, case **Envoyer**) : lancer une console lumière, un média-serveur ou Companion avec le son. Une commande par ligne : `/cue/1/go 1`, `note 60 127`, `cc 7 100`, `pc 5`. La pré-écoute n'envoie rien.\n- Le destinataire OSC et la sortie MIDI se règlent dans **Contrôleurs** ; *Tester* envoie sans lancer le son ; *Vérifier* signale les envois impossibles.\n- **Cue au timecode** : départ quand le timecode reçu passe à la valeur notée (MTC sur une entrée MIDI, ou Art-Net). Un saut de timecode ne lance pas les cues sautés. Le LTC (audio) n'est pas lu.\n- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- OSC : liste facultative des **postes admis** (adresses IP). Vide, tout le réseau reste admis, comme avant.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/MCP-Jingle-0.1.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/MCP-Jingle-0.1.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/MCP-Jingle-Setup-0.1.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/MCP-Jingle-0.6.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/MCP-Jingle-0.6.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/MCP-Jingle-Setup-0.6.0-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "9a13f09daddc58e0fb84a0e213498b180de1c7c5ce14441a830a230d4d950064",
+        "mac-x64": "92286e65fab27e064cb72988bac6687dff4b8321f31801a93ed4baece5da242a",
+        "win-x64": "35a5be79c0a93698fc20dc891db98edcc3dd2535f943ec95fcbc7ef1b98a135d"
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/monochrome-mcp-jingle-1.0.0.tgz"
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/monochrome-mcp-jingle-1.0.0.tgz",
+        "sha256": "ed8ed34682751704bd4d5c998187b3a01f6a94d0f95d116380bbab00e50dc28f"
       },
       "history": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.6.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/MCP-Jingle-0.6.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/MCP-Jingle-0.6.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/MCP-Jingle-Setup-0.6.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "9a13f09daddc58e0fb84a0e213498b180de1c7c5ce14441a830a230d4d950064",
+            "mac-x64": "92286e65fab27e064cb72988bac6687dff4b8321f31801a93ed4baece5da242a",
+            "win-x64": "35a5be79c0a93698fc20dc891db98edcc3dd2535f943ec95fcbc7ef1b98a135d"
+          },
+          "notes": "- **Envois OSC et MIDI** au départ d'un jingle (éditeur, case **Envoyer**) : lancer une console lumière, un média-serveur ou Companion avec le son. Une commande par ligne : `/cue/1/go 1`, `note 60 127`, `cc 7 100`, `pc 5`. La pré-écoute n'envoie rien.\n- Le destinataire OSC et la sortie MIDI se règlent dans **Contrôleurs** ; *Tester* envoie sans lancer le son ; *Vérifier* signale les envois impossibles.\n- **Cue au timecode** : départ quand le timecode reçu passe à la valeur notée (MTC sur une entrée MIDI, ou Art-Net). Un saut de timecode ne lance pas les cues sautés. Le LTC (audio) n'est pas lu.\n- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- OSC : liste facultative des **postes admis** (adresses IP). Vide, tout le réseau reste admis, comme avant."
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-24",
@@ -1197,7 +1224,12 @@
             "mac-x64",
             "win-x64"
           ],
-          "notes": "- Première version : lancer des jingles depuis des pages de pads, à la souris ou depuis un contrôleur, avec départ immédiat.\n- Lecture des formats courants (WAV, MP3, M4A, FLAC, OGG, Opus) ; les autres (WMA, AIFF, CAF, AC3, MOV…) sont convertis automatiquement.\n- Éditeur par jingle : points d'entrée et de sortie, fondus, gain, normalisation, égaliseur, compresseur, pré-écoute.\n- Sorties vers plusieurs cartes son ; un jingle peut partir vers une ou plusieurs sorties.\n- **Enregistrer une copie avec les sons** : le show et tous ses fichiers audio dans un seul dossier.\n- **Importer depuis un autre show** MCP-Jingle, jingle par jingle, avec leurs réglages.\n- LEARN clavier, MIDI, OSC, Stream Deck, Art-Net et sACN.\n- Module Companion."
+          "notes": "- Première version : lancer des jingles depuis des pages de pads, à la souris ou depuis un contrôleur, avec départ immédiat.\n- Lecture des formats courants (WAV, MP3, M4A, FLAC, OGG, Opus) ; les autres (WMA, AIFF, CAF, AC3, MOV…) sont convertis automatiquement.\n- Éditeur par jingle : points d'entrée et de sortie, fondus, gain, normalisation, égaliseur, compresseur, pré-écoute.\n- Sorties vers plusieurs cartes son ; un jingle peut partir vers une ou plusieurs sorties.\n- **Enregistrer une copie avec les sons** : le show et tous ses fichiers audio dans un seul dossier.\n- **Importer depuis un autre show** MCP-Jingle, jingle par jingle, avec leurs réglages.\n- LEARN clavier, MIDI, OSC, Stream Deck, Art-Net et sACN.\n- Module Companion.",
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/MCP-Jingle-0.1.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/MCP-Jingle-0.1.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.1.0/MCP-Jingle-Setup-0.1.0-x64.exe"
+          }
         }
       ]
     },
@@ -1248,7 +1280,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T17:36:33.737Z",
+  "updated": "2026-12-27T17:43:23.298Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "ptdjx6ytGOEbAAlhxpJighPfvRtgioFspmbHL1xzU2kZsSw2qFU7YxShIakN+oXAdd0FiPWCnK6Egz99KdKDBQ=="
+  "signature": "YYJ4a0HE6c64LH5LxHpWhEjM+aBuFDPDncNy+llUbv43WyvM2/Ov/fX+BpXst9YLDoMOF8Sh9cr17aOb8i0lDw=="
 }
