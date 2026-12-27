@@ -866,19 +866,37 @@
     },
     "pa-design": {
       "name": "MCP PA Design",
-      "version": "0.14.0",
-      "date": "2026-12-26",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.14.0",
-      "notes": "- **Bibliothèque de courbes cibles** : créer une cible (grave, aigu), en importer une ou prendre un relevé. Elles restent sur l'ordinateur, d'une étude à l'autre.\n- **Dossiers de relevés** : ranger par lieu, date ou étape, afficher ou masquer un dossier entier.\n- **Caler plusieurs enceintes à la suite** : « Garder la somme » de deux enceintes calées, puis y caler la suivante.\n- **Fiche des retards** : retard, gain et polarité de chaque enceinte, à copier et dans le rapport.",
+      "version": "0.15.0",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.15.0",
+      "notes": "- **Salle** (panneau de gauche › Salle) : dimensions, parois et public donnent la réverbération par octave. Elle peut aussi venir d'une mesure de la page Mesure, ou être saisie. À chaque micro : STI, C50, C80, part de son direct et niveau avec la salle.\n- **Riverains** (panneau de gauche › Riverains) : niveau du show devant une fenêtre, en dB(A) et par octave, avec le sol, un mur ou un bâtiment, et la façade de la salle. Avec le bruit de fond, l'app donne l'émergence et le niveau permis. Le show se règle au niveau voulu à un micro (102 dB(A) au départ).\n- Les deux figurent dans le rapport. Ce sont des estimations : elles ne remplacent ni une mesure sur place, ni une étude d'impact.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.14.0/MCP-PA-Design-0.14.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.14.0/MCP-PA-Design-Setup-0.14.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.15.0/MCP-PA-Design-0.15.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.15.0/MCP-PA-Design-Setup-0.15.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "8ce1d9174ab7cc2da30e0f51f60ddea968aa2b2c6eb41760d7e49ab9a712a892",
-        "win-x64": "868d421808cfde1b22f22df2bcf07a95504ed34282badfd690ddfc54f8ff18be"
+        "mac-arm64": "dfcdd6b580ca63ad964f55984e6f530ed769d36a3f58183951b1ca190c625d12",
+        "win-x64": "43c6770385fa0a812ca2eb050cc667b6c7b479f06c406d94e1fa4f8aa2c26837"
       },
       "history": [
+        {
+          "version": "0.15.0",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.15.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.15.0/MCP-PA-Design-0.15.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.15.0/MCP-PA-Design-Setup-0.15.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "dfcdd6b580ca63ad964f55984e6f530ed769d36a3f58183951b1ca190c625d12",
+            "win-x64": "43c6770385fa0a812ca2eb050cc667b6c7b479f06c406d94e1fa4f8aa2c26837"
+          },
+          "notes": "- **Salle** (panneau de gauche › Salle) : dimensions, parois et public donnent la réverbération par octave. Elle peut aussi venir d'une mesure de la page Mesure, ou être saisie. À chaque micro : STI, C50, C80, part de son direct et niveau avec la salle.\n- **Riverains** (panneau de gauche › Riverains) : niveau du show devant une fenêtre, en dB(A) et par octave, avec le sol, un mur ou un bâtiment, et la façade de la salle. Avec le bruit de fond, l'app donne l'émergence et le niveau permis. Le show se règle au niveau voulu à un micro (102 dB(A) au départ).\n- Les deux figurent dans le rapport. Ce sont des estimations : elles ne remplacent ni une mesure sur place, ni une étude d'impact."
+        },
         {
           "version": "0.14.0",
           "date": "2026-12-26",
@@ -1025,7 +1043,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T16:29:58.095Z",
+  "updated": "2026-12-27T16:36:12.578Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "rN7oOOIhj8tiiRv5kybt5y2i2j8nVo2mLVqnUVsJVWQ5ZOOvIs39DOxohXRarrTBFnu4FGuOeiiqC7dD66quCQ=="
+  "signature": "XFWli6Oy+BiW93Hc5cc8idguNx/cb+xd8EkD3LjYq+TTKG1BZvb1DjnznivfNk7v/DnlqsSc/4SLIQBIFyXOAg=="
 }
