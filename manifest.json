@@ -434,29 +434,61 @@
     },
     "pattern": {
       "name": "MCP-Pattern",
-      "version": "0.1.0",
-      "date": "2026-11-25",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pattern-v0.1.0",
+      "version": "0.4.0",
+      "date": "2026-12-27",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pattern-v0.4.0",
+      "notes": "- **Annuler / rétablir** (↶ ↷, ou Cmd/Ctrl+Z) : les 100 dernières modifications, d'une page à l'autre, y compris « Nouveau » et l'ouverture d'un projet.\n- **Fondus vers MCP-Proj…** (page Projection & blend) : largeur des fondus, gamma et bandes hors écran arrivent dans la page « Blending & masques » de MCP-Proj 0.7.0, projecteur par projecteur. Rien n'est envoyé aux projecteurs à ce moment-là. Pas disponible en portrait.\n- **Murs de MCP-LED** (page Canvas) : ajoute les murs du projet ouvert dans MCP-LED 0.4.0 comme surfaces ; refaire l'import les met à jour.\n- Les liaisons restent sur ce poste : les autres apps doivent y être ouvertes.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-0.1.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-0.1.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-0.1.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-0.4.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-0.4.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-0.4.0-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "95d543c29cc2bcf69204d8dbbca9869ec8d39c4ccef297034afef52f2e94206e",
+        "mac-x64": "1ad517178f0035ff17fc7d1cc1424c1b7b885f3bec37d3d80121571f6575b61d",
+        "win-x64": "91d48d9b0c059be8d701447fcab1d4bd21d28066e4733ef15864fe8d36ceea23"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-Manual-EN.pdf"
         }
       },
       "history": [
         {
+          "version": "0.4.0",
+          "date": "2026-12-27",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pattern-v0.4.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-0.4.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-0.4.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.4.0/MCP-Pattern-0.4.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "95d543c29cc2bcf69204d8dbbca9869ec8d39c4ccef297034afef52f2e94206e",
+            "mac-x64": "1ad517178f0035ff17fc7d1cc1424c1b7b885f3bec37d3d80121571f6575b61d",
+            "win-x64": "91d48d9b0c059be8d701447fcab1d4bd21d28066e4733ef15864fe8d36ceea23"
+          },
+          "notes": "- **Annuler / rétablir** (↶ ↷, ou Cmd/Ctrl+Z) : les 100 dernières modifications, d'une page à l'autre, y compris « Nouveau » et l'ouverture d'un projet.\n- **Fondus vers MCP-Proj…** (page Projection & blend) : largeur des fondus, gamma et bandes hors écran arrivent dans la page « Blending & masques » de MCP-Proj 0.7.0, projecteur par projecteur. Rien n'est envoyé aux projecteurs à ce moment-là. Pas disponible en portrait.\n- **Murs de MCP-LED** (page Canvas) : ajoute les murs du projet ouvert dans MCP-LED 0.4.0 comme surfaces ; refaire l'import les met à jour.\n- Les liaisons restent sur ce poste : les autres apps doivent y être ouvertes."
+        },
+        {
           "version": "0.1.0",
           "date": "2026-11-25",
-          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pattern-v0.1.0"
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pattern-v0.1.0",
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-0.1.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-0.1.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.1.0/MCP-Pattern-0.1.0-x64.exe"
+          }
         }
       ]
     },
@@ -919,7 +951,7 @@
       ]
     }
   },
-  "updated": "2026-12-27T16:11:16.703Z",
+  "updated": "2026-12-27T16:17:24.616Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "MS9ffD4mAnVWWpou83ldTAUDuChZno1tzr4iHr42wikjjIhdNNwpg/Slsjc3BZ/5v0Ko0vl4Tjy9iZZbn/+aAw=="
+  "signature": "xYcaLSwO1dWZgyAoeED7gtqI+NBtQfwK5cP/oZLfuQMZd1uZdwFXxQqb3XQLCkar34snV6i0Be8ylU0uDPFaDA=="
 }
