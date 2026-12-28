@@ -427,35 +427,56 @@
     },
     "proj": {
       "name": "MCP-Proj",
-      "version": "0.7.0",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.7.0",
-      "notes": "- Reçoit les **fondus et masques de MCP-Pattern** 0.4.0 dans « Blending & masques ». Les coins et les masques faits à la main restent ; l'envoi au projecteur se fait toujours avec le bouton de cette page.",
+      "version": "0.8.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.8.0",
+      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.16.0) : ajouter ou corriger la liste des projecteurs (nom, protocole, adresse IP, groupe). Une adresse ou un nom en double est refusé. Aucune commande aux projecteurs, aucun mot de passe lu ou écrit.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.7.0/MCP-Proj-0.7.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.7.0/MCP-Proj-0.7.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.7.0/MCP-Proj-0.7.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-0.8.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-0.8.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-0.8.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "1b0739e8fb1485cb595ed63e01e0475905fa79e24630a8591b4e9c260855bf3e",
-        "mac-x64": "7e702d7c3407cf6b283c3f9d5525ab72e993212fc0ef1d34e2a715584a6a0d4f",
-        "win-x64": "71cfa9a05a7e3bf59f723930581a23e033ef9c647e17d13682b38d8eb8af2630"
+        "mac-arm64": "6e1e3b6d38c9f7acbb57456ef145f9c0e4370c8fa211c584808af126f08ad2c3",
+        "mac-x64": "fe06d4d7419e1edf7f0696faddf37c2329a30ba917ce8d149ca9a06777538c25",
+        "win-x64": "756e8a464643125d42e6700eea4eb43f652f77cbfb845d2fb3e488d6240f4c66"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.7.0/MCP-Proj-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.7.0/MCP-Proj-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.7.0/MCP-Proj-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.7.0/MCP-Proj-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.7.0/monochrome-mcp-proj-1.0.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/monochrome-mcp-proj-1.0.0.tgz",
         "sha256": "0546e7f4847c77854a58371298997a46d4f2ee14e266ed1327c3e2c19627f05d"
       },
       "history": [
+        {
+          "version": "0.8.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.8.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-0.8.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-0.8.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-0.8.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "6e1e3b6d38c9f7acbb57456ef145f9c0e4370c8fa211c584808af126f08ad2c3",
+            "mac-x64": "fe06d4d7419e1edf7f0696faddf37c2329a30ba917ce8d149ca9a06777538c25",
+            "win-x64": "756e8a464643125d42e6700eea4eb43f652f77cbfb845d2fb3e488d6240f4c66"
+          },
+          "notes": "- **Préparation par IA** (avec MCP-Launcher 0.16.0) : ajouter ou corriger la liste des projecteurs (nom, protocole, adresse IP, groupe). Une adresse ou un nom en double est refusé. Aucune commande aux projecteurs, aucun mot de passe lu ou écrit."
+        },
         {
           "version": "0.7.0",
           "date": "2026-12-27",
@@ -1385,7 +1406,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T19:42:15.699Z",
+  "updated": "2026-12-28T19:46:14.123Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "GrDCKdFrqJC2y4VCbynMDYUr7eRR7LXlainHv4P+T+lZUqBEf80BuDxf522g23kAxhZfxk56BrAud6Q0bk4sCQ=="
+  "signature": "vE82tMvLkWYmA4+R8a9nj7RU05LL2zIsDsqritvJb7eE5y8TwLnu2qv5q8SlSCoULfsE4U+sQFGLmoD+IkxuDg=="
 }
