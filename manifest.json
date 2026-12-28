@@ -1093,19 +1093,37 @@
     },
     "net": {
       "name": "MCP-NET",
-      "version": "0.6.0",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.6.0",
-      "notes": "- **Rapport PDF** (Vue d'ensemble › Alertes) : alertes, appareils présents avec leur switch et leur port, écarts avec la référence, switchs, univers Art-Net et sACN, NDI, Dante, PTP, latence et dernier test Internet.\n- **Module Companion** : état du réseau, écarts avec la référence, appareil absent, latence et Internet sur les boutons du Stream Deck ; lancer un scan. Il se construit dans `companion-module-monochrome-mcp-net` (`npm install`, `npm run package`), puis s'installe depuis le Launcher.",
+      "version": "0.7.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.7.0",
+      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : nommer les appareils et préparer la liste des adresses prévues (page Référence). Une nouvelle liste reste en pause jusqu'à ce que tu l'actives. Aucun appareil n'est réglé.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.6.0/MCP-NET-0.6.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.6.0/MCP-NET-Setup-0.6.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.0/MCP-NET-0.7.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.0/MCP-NET-Setup-0.7.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "af60b9b869028772f72172b1fec352adc152705b2fca0e4a9922512d4b710269",
-        "win-x64": "46f39340ab91c3627491d0701e1804174bb7edd6d314ddd644bf856776e475bd"
+        "mac-arm64": "83cb896b1403db5d8a1fe3b7eb2cfdd7d9bb2790f479a39f31a4c641ace468a4",
+        "win-x64": "6c968c4f29c6d1dc609478e48a4a01ccd7866217c47c664854277f1342b67481"
       },
       "history": [
+        {
+          "version": "0.7.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.7.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.0/MCP-NET-0.7.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.0/MCP-NET-Setup-0.7.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "83cb896b1403db5d8a1fe3b7eb2cfdd7d9bb2790f479a39f31a4c641ace468a4",
+            "win-x64": "6c968c4f29c6d1dc609478e48a4a01ccd7866217c47c664854277f1342b67481"
+          },
+          "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : nommer les appareils et préparer la liste des adresses prévues (page Référence). Une nouvelle liste reste en pause jusqu'à ce que tu l'actives. Aucun appareil n'est réglé."
+        },
         {
           "version": "0.6.0",
           "date": "2026-12-27",
@@ -1445,7 +1463,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T20:05:44.051Z",
+  "updated": "2026-12-28T20:07:25.952Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "6k4GHRsWoSHNWNHPiRl5zBxc35PI1G77McKcTR+nURaNw83HlzkHeq3BcmFbSXMLsbpCskaC9xswt0AL7GXuCQ=="
+  "signature": "Ozn0/YXLwx25aiGW8QZc0Un8l2ER9dSaSvE0L770ZrPSZZd0YAQ7TOK8lM4EMAyixO5Tj/q+k1zTMavSu/+CAw=="
 }
