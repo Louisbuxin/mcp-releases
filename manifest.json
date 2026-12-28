@@ -1205,19 +1205,37 @@
     },
     "pa-design": {
       "name": "MCP PA Design",
-      "version": "0.15.0",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.15.0",
-      "notes": "- **Salle** (panneau de gauche › Salle) : dimensions, parois et public donnent la réverbération par octave. Elle peut aussi venir d'une mesure de la page Mesure, ou être saisie. À chaque micro : STI, C50, C80, part de son direct et niveau avec la salle.\n- **Riverains** (panneau de gauche › Riverains) : niveau du show devant une fenêtre, en dB(A) et par octave, avec le sol, un mur ou un bâtiment, et la façade de la salle. Avec le bruit de fond, l'app donne l'émergence et le niveau permis. Le show se règle au niveau voulu à un micro (102 dB(A) au départ).\n- Les deux figurent dans le rapport. Ce sont des estimations : elles ne remplacent ni une mesure sur place, ni une étude d'impact.",
+      "version": "0.16.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.16.0",
+      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.16.0) : importer un plan, chercher une enceinte, placer ou déplacer scène, solides, zones d'écoute, enceintes et micros. Chaque demande s'annule avec **Annuler**.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.15.0/MCP-PA-Design-0.15.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.15.0/MCP-PA-Design-Setup-0.15.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.16.0/MCP-PA-Design-0.16.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.16.0/MCP-PA-Design-Setup-0.16.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "dfcdd6b580ca63ad964f55984e6f530ed769d36a3f58183951b1ca190c625d12",
-        "win-x64": "43c6770385fa0a812ca2eb050cc667b6c7b479f06c406d94e1fa4f8aa2c26837"
+        "mac-arm64": "b9d1f8a74fef26efa0f83b2e33193e5da69d7f50fccffe1d43afa7b83a84b92c",
+        "win-x64": "68943ba47ec7440dec6d031b50f16029746450971c103c1725d3f8ed18297178"
       },
       "history": [
+        {
+          "version": "0.16.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.16.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.16.0/MCP-PA-Design-0.16.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.16.0/MCP-PA-Design-Setup-0.16.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "b9d1f8a74fef26efa0f83b2e33193e5da69d7f50fccffe1d43afa7b83a84b92c",
+            "win-x64": "68943ba47ec7440dec6d031b50f16029746450971c103c1725d3f8ed18297178"
+          },
+          "notes": "- **Préparation par IA** (avec MCP-Launcher 0.16.0) : importer un plan, chercher une enceinte, placer ou déplacer scène, solides, zones d'écoute, enceintes et micros. Chaque demande s'annule avec **Annuler**."
+        },
         {
           "version": "0.15.0",
           "date": "2026-12-27",
@@ -1502,7 +1520,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T20:13:16.517Z",
+  "updated": "2026-12-28T20:13:50.687Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "PI4ANQYkqqaBfEr77irIBSSka+laZRdoHik/76LRNDc05Y9MDyGWzRIZyudYDh+j3L65E5DmRgcVA/J4ETBcDw=="
+  "signature": "qSyf4yfong5lJFYDDk/4ft7IxydjTdcp9oLkBothSe+P59kDMCYpj7UUw1ij9q1cpuFBntSZ6p6nv3pXmSgEDA=="
 }
