@@ -939,33 +939,51 @@
     },
     "com": {
       "name": "MCP-COM",
-      "version": "0.3.0",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/com-v0.3.0",
-      "notes": "- **HUB de secours** (régie, page Réglages) : un poste garde la copie des réglages et prend la main tout seul si le HUB ne répond plus. Les autres postes le suivent. Le HUB revenu attend que tu lui rendes la main, avec les réglages changés entre-temps.\n- **Retour programme (IFB)**, page Panneaux : un port entend un programme en permanence, qui baisse quand quelqu'un lui parle en direct.\n- **Ouverture à la voix (VOX)**, page Panneaux : un port n'est entendu qu'au-dessus d'un seuil. Pour les lignes 4 fils ou 2 fils qui soufflent.\n- IFB et VOX sont enregistrés dans les shows. Un ancien show garde les réglages en place.\n- Un poste ou un HUB débranché sans prévenir est détecté en quelques secondes.\n- **Module Companion 0.3.0** : adresse du HUB de secours et variable `hub_mode`. À reconstruire et réimporter.\n- **Sécurité** : dépendance de construction du module audio mise à jour (`tar`).\n- À faire : mettre à jour le HUB et le poste de secours en 0.3.0. Les postes en 0.2 suivent aussi, mais bien plus lentement si le HUB est débranché d'un coup : mets-les tous à jour.\n- Pas encore essayé sur Mac, Windows ou de vraies cartes son : fais un essai de relais avant un show.",
+      "version": "0.4.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/com-v0.4.0",
+      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : créer et nommer les groupes, préparer un panneau web et ses touches. Un panneau en ligne ne change pas, aucun micro n'est ouvert, et les liens des panneaux ne sont jamais transmis.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.3.0/MCP-COM-0.3.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.3.0/MCP-COM-Setup-0.3.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-0.4.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Setup-0.4.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "e1a0af9bb11e9c43aecc8b2f0f9272050cb612d89db4b6c2db7d10965330458e",
-        "win-x64": "e5334fa5e2fa1b376eca96f0ff4073407f8ba64a60b98408092a392831c02fb1"
+        "mac-arm64": "230cdc76f8c1518020038ad5c70c524ed7fd7248aceda7086dc4421a2ac92365",
+        "win-x64": "3f8c3af544447d0516a34aed67d98ae4dff55c2d5e4fa6c4a4c940bbc6684036"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.3.0/MCP-COM-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.3.0/MCP-COM-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.3.0/MCP-COM-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.3.0/MCP-COM-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.3.0/monochrome-mcp-com-0.1.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/monochrome-mcp-com-0.1.0.tgz",
         "sha256": "0b80af686c9a74ea311421e33896b38990c05e46a85e98599a78a0bf28c6d85b"
       },
       "history": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/com-v0.4.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-0.4.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Setup-0.4.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "230cdc76f8c1518020038ad5c70c524ed7fd7248aceda7086dc4421a2ac92365",
+            "win-x64": "3f8c3af544447d0516a34aed67d98ae4dff55c2d5e4fa6c4a4c940bbc6684036"
+          },
+          "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : créer et nommer les groupes, préparer un panneau web et ses touches. Un panneau en ligne ne change pas, aucun micro n'est ouvert, et les liens des panneaux ne sont jamais transmis."
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-27",
@@ -1484,7 +1502,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T20:11:33.021Z",
+  "updated": "2026-12-28T20:13:16.517Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "GFquBRQxOugP2MJ6VWdVpojFlZAI2NNeoNCY3vuntkk1XuupJsSBpWiOzjI7DjHfKwG4FPA/YWMrdNo5UGCFDQ=="
+  "signature": "PI4ANQYkqqaBfEr77irIBSSka+laZRdoHik/76LRNDc05Y9MDyGWzRIZyudYDh+j3L65E5DmRgcVA/J4ETBcDw=="
 }
