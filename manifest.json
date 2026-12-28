@@ -1017,23 +1017,41 @@
     },
     "led": {
       "name": "MCP-LED",
-      "version": "0.5.0",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.5.0",
-      "notes": "- **NovaStar COEX (MX, CX)** : nouveau type de processeur. Luminosité, cd/m², température de couleur, gains R, V, B, noir, gel, mires et presets, depuis MCP-LED, les scènes et Companion.\n- **Recherche sur le réseau** : les COEX sont trouvés aussi (port 8001).\n- **Surveillance** des COEX : modules, températures, ventilateurs, cartes, processeur de secours et perte du signal d'entrée.\n- VMP ne doit pas occuper l'appareil. La disposition du mur se règle toujours dans VMP.\n- **Sécurité** : un nom d'entrée ou de preset lu dans un processeur ne peut plus injecter de code dans la page.\n- Le pilote COEX suit la documentation officielle NovaStar ; il n'a pas encore été essayé sur du matériel.",
+      "version": "0.7.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.7.0",
+      "notes": "- **NovaStar COEX : choix de l'entrée** depuis la page Processeurs. La liste indique les entrées sans signal ; rien ne change avant l'appui sur **Passer**. S'il y a plusieurs calques ou écrans, chacun a sa ligne.\n- **Module Companion 0.4.0** : action pour changer d'entrée, et entrée affichée en variable.\n- Suit la documentation officielle NovaStar ; pas encore essayé sur du matériel.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.5.0/MCP-LED-0.5.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.5.0/MCP-LED-Setup-0.5.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.7.0/MCP-LED-0.7.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.7.0/MCP-LED-Setup-0.7.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "991dfb207397a0fc6cf6bf03eb537f9b1fae1cdd4381c2b2d50f2567ad119ffa",
-        "win-x64": "0eb09838c97541956a2ba68d7db95054d8ab6889a0cd238033b66cf9174a9a9c"
+        "mac-arm64": "50a8caf4e34618a38c1792a62384644bb847f62c15a74d78187e3d36e6167cf9",
+        "win-x64": "958c87eba2948afa4312d67105ca499d24ab99c6e589d03e7dec076488eed4db"
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.5.0/monochrome-mcp-led-0.1.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.7.0/monochrome-mcp-led-0.1.0.tgz",
         "sha256": "f2f51b95742da8b47dc32f09290b634093d98a94def7f481992a719f0bcd340e"
       },
       "history": [
+        {
+          "version": "0.7.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.7.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.7.0/MCP-LED-0.7.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.7.0/MCP-LED-Setup-0.7.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "50a8caf4e34618a38c1792a62384644bb847f62c15a74d78187e3d36e6167cf9",
+            "win-x64": "958c87eba2948afa4312d67105ca499d24ab99c6e589d03e7dec076488eed4db"
+          },
+          "notes": "- **NovaStar COEX : choix de l'entrée** depuis la page Processeurs. La liste indique les entrées sans signal ; rien ne change avant l'appui sur **Passer**. S'il y a plusieurs calques ou écrans, chacun a sa ligne.\n- **Module Companion 0.4.0** : action pour changer d'entrée, et entrée affichée en variable.\n- Suit la documentation officielle NovaStar ; pas encore essayé sur du matériel."
+        },
         {
           "version": "0.5.0",
           "date": "2026-12-27",
@@ -1427,7 +1445,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T19:48:17.710Z",
+  "updated": "2026-12-28T20:05:44.051Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "aI9g72DC93U2sGcyO4motn0ySyYGQdZwz+XCmQRKqgtNh4Sf/Me3H+TqZyvAwNGh0rlqkjTWjEPYhiDNvzoMAQ=="
+  "signature": "6k4GHRsWoSHNWNHPiRl5zBxc35PI1G77McKcTR+nURaNw83HlzkHeq3BcmFbSXMLsbpCskaC9xswt0AL7GXuCQ=="
 }
