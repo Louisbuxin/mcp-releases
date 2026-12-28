@@ -1436,25 +1436,46 @@
     },
     "jingle": {
       "name": "MCP-Jingle",
-      "version": "0.6.0",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.6.0",
-      "notes": "- **Envois OSC et MIDI** au départ d'un jingle (éditeur, case **Envoyer**) : lancer une console lumière, un média-serveur ou Companion avec le son. Une commande par ligne : `/cue/1/go 1`, `note 60 127`, `cc 7 100`, `pc 5`. La pré-écoute n'envoie rien.\n- Le destinataire OSC et la sortie MIDI se règlent dans **Contrôleurs** ; *Tester* envoie sans lancer le son ; *Vérifier* signale les envois impossibles.\n- **Cue au timecode** : départ quand le timecode reçu passe à la valeur notée (MTC sur une entrée MIDI, ou Art-Net). Un saut de timecode ne lance pas les cues sautés. Le LTC (audio) n'est pas lu.\n- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- OSC : liste facultative des **postes admis** (adresses IP). Vide, tout le réseau reste admis, comme avant.",
+      "version": "0.7.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.7.0",
+      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : ajouter des sons ou un dossier, régler nom, repère, niveau et fondus, créer des pages, compléter la cue list. Annulable. Rien n'est joué, et aucun départ à l'heure ou au timecode n'est créé.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/MCP-Jingle-0.6.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/MCP-Jingle-0.6.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/MCP-Jingle-Setup-0.6.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/MCP-Jingle-0.7.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/MCP-Jingle-0.7.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/MCP-Jingle-Setup-0.7.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "9a13f09daddc58e0fb84a0e213498b180de1c7c5ce14441a830a230d4d950064",
-        "mac-x64": "92286e65fab27e064cb72988bac6687dff4b8321f31801a93ed4baece5da242a",
-        "win-x64": "35a5be79c0a93698fc20dc891db98edcc3dd2535f943ec95fcbc7ef1b98a135d"
+        "mac-arm64": "473f53a01cee16c62e92aa4316eb569225f1ddd23b9f7d179da05a0366065ab7",
+        "mac-x64": "047e8c46ee115e0143261dcfa6636db1113a6b21167d7610d41326edd9a9715b",
+        "win-x64": "b1d97f82df16c61f3df780ca62a1b93425932ea0559071251dca82d1cbfeb6ab"
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.6.0/monochrome-mcp-jingle-1.0.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/monochrome-mcp-jingle-1.0.0.tgz",
         "sha256": "ed8ed34682751704bd4d5c998187b3a01f6a94d0f95d116380bbab00e50dc28f"
       },
       "history": [
+        {
+          "version": "0.7.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.7.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/MCP-Jingle-0.7.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/MCP-Jingle-0.7.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/MCP-Jingle-Setup-0.7.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "473f53a01cee16c62e92aa4316eb569225f1ddd23b9f7d179da05a0366065ab7",
+            "mac-x64": "047e8c46ee115e0143261dcfa6636db1113a6b21167d7610d41326edd9a9715b",
+            "win-x64": "b1d97f82df16c61f3df780ca62a1b93425932ea0559071251dca82d1cbfeb6ab"
+          },
+          "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : ajouter des sons ou un dossier, régler nom, repère, niveau et fondus, créer des pages, compléter la cue list. Annulable. Rien n'est joué, et aucun départ à l'heure ou au timecode n'est créé."
+        },
         {
           "version": "0.6.0",
           "date": "2026-12-27",
@@ -1562,7 +1583,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T20:15:06.981Z",
+  "updated": "2026-12-28T20:15:26.397Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "SLWhW3DxrIT6bjtAJF2dNf6O5DSYupSZpQFsw/OTuLAmG1ESgZiLb5vGWfiTnRn6WTfHpMXFp0rl7eVfsuFmDw=="
+  "signature": "6b3YolvilbTrh2ppBhm9NinHbVN0Ty7E4UZAqAroRBs+dN8mTq26BoOMeMS+iqMTt9iCXVCOWY//7gDVmlY9AA=="
 }
