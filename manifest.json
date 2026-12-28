@@ -1475,27 +1475,48 @@
     },
     "dmx": {
       "name": "MCP-DMX",
-      "version": "0.6.1",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/dmx-v0.6.1",
-      "notes": "- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- OSC : liste facultative des **postes admis** (adresses IP). Vide, tout le réseau reste admis, comme avant.",
+      "version": "0.7.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/dmx-v0.7.0",
+      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : chercher un projecteur, importer un fichier GDTF, préparer le patch. Une adresse ou un numéro déjà pris est refusé. Impossible quand la sortie DMX est allumée.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-0.6.1-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-0.6.1-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-Setup-0.6.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-0.7.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-0.7.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-Setup-0.7.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "924663342290de0e768e4548a4032ddfaded2ccf8a3923aea9981a4254654cf0",
-        "mac-x64": "300e06ab046039c5438fe085876dc067b2a394d3f81377098ca1eb46d4674b79",
-        "win-x64": "d7cf7c7900845f309375c511525d401503976a07e712c01b47cbc995323b0b2b"
+        "mac-arm64": "3d78fc6bd0340280c9719d0e1a05e311eba9f8921c43be9906d89dece60817fe",
+        "mac-x64": "251f56f0857d0b4dec23237dcc953e3f42eab6633d5106e6f78df7f9d85ca3d8",
+        "win-x64": "a5009f53072a197c27791a637e4a56369b32f319feb6c9673f4de3ca4c6fbc12"
       },
       "docs": {
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.6.1/MCP-DMX-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-Manual-EN.pdf"
         }
       },
       "history": [
+        {
+          "version": "0.7.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/dmx-v0.7.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-0.7.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-0.7.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-Setup-0.7.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "3d78fc6bd0340280c9719d0e1a05e311eba9f8921c43be9906d89dece60817fe",
+            "mac-x64": "251f56f0857d0b4dec23237dcc953e3f42eab6633d5106e6f78df7f9d85ca3d8",
+            "win-x64": "a5009f53072a197c27791a637e4a56369b32f319feb6c9673f4de3ca4c6fbc12"
+          },
+          "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : chercher un projecteur, importer un fichier GDTF, préparer le patch. Une adresse ou un numéro déjà pris est refusé. Impossible quand la sortie DMX est allumée."
+        },
         {
           "version": "0.6.1",
           "date": "2026-12-27",
@@ -1520,7 +1541,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T20:14:54.626Z",
+  "updated": "2026-12-28T20:14:59.663Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "mA+i64Qhw4j+jntsOefYxYdx0659+XgmgZrfGgBPmUOe8aM6IHjrcOSQfcA/lC76sLlxpYO14K+n5Tz2Zr34BA=="
+  "signature": "M2Vv29WqS3yfCzftzHiUysJtgb4pB6bkdMCqOaeFcu/PTFcRbN18YqO08imCIf8TBWP/DqHugvikmgS8pmi4AA=="
 }
