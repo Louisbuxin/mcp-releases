@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.15.0",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.15.0",
-      "notes": "- **Plusieurs actions en même temps** : pendant une construction, une publication ou un téléchargement, les boutons des autres apps répondent (lancer, installer, construire, publier, notes de version). Avant, l'écran était redessiné sans arrêt et les clics se perdaient.\n- Une app en cours de construction ou de publication peut être **lancée**.\n- Ce qui ne peut pas se faire ensemble attend son tour, et c'est écrit : MCP-Prez Control et Agent (mêmes sources), et « Mettre à jour les sources » pendant une construction.\n- Deux publications en même temps ne se gênent plus.\n- Quand le Launcher s'installe lui-même, il attend la fin des autres actions avant de se fermer.",
+      "version": "0.18.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.18.0",
+      "notes": "- **Fichier de show** : **Enregistrer un show…** met le projet en cours de onze apps dans un seul fichier `.mcpshow` ; **Ouvrir un show…** le remet en place et relance les apps. Les boutons sont sur la ligne Spectacles.\n- Les réglages du poste ne changent pas : ports, contrôleurs, sorties, identités. Une copie de sécurité est faite avant chaque ouverture.\n- Les allumages programmés de MCP-Proj reviennent à l'arrêt, à réactiver. Les projecteurs GDTF de MCP-DMX et les shows de MCP-COM s'ajoutent à ceux du poste.\n- Le fichier contient les mots de passe des caméras et des projecteurs : un mot de passe peut le protéger.\n- MCP-Prez : le conducteur revient en entier sur le même Control. Sur un autre, seul celui de la première salle apparaît, avec les postes à rechoisir.\n- Pas inclus : MCP-MATRIX et MCP-CAM-SCOPE, les salles de MCP-Prez, ses présentations, et les sons de MCP-Jingle rangés ailleurs.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.15.0/MCP-Launcher-0.15.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.15.0/MCP-Launcher-0.15.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.15.0/MCP-Launcher-0.15.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.18.0/MCP-Launcher-0.18.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.18.0/MCP-Launcher-0.18.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.18.0/MCP-Launcher-0.18.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "dcdcb251bebaf8636a6388f8c4571a3a36a5c277dddf462b865cb92282988d34",
-        "mac-x64": "ca0f6989344f92178404161b65a8eadcb30821e49c2618127796802324eed8c6",
-        "win-x64": "e54c8bcce58bec2134bc15e9c5915a57f1b3f727c3537825429289fa207bbaee"
+        "mac-arm64": "aa4deaa27efe3ee55bfe1e982b40495bc90f29158fcaf0cdcce15694cc754274",
+        "mac-x64": "afb4e23f297c3eb0fa257a2fa22102b743e77b53a8a3ac73cd8a83b74ffa98e0",
+        "win-x64": "1dd38cccbcde2bb49c216e271e729cb447dce10588343268dda855e2ad6659b8"
       },
       "history": [
+        {
+          "version": "0.18.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.18.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.18.0/MCP-Launcher-0.18.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.18.0/MCP-Launcher-0.18.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.18.0/MCP-Launcher-0.18.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "aa4deaa27efe3ee55bfe1e982b40495bc90f29158fcaf0cdcce15694cc754274",
+            "mac-x64": "afb4e23f297c3eb0fa257a2fa22102b743e77b53a8a3ac73cd8a83b74ffa98e0",
+            "win-x64": "1dd38cccbcde2bb49c216e271e729cb447dce10588343268dda855e2ad6659b8"
+          },
+          "notes": "- **Fichier de show** : **Enregistrer un show…** met le projet en cours de onze apps dans un seul fichier `.mcpshow` ; **Ouvrir un show…** le remet en place et relance les apps. Les boutons sont sur la ligne Spectacles.\n- Les réglages du poste ne changent pas : ports, contrôleurs, sorties, identités. Une copie de sécurité est faite avant chaque ouverture.\n- Les allumages programmés de MCP-Proj reviennent à l'arrêt, à réactiver. Les projecteurs GDTF de MCP-DMX et les shows de MCP-COM s'ajoutent à ceux du poste.\n- Le fichier contient les mots de passe des caméras et des projecteurs : un mot de passe peut le protéger.\n- MCP-Prez : le conducteur revient en entier sur le même Control. Sur un autre, seul celui de la première salle apparaît, avec les postes à rechoisir.\n- Pas inclus : MCP-MATRIX et MCP-CAM-SCOPE, les salles de MCP-Prez, ses présentations, et les sons de MCP-Jingle rangés ailleurs."
+        },
         {
           "version": "0.15.0",
           "date": "2026-12-27",
@@ -1541,7 +1562,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T20:14:59.663Z",
+  "updated": "2026-12-28T20:15:06.981Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "M2Vv29WqS3yfCzftzHiUysJtgb4pB6bkdMCqOaeFcu/PTFcRbN18YqO08imCIf8TBWP/DqHugvikmgS8pmi4AA=="
+  "signature": "SLWhW3DxrIT6bjtAJF2dNf6O5DSYupSZpQFsw/OTuLAmG1ESgZiLb5vGWfiTnRn6WTfHpMXFp0rl7eVfsuFmDw=="
 }
