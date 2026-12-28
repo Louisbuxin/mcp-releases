@@ -673,31 +673,52 @@
     },
     "prez-agent": {
       "name": "MCP-Prez Agent",
-      "version": "1.3.0",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-agent-v1.3.0",
-      "notes": "- **Vidéos** (MP4, M4V, MOV en H.264, WebM) : choisies comme une présentation, lues en plein écran avec le son dans Edge ou Chrome. Lecture, pause, retour au début, noir ; temps lu et durée sur la carte. Ni ProRes, ni HAP. Demande l'Agent 1.3.0 sur le poste.\n- **Poste de secours** (⚙ › Poste de secours) : il ouvre le même fichier que le poste principal et le suit slide par slide, même quand l'orateur avance avec sa télécommande. Si le principal ne répond plus, il garde l'image et se commande seul. Les animations à l'intérieur d'une slide ne sont pas reproduites.\n- **Journal des lancements** (Conducteur › Journal) : quoi, où, à quelle heure, avec les refus et les pannes. Export CSV.\n- Manuels français et anglais complétés : conducteur, vidéo, secours, journal.",
+      "version": "1.4.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-agent-v1.4.0",
+      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : compléter le conducteur (heures, orateurs, fichiers de la médiathèque, ordre). Un passage lancé ou terminé ne change pas, et rien n'est ouvert sur les postes.\n- Le mot de passe du dashboard n'est pas donné à l'IA : le Control crée une clé à part (`ai-access.key`, dans son dossier de données), lue par MCP-Launcher sur ce poste et limitée au conducteur.",
       "assets": {
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.3.0/MCP-Prez_Agent-Setup.exe",
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.3.0/MCP-Prez_Agent-macOS-arm64.pkg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.3.0/MCP-Prez_Agent-macOS-x64.pkg"
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez_Agent-Setup.exe",
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez_Agent-macOS-arm64.pkg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez_Agent-macOS-x64.pkg"
       },
       "sha256": {
-        "win-x64": "7a71cba42fa17e799bfc67cbc5e9d83f2d8ecb857aa007968ae652aa10e219f6",
-        "mac-arm64": "204c8867cd309972fa272834f783da217feb7f1480994d9b7e9b05a3b0b26f1c",
-        "mac-x64": "bf666b5d0fc14043ae55dd19ed71c6a7e0e388d64ad38d713bd1dca0e2872270"
+        "win-x64": "fe47390b4354b1a59596c5d1ebf5a43f3bcacc10c641b94bce74451d242b855e",
+        "mac-arm64": "6637c095151eb62bd57f749486aa7a29cc881708497cfef8798219e7df935824",
+        "mac-x64": "6cc03f913b3df951d7b8bcddbec2af1cfe60794cd575dcc923d5d220215a436a"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.3.0/MCP-Prez-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.3.0/MCP-Prez-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.3.0/MCP-Prez-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.3.0/MCP-Prez-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez-Manual-EN.pdf"
         }
       },
       "history": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-agent-v1.4.0",
+          "platforms": [
+            "win-x64",
+            "mac-arm64",
+            "mac-x64"
+          ],
+          "assets": {
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez_Agent-Setup.exe",
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez_Agent-macOS-arm64.pkg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-agent-v1.4.0/MCP-Prez_Agent-macOS-x64.pkg"
+          },
+          "sha256": {
+            "win-x64": "fe47390b4354b1a59596c5d1ebf5a43f3bcacc10c641b94bce74451d242b855e",
+            "mac-arm64": "6637c095151eb62bd57f749486aa7a29cc881708497cfef8798219e7df935824",
+            "mac-x64": "6cc03f913b3df951d7b8bcddbec2af1cfe60794cd575dcc923d5d220215a436a"
+          },
+          "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : compléter le conducteur (heures, orateurs, fichiers de la médiathèque, ordre). Un passage lancé ou terminé ne change pas, et rien n'est ouvert sur les postes.\n- Le mot de passe du dashboard n'est pas donné à l'IA : le Control crée une clé à part (`ai-access.key`, dans son dossier de données), lue par MCP-Launcher sur ce poste et limitée au conducteur."
+        },
         {
           "version": "1.3.0",
           "date": "2026-12-27",
@@ -1322,7 +1343,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T19:36:16.037Z",
+  "updated": "2026-12-28T19:37:35.407Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "ekq7ybgsRT/Qfj0uRkCv8OdteL4QEy+psugyfnkc3z9UX+FfaoYpQ+R5X6OZPPyPg+xddsRIZwlFHrJVrGAdCA=="
+  "signature": "mlWHEkfi/hN1GrnOdi2fGV/nX6X4MC1OtZWQVoTTuGNPLw3f5a4DM3eer/c3bbhDHDBdiPe9P1Ug+K4qh31TBQ=="
 }
