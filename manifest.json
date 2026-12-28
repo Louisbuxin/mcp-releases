@@ -1286,21 +1286,42 @@
     },
     "matrix": {
       "name": "MCP-MATRIX",
-      "version": "0.3.0",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.3.0",
-      "notes": "- **Annuler / rétablir** (↶ ↷, ou Cmd/Ctrl+Z) : les 100 dernières modifications, y compris « Nouveau », « Ouvrir » et « Lire la matrice ». Ne change que la configuration ouverte : ce qui est déjà envoyé à la matrice y reste.\n- **Labels en CSV** (pages Labels) : exporter, modifier dans Excel ou Numbers, importer. Tout le fichier est vérifié avant ; à la moindre erreur rien ne change et la ligne est indiquée.\n- **Étiquettes des touches** (page *Touches des postes*) : bandes à la taille des touches, pour un poste ou tous, à imprimer et découper.\n- Une modification refusée ne laisse plus rien à moitié fait.",
+      "version": "0.4.0",
+      "date": "2026-12-28",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.4.0",
+      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : labels, fonction des ports libres, touches des postes, membres des party lines et groupes. Seulement dans la configuration ouverte, annulable : l'envoi à la matrice reste ton geste.\n- L'app de bureau prend l'adresse locale 127.0.0.1:8734 (une autre si elle est déjà prise).",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.3.0/MCP-MATRIX-0.3.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.3.0/MCP-MATRIX-0.3.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.3.0/MCP-MATRIX-Setup-0.3.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.4.0/MCP-MATRIX-0.4.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.4.0/MCP-MATRIX-0.4.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.4.0/MCP-MATRIX-Setup-0.4.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "326e913cb0274e858a498b006bb4954112a524122b3f21b41c906b24882e854e",
-        "mac-x64": "5fc5f38f7172807df7f3692f11ce8be847951df43538b0f87effafda24560c8c",
-        "win-x64": "80583ff04239109b04fbcd6abf00fa223f85215443f04d629c822c0b86911611"
+        "mac-arm64": "4a04b7e9170c4f03345a267ff84252784c861b581e185622efc6babd230bb6fe",
+        "mac-x64": "325f75bd025edf4884692afc5f191bd05afa1a00e4426ecfd94df161748b314c",
+        "win-x64": "e57e6c9a5edfa09d9fab74105086e842bc4045a098fb41d51ad608480505d46b"
       },
       "history": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-28",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.4.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.4.0/MCP-MATRIX-0.4.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.4.0/MCP-MATRIX-0.4.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.4.0/MCP-MATRIX-Setup-0.4.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "4a04b7e9170c4f03345a267ff84252784c861b581e185622efc6babd230bb6fe",
+            "mac-x64": "325f75bd025edf4884692afc5f191bd05afa1a00e4426ecfd94df161748b314c",
+            "win-x64": "e57e6c9a5edfa09d9fab74105086e842bc4045a098fb41d51ad608480505d46b"
+          },
+          "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : labels, fonction des ports libres, touches des postes, membres des party lines et groupes. Seulement dans la configuration ouverte, annulable : l'envoi à la matrice reste ton geste.\n- L'app de bureau prend l'adresse locale 127.0.0.1:8734 (une autre si elle est déjà prise)."
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-27",
@@ -1463,7 +1484,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T20:10:41.175Z",
+  "updated": "2026-12-28T20:11:33.021Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "6MCqT4O6VxEU2D7qj99vm/eSI7qUVGH4XXaLNOmQwBDBCzXtFhGHh+weTsU+pufChn/VbfxJLOHvD3YZwPQBDg=="
+  "signature": "GFquBRQxOugP2MJ6VWdVpojFlZAI2NNeoNCY3vuntkk1XuupJsSBpWiOzjI7DjHfKwG4FPA/YWMrdNo5UGCFDQ=="
 }
