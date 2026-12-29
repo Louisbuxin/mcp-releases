@@ -1686,19 +1686,37 @@
     },
     "wire": {
       "name": "MCP-WIRE",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.1.0",
-      "notes": "- Première version : plans de câblage et diagrammes audiovisuels.\n- **Sous-plans** : un bloc contient un plan, sur autant de niveaux que voulu. Double-clic pour entrer, « Mettre en sous-plan » depuis une sélection, « Dégrouper » pour revenir. Un câble qui traverse un sous-plan garde son numéro et compte une seule fois.\n- **Câblage** : tirer d'une prise à l'autre, ou relier deux appareils en série. Tracé à angles droits qui évite les blocs, numéro aux deux bouts, couleur par famille de signal, segments ajustables à la main.\n- **Alignement** : guides aimantés, bords et milieux, espacement égal, même largeur, câbles redressés, rangement automatique dans le sens du signal.\n- **Catalogue** : 3 001 fiches (716 audiovisuelles, 2 285 réseau et électricité), toutes modifiables. Création, copie, masquage, import et export, retour à l'original. Un point ambre signale une connectique à vérifier dans le manuel : c'est encore le cas de 670 fiches audiovisuelles.\n- **Listes** : matériel avec stock et quantité à louer, câblage, cordons par longueur avec réserve, appareils, contrôle des erreurs.\n- **Exports** : PDF A3 ou A4 avec cartouche, Excel, CSV, SVG, PNG.\n- **Préparation par IA** depuis MCP-Launcher : poser, relier, ranger et sortir les listes. Rien n'est supprimé, chaque demande s'annule en une fois.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.2.0",
+      "notes": "- **Catalogue simplifié** : 13 catégories au lieu d'une longue liste, aucune à un seul élément. Dans une catégorie, les appareils sont rangés par marque, à déplier. Une ligne par appareil.\n- **Favoris et étiquettes** : une étoile garde un appareil en tête ; les étiquettes sont libres, et un appareil peut en porter plusieurs.\n- **Formes libres** : rectangle, rond, losange, triangle, hexagone, trait et image (plan de salle). Les connecteurs se posent où l'on veut sur le contour ; déposer un câble sur une forme en crée un.\n- **Signaux différents** : un câble HDMI vers SDI est refusé. MCP-WIRE propose les convertisseurs du catalogue et relie celui choisi. Un câble déjà posé dans un ancien projet reste, signalé en rouge.\n- **Couleur par type de câble** (SDI, HDMI, XLR, Ethernet…) dans la page Projet, ou depuis un câble.\n- **Style des câbles et des traits** : épaisseur, cinq types de trait, terminaisons (flèche, triangle, rond, carré, losange, barre), couleur au choix.\n- **Alt + glisser** duplique la sélection. L'aimantation se coupe maintenant avec Ctrl/Cmd.\n- **Calques** : afficher, masquer, verrouiller, renommer.\n- **Affichage** : images des appareils, ID, adresse IP, emplacement, type, fournisseur, poids, puissance ou remarque sous le nom. Chaque appareil reçoit un ID (CAM-01, SON-02…).\n- **Mètres ou pieds**, avec les longueurs de cordons courantes de chaque unité.\n- **Export** : choix des plans, des listes et des colonnes ; Letter, Legal, Tabloid, ARCH C et D, A4 à A1, en paysage ou portrait ; étiquettes de câbles à découper ; plusieurs images dans un ZIP.\n- **Version anglaise** : bouton FR / EN en haut.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.1.0/MCP-WIRE-0.1.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.1.0/MCP-WIRE-Setup-0.1.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.2.0/MCP-WIRE-0.2.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.2.0/MCP-WIRE-Setup-0.2.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "166ef8bfc7952176177ec4640676e12325936c8e4cebf4506995e9e5f75e74a7",
-        "win-x64": "6e99acd6fae1062930744f20949e199bddb0c161e15e64c59d218945491689e0"
+        "mac-arm64": "6484293e13b8d382d7afac130010890ee38c8749ef3f5b726f6e4caf57a90acc",
+        "win-x64": "39d8c416c5165eb91e1883fc22d6c08059533cceb6aa09e1513cb1d6512cf1dc"
       },
       "history": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.2.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.2.0/MCP-WIRE-0.2.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.2.0/MCP-WIRE-Setup-0.2.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "6484293e13b8d382d7afac130010890ee38c8749ef3f5b726f6e4caf57a90acc",
+            "win-x64": "39d8c416c5165eb91e1883fc22d6c08059533cceb6aa09e1513cb1d6512cf1dc"
+          },
+          "notes": "- **Catalogue simplifié** : 13 catégories au lieu d'une longue liste, aucune à un seul élément. Dans une catégorie, les appareils sont rangés par marque, à déplier. Une ligne par appareil.\n- **Favoris et étiquettes** : une étoile garde un appareil en tête ; les étiquettes sont libres, et un appareil peut en porter plusieurs.\n- **Formes libres** : rectangle, rond, losange, triangle, hexagone, trait et image (plan de salle). Les connecteurs se posent où l'on veut sur le contour ; déposer un câble sur une forme en crée un.\n- **Signaux différents** : un câble HDMI vers SDI est refusé. MCP-WIRE propose les convertisseurs du catalogue et relie celui choisi. Un câble déjà posé dans un ancien projet reste, signalé en rouge.\n- **Couleur par type de câble** (SDI, HDMI, XLR, Ethernet…) dans la page Projet, ou depuis un câble.\n- **Style des câbles et des traits** : épaisseur, cinq types de trait, terminaisons (flèche, triangle, rond, carré, losange, barre), couleur au choix.\n- **Alt + glisser** duplique la sélection. L'aimantation se coupe maintenant avec Ctrl/Cmd.\n- **Calques** : afficher, masquer, verrouiller, renommer.\n- **Affichage** : images des appareils, ID, adresse IP, emplacement, type, fournisseur, poids, puissance ou remarque sous le nom. Chaque appareil reçoit un ID (CAM-01, SON-02…).\n- **Mètres ou pieds**, avec les longueurs de cordons courantes de chaque unité.\n- **Export** : choix des plans, des listes et des colonnes ; Letter, Legal, Tabloid, ARCH C et D, A4 à A1, en paysage ou portrait ; étiquettes de câbles à découper ; plusieurs images dans un ZIP.\n- **Version anglaise** : bouton FR / EN en haut."
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-29",
@@ -1720,7 +1738,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T23:01:15.816Z",
+  "updated": "2026-12-29T23:02:29.911Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "8OlAHozdA0dCwJzBWqzLHpzxj5d9iQbasK/dc2yozJtN3iTYLGL+rnNJRkyuFozkvoGfi66ebnCY9PzsWbTrDw=="
+  "signature": "oc01OKGM1YnW4zRiPtsCXUHH6IpsXUBhmDYH0fkXvLgBkKI6e1b7xoUxSDkQRvwX2Dvxgecypj0Ip0AmqVY9Aw=="
 }
