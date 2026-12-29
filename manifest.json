@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.20.0",
+      "version": "0.21.0",
       "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.20.0",
-      "notes": "- Préparation par IA, MCP-WIRE 0.2 : formes avec connecteurs, traits, style des câbles, ID des appareils. Deux signaux différents se refusent sans convertisseur ; un calque verrouillé n'est jamais modifié.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.21.0",
+      "notes": "- Préparation par IA, MCP-WIRE 0.3 : créer des racks et y placer les appareils des plans. Une place prise est refusée, rien n'est retiré.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.20.0/MCP-Launcher-0.20.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.20.0/MCP-Launcher-0.20.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.20.0/MCP-Launcher-0.20.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.21.0/MCP-Launcher-0.21.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.21.0/MCP-Launcher-0.21.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.21.0/MCP-Launcher-0.21.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "bf7e2b41ba7e4fbae3d02b8178dffe156d346513c0b24eb5d0fd5d76cabec2f5",
-        "mac-x64": "9c757970665ff1249a1f9b4cf958ab245b3b33bb3f34ec918dfe619cfeebec1a",
-        "win-x64": "842373cb5f770f35a929ed60f227742033e09132124634769a10bcf14b96db22"
+        "mac-arm64": "7ee1aa6d2e9069575a9c36907c016f4cae9cdaf3733d65f84651f5c657ac5c2b",
+        "mac-x64": "99461374b3e77f3065f1b095e961dbd92d7db0aa5e98aa5e6f040a2835595f79",
+        "win-x64": "c3dc9106c85c656107cdf882fb1e411bb736291e6dcdda13e90ecf70898cfba2"
       },
       "history": [
+        {
+          "version": "0.21.0",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.21.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.21.0/MCP-Launcher-0.21.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.21.0/MCP-Launcher-0.21.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.21.0/MCP-Launcher-0.21.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "7ee1aa6d2e9069575a9c36907c016f4cae9cdaf3733d65f84651f5c657ac5c2b",
+            "mac-x64": "99461374b3e77f3065f1b095e961dbd92d7db0aa5e98aa5e6f040a2835595f79",
+            "win-x64": "c3dc9106c85c656107cdf882fb1e411bb736291e6dcdda13e90ecf70898cfba2"
+          },
+          "notes": "- Préparation par IA, MCP-WIRE 0.3 : créer des racks et y placer les appareils des plans. Une place prise est refusée, rien n'est retiré."
+        },
         {
           "version": "0.20.0",
           "date": "2026-12-29",
@@ -1738,7 +1759,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T23:02:29.911Z",
+  "updated": "2026-12-29T23:31:17.467Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "oc01OKGM1YnW4zRiPtsCXUHH6IpsXUBhmDYH0fkXvLgBkKI6e1b7xoUxSDkQRvwX2Dvxgecypj0Ip0AmqVY9Aw=="
+  "signature": "pucTJDaZXgShe43nM9cuj/WzPvySiIQYau4VPmILW+6cWPtxG95YNjdI1Se6F0v/j5F4iCGnBZktx9d5RO7QDw=="
 }
