@@ -1662,9 +1662,44 @@
           "notes": "- **Sécurité** : un message OSC mal formé ne peut plus figer l'app.\n- OSC : liste facultative des **postes admis** (adresses IP). Vide, tout le réseau reste admis, comme avant."
         }
       ]
+    },
+    "wire": {
+      "name": "MCP-WIRE",
+      "version": "0.1.0",
+      "date": "2026-12-29",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.1.0",
+      "notes": "- Première version : plans de câblage et diagrammes audiovisuels.\n- **Sous-plans** : un bloc contient un plan, sur autant de niveaux que voulu. Double-clic pour entrer, « Mettre en sous-plan » depuis une sélection, « Dégrouper » pour revenir. Un câble qui traverse un sous-plan garde son numéro et compte une seule fois.\n- **Câblage** : tirer d'une prise à l'autre, ou relier deux appareils en série. Tracé à angles droits qui évite les blocs, numéro aux deux bouts, couleur par famille de signal, segments ajustables à la main.\n- **Alignement** : guides aimantés, bords et milieux, espacement égal, même largeur, câbles redressés, rangement automatique dans le sens du signal.\n- **Catalogue** : 3 001 fiches (716 audiovisuelles, 2 285 réseau et électricité), toutes modifiables. Création, copie, masquage, import et export, retour à l'original. Un point ambre signale une connectique à vérifier dans le manuel : c'est encore le cas de 670 fiches audiovisuelles.\n- **Listes** : matériel avec stock et quantité à louer, câblage, cordons par longueur avec réserve, appareils, contrôle des erreurs.\n- **Exports** : PDF A3 ou A4 avec cartouche, Excel, CSV, SVG, PNG.\n- **Préparation par IA** depuis MCP-Launcher : poser, relier, ranger et sortir les listes. Rien n'est supprimé, chaque demande s'annule en une fois.",
+      "assets": {
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.1.0/MCP-WIRE-0.1.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.1.0/MCP-WIRE-Setup-0.1.0-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "166ef8bfc7952176177ec4640676e12325936c8e4cebf4506995e9e5f75e74a7",
+        "win-x64": "6e99acd6fae1062930744f20949e199bddb0c161e15e64c59d218945491689e0"
+      },
+      "history": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.1.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.1.0/MCP-WIRE-0.1.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.1.0/MCP-WIRE-Setup-0.1.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "166ef8bfc7952176177ec4640676e12325936c8e4cebf4506995e9e5f75e74a7",
+            "win-x64": "6e99acd6fae1062930744f20949e199bddb0c161e15e64c59d218945491689e0"
+          },
+          "notes": "- Première version : plans de câblage et diagrammes audiovisuels.\n- **Sous-plans** : un bloc contient un plan, sur autant de niveaux que voulu. Double-clic pour entrer, « Mettre en sous-plan » depuis une sélection, « Dégrouper » pour revenir. Un câble qui traverse un sous-plan garde son numéro et compte une seule fois.\n- **Câblage** : tirer d'une prise à l'autre, ou relier deux appareils en série. Tracé à angles droits qui évite les blocs, numéro aux deux bouts, couleur par famille de signal, segments ajustables à la main.\n- **Alignement** : guides aimantés, bords et milieux, espacement égal, même largeur, câbles redressés, rangement automatique dans le sens du signal.\n- **Catalogue** : 3 001 fiches (716 audiovisuelles, 2 285 réseau et électricité), toutes modifiables. Création, copie, masquage, import et export, retour à l'original. Un point ambre signale une connectique à vérifier dans le manuel : c'est encore le cas de 670 fiches audiovisuelles.\n- **Listes** : matériel avec stock et quantité à louer, câblage, cordons par longueur avec réserve, appareils, contrôle des erreurs.\n- **Exports** : PDF A3 ou A4 avec cartouche, Excel, CSV, SVG, PNG.\n- **Préparation par IA** depuis MCP-Launcher : poser, relier, ranger et sortir les listes. Rien n'est supprimé, chaque demande s'annule en une fois."
+        }
+      ]
     }
   },
-  "updated": "2026-12-29T22:45:08.210Z",
+  "updated": "2026-12-29T22:46:34.722Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "PGDQ4vsi1yoLM/MUUZc0ezZ+0Ou8YepacxxxPUxdBuYhYWVhEdyeLUYDcCBeMoXRjw1/OVPnM/VPgnYTc7rPDQ=="
+  "signature": "Yh0VNX+qtVrGDQA4fFhmY6WbIs3ldAXT93EjhpPY1NAhnh5MqiyOB/7QfXyUp0xgu4n1kHPwbA3qD1LC2OczBQ=="
 }
