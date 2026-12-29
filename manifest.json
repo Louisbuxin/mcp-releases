@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.19.1",
+      "version": "0.20.0",
       "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.19.1",
-      "notes": "- **Mettre à jour les sources** : quand aucun dépôt n'est trouvé, le message dit pourquoi (git absent ou outils d'Apple à installer, refus de git avec son message, dossier copié sans git, dossiers absents) et nomme le dossier.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.20.0",
+      "notes": "- Préparation par IA, MCP-WIRE 0.2 : formes avec connecteurs, traits, style des câbles, ID des appareils. Deux signaux différents se refusent sans convertisseur ; un calque verrouillé n'est jamais modifié.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.1/MCP-Launcher-0.19.1-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.1/MCP-Launcher-0.19.1-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.1/MCP-Launcher-0.19.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.20.0/MCP-Launcher-0.20.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.20.0/MCP-Launcher-0.20.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.20.0/MCP-Launcher-0.20.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "e61be6440da10503b6b3cef45012d9744a0d75ca85cfd0b58881d0ac52b88b9e",
-        "mac-x64": "2e77ad5fc97268f146b9558a69b9bc0ab83825f5f260900761cf22b5f666dcd3",
-        "win-x64": "a0207038b1decc68afff9e22db324dc8e3a7dfaf88ec45dc16cddaa50140a052"
+        "mac-arm64": "bf7e2b41ba7e4fbae3d02b8178dffe156d346513c0b24eb5d0fd5d76cabec2f5",
+        "mac-x64": "9c757970665ff1249a1f9b4cf958ab245b3b33bb3f34ec918dfe619cfeebec1a",
+        "win-x64": "842373cb5f770f35a929ed60f227742033e09132124634769a10bcf14b96db22"
       },
       "history": [
+        {
+          "version": "0.20.0",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.20.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.20.0/MCP-Launcher-0.20.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.20.0/MCP-Launcher-0.20.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.20.0/MCP-Launcher-0.20.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "bf7e2b41ba7e4fbae3d02b8178dffe156d346513c0b24eb5d0fd5d76cabec2f5",
+            "mac-x64": "9c757970665ff1249a1f9b4cf958ab245b3b33bb3f34ec918dfe619cfeebec1a",
+            "win-x64": "842373cb5f770f35a929ed60f227742033e09132124634769a10bcf14b96db22"
+          },
+          "notes": "- Préparation par IA, MCP-WIRE 0.2 : formes avec connecteurs, traits, style des câbles, ID des appareils. Deux signaux différents se refusent sans convertisseur ; un calque verrouillé n'est jamais modifié."
+        },
         {
           "version": "0.19.1",
           "date": "2026-12-29",
@@ -1699,7 +1720,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T22:46:34.722Z",
+  "updated": "2026-12-29T23:01:15.816Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "Yh0VNX+qtVrGDQA4fFhmY6WbIs3ldAXT93EjhpPY1NAhnh5MqiyOB/7QfXyUp0xgu4n1kHPwbA3qD1LC2OczBQ=="
+  "signature": "8OlAHozdA0dCwJzBWqzLHpzxj5d9iQbasK/dc2yozJtN3iTYLGL+rnNJRkyuFozkvoGfi66ebnCY9PzsWbTrDw=="
 }
