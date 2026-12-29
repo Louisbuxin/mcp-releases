@@ -1132,19 +1132,37 @@
     },
     "net": {
       "name": "MCP-NET",
-      "version": "0.7.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.7.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : nommer les appareils et préparer la liste des adresses prévues (page Référence). Une nouvelle liste reste en pause jusqu'à ce que tu l'actives. Aucun appareil n'est réglé.",
+      "version": "0.7.1",
+      "date": "2026-12-29",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.7.1",
+      "notes": "- **Adressage IP, caméras Panasonic** : l'AW-UE150 n'apparaît plus comme « Sony IPCARD ». Elle répond aussi au protocole Sony, mais son protocole Panasonic (Easy IP) fait maintenant foi : bon fabricant, bon modèle, et changement d'IP sans l'erreur « Nom Sony ».\n- Caméras Sony : le nom n'est contrôlé que si tu le changes.\n- Changer de plage vide l'ancienne passerelle, qui faisait refuser le changement.\n- L'adresse en cours de saisie n'est plus effacée quand la page se met à jour.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.0/MCP-NET-0.7.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.0/MCP-NET-Setup-0.7.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.1/MCP-NET-0.7.1-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.1/MCP-NET-Setup-0.7.1-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "83cb896b1403db5d8a1fe3b7eb2cfdd7d9bb2790f479a39f31a4c641ace468a4",
-        "win-x64": "6c968c4f29c6d1dc609478e48a4a01ccd7866217c47c664854277f1342b67481"
+        "mac-arm64": "672788241f9a4cf3b36baf6f9952851a4c4827e28a594d88a58049b0fe614862",
+        "win-x64": "8d85503aa74db95efd9fbaf9d7642e792084bb77278dbacfa51aee00e7035f4b"
       },
       "history": [
+        {
+          "version": "0.7.1",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.7.1",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.1/MCP-NET-0.7.1-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.1/MCP-NET-Setup-0.7.1-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "672788241f9a4cf3b36baf6f9952851a4c4827e28a594d88a58049b0fe614862",
+            "win-x64": "8d85503aa74db95efd9fbaf9d7642e792084bb77278dbacfa51aee00e7035f4b"
+          },
+          "notes": "- **Adressage IP, caméras Panasonic** : l'AW-UE150 n'apparaît plus comme « Sony IPCARD ». Elle répond aussi au protocole Sony, mais son protocole Panasonic (Easy IP) fait maintenant foi : bon fabricant, bon modèle, et changement d'IP sans l'erreur « Nom Sony ».\n- Caméras Sony : le nom n'est contrôlé que si tu le changes.\n- Changer de plage vide l'ancienne passerelle, qui faisait refuser le changement.\n- L'adresse en cours de saisie n'est plus effacée quand la page se met à jour."
+        },
         {
           "version": "0.7.0",
           "date": "2026-12-28",
@@ -1583,7 +1601,7 @@
       ]
     }
   },
-  "updated": "2026-12-28T20:20:25.702Z",
+  "updated": "2026-12-29T17:14:44.820Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "3MtuupFcX2AMOxprzzMAwMmtWasYg271YnR9xrZkTGoEqcqFqYw5he/i7GHW3XitTdvxNcg6vhvZcg5xu6iyAw=="
+  "signature": "5nnkM0+K+QF0x6Q8tUU6oiyZqjvZhqr/2CyZz6GbVYqRcEgJeZMCsKQucl5HPEq19WA++/EwiV8vXAEkriVAAA=="
 }
