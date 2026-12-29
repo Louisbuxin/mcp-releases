@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.19.0",
+      "version": "0.19.1",
       "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.19.0",
-      "notes": "- Nouveau dossier **Production**, avec la nouvelle app **MCP-WIRE** : plans de câblage, sous-plans, catalogue d'équipements, listes de matériel et de câbles.\n- Préparation par IA : neuf outils pour MCP-WIRE (lire, chercher au catalogue, créer une fiche, poser, relier, modifier, regrouper, ranger, sortir les listes). Aucune suppression ; LIVE les bloque comme les autres.\n- Fichier de show : le projet MCP-WIRE en cours est compris.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.19.1",
+      "notes": "- **Mettre à jour les sources** : quand aucun dépôt n'est trouvé, le message dit pourquoi (git absent ou outils d'Apple à installer, refus de git avec son message, dossier copié sans git, dossiers absents) et nomme le dossier.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.0/MCP-Launcher-0.19.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.0/MCP-Launcher-0.19.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.0/MCP-Launcher-0.19.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.1/MCP-Launcher-0.19.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.1/MCP-Launcher-0.19.1-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.1/MCP-Launcher-0.19.1-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "f9ba1022fbb29deac01c6bddf29709717046c6fcaf15e38362070dff7f571479",
-        "mac-x64": "3b4d7303bfd0bee911404f73b67be00f7f4aed3758524dc915b904ed08f64cce",
-        "win-x64": "221c2b04bb244bdcfdff9a8fc7acc5cf48e79d96099144aa94f93e9ceac1d2a3"
+        "mac-arm64": "e61be6440da10503b6b3cef45012d9744a0d75ca85cfd0b58881d0ac52b88b9e",
+        "mac-x64": "2e77ad5fc97268f146b9558a69b9bc0ab83825f5f260900761cf22b5f666dcd3",
+        "win-x64": "a0207038b1decc68afff9e22db324dc8e3a7dfaf88ec45dc16cddaa50140a052"
       },
       "history": [
+        {
+          "version": "0.19.1",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.19.1",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.1/MCP-Launcher-0.19.1-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.1/MCP-Launcher-0.19.1-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.1/MCP-Launcher-0.19.1-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "e61be6440da10503b6b3cef45012d9744a0d75ca85cfd0b58881d0ac52b88b9e",
+            "mac-x64": "2e77ad5fc97268f146b9558a69b9bc0ab83825f5f260900761cf22b5f666dcd3",
+            "win-x64": "a0207038b1decc68afff9e22db324dc8e3a7dfaf88ec45dc16cddaa50140a052"
+          },
+          "notes": "- **Mettre à jour les sources** : quand aucun dépôt n'est trouvé, le message dit pourquoi (git absent ou outils d'Apple à installer, refus de git avec son message, dossier copié sans git, dossiers absents) et nomme le dossier."
+        },
         {
           "version": "0.19.0",
           "date": "2026-12-29",
@@ -1643,7 +1664,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T22:43:25.424Z",
+  "updated": "2026-12-29T22:45:08.210Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "y0PXHsx4aTpODwyl4QqJ65OyZDEuggjmg51xNP+6T9d9yH5HoCBD9pqjgE5q5xgaQRcn1v+IM3AYtD2/9ot4Aw=="
+  "signature": "PGDQ4vsi1yoLM/MUUZc0ezZ+0Ou8YepacxxxPUxdBuYhYWVhEdyeLUYDcCBeMoXRjw1/OVPnM/VPgnYTc7rPDQ=="
 }
