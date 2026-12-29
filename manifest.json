@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.21.0",
+      "version": "0.22.0",
       "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.21.0",
-      "notes": "- Préparation par IA, MCP-WIRE 0.3 : créer des racks et y placer les appareils des plans. Une place prise est refusée, rien n'est retiré.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.22.0",
+      "notes": "- Dossier **Production** : nouvelle app **MCP-CAD**, plans 2D et 3D pour l'audiovisuel (ouvrir un DWG ou un MVR, mesurer, poser des éléments, exporter), en échange avec MCP PA Design.\n- Fichier de show : le plan MCP-CAD en cours est compris.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.21.0/MCP-Launcher-0.21.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.21.0/MCP-Launcher-0.21.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.21.0/MCP-Launcher-0.21.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.22.0/MCP-Launcher-0.22.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.22.0/MCP-Launcher-0.22.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.22.0/MCP-Launcher-0.22.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "7ee1aa6d2e9069575a9c36907c016f4cae9cdaf3733d65f84651f5c657ac5c2b",
-        "mac-x64": "99461374b3e77f3065f1b095e961dbd92d7db0aa5e98aa5e6f040a2835595f79",
-        "win-x64": "c3dc9106c85c656107cdf882fb1e411bb736291e6dcdda13e90ecf70898cfba2"
+        "mac-arm64": "02c9556a8b23085b9a98f2aa51cb65f3502b659ed420e1548a021d0fb73b73be",
+        "mac-x64": "4b4d991de50846431afa212458c7d8f900e7570887e7e6fc81ebec3fac5cec38",
+        "win-x64": "1bb49420e4f8f163e79359ee08f355dee2e7e15719b174a28c82d01a9dc2f464"
       },
       "history": [
+        {
+          "version": "0.22.0",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.22.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.22.0/MCP-Launcher-0.22.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.22.0/MCP-Launcher-0.22.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.22.0/MCP-Launcher-0.22.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "02c9556a8b23085b9a98f2aa51cb65f3502b659ed420e1548a021d0fb73b73be",
+            "mac-x64": "4b4d991de50846431afa212458c7d8f900e7570887e7e6fc81ebec3fac5cec38",
+            "win-x64": "1bb49420e4f8f163e79359ee08f355dee2e7e15719b174a28c82d01a9dc2f464"
+          },
+          "notes": "- Dossier **Production** : nouvelle app **MCP-CAD**, plans 2D et 3D pour l'audiovisuel (ouvrir un DWG ou un MVR, mesurer, poser des éléments, exporter), en échange avec MCP PA Design.\n- Fichier de show : le plan MCP-CAD en cours est compris."
+        },
         {
           "version": "0.21.0",
           "date": "2026-12-29",
@@ -1795,7 +1816,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T23:40:36.396Z",
+  "updated": "2026-12-29T23:45:16.748Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "wfHSgZ6QxDFexvx8XtLuXoqK2Zjo7e5UsPm2JBZWY9aBe/n4/L5Z9B7c1NkcprjhSJ9QHNWa3a4EJcqj+LkoBg=="
+  "signature": "eYfk80s8aIne3nPaZR3qLgo08kx61Mxg87WqfEv4DjirQV9Hz9B5tG2WJ3EAGV3HEHq3DaLXwr4SHuuFJSv7Ag=="
 }
