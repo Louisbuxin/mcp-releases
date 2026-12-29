@@ -1814,9 +1814,42 @@
           "notes": "- Première version : plans de câblage et diagrammes audiovisuels.\n- **Sous-plans** : un bloc contient un plan, sur autant de niveaux que voulu. Double-clic pour entrer, « Mettre en sous-plan » depuis une sélection, « Dégrouper » pour revenir. Un câble qui traverse un sous-plan garde son numéro et compte une seule fois.\n- **Câblage** : tirer d'une prise à l'autre, ou relier deux appareils en série. Tracé à angles droits qui évite les blocs, numéro aux deux bouts, couleur par famille de signal, segments ajustables à la main.\n- **Alignement** : guides aimantés, bords et milieux, espacement égal, même largeur, câbles redressés, rangement automatique dans le sens du signal.\n- **Catalogue** : 3 001 fiches (716 audiovisuelles, 2 285 réseau et électricité), toutes modifiables. Création, copie, masquage, import et export, retour à l'original. Un point ambre signale une connectique à vérifier dans le manuel : c'est encore le cas de 670 fiches audiovisuelles.\n- **Listes** : matériel avec stock et quantité à louer, câblage, cordons par longueur avec réserve, appareils, contrôle des erreurs.\n- **Exports** : PDF A3 ou A4 avec cartouche, Excel, CSV, SVG, PNG.\n- **Préparation par IA** depuis MCP-Launcher : poser, relier, ranger et sortir les listes. Rien n'est supprimé, chaque demande s'annule en une fois."
         }
       ]
+    },
+    "cad": {
+      "name": "MCP-CAD",
+      "version": "0.1.1",
+      "date": "2026-12-29",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cad-v0.1.1",
+      "assets": {
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.1.1/MCP-CAD-0.1.1-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.1.1/MCP-CAD-Setup-0.1.1-x64.exe"
+      },
+      "sha256": {
+        "mac-arm64": "d8e9da1ca56cc1426d538c9c234784cd4ae7e20588560adb945fb1f2fe27368f",
+        "win-x64": "29839842ed9ec3cae484275eb3d2b57135c998f36f92c6af944e3872139a7ce3"
+      },
+      "history": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cad-v0.1.1",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.1.1/MCP-CAD-0.1.1-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.1.1/MCP-CAD-Setup-0.1.1-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "d8e9da1ca56cc1426d538c9c234784cd4ae7e20588560adb945fb1f2fe27368f",
+            "win-x64": "29839842ed9ec3cae484275eb3d2b57135c998f36f92c6af944e3872139a7ce3"
+          }
+        }
+      ]
     }
   },
-  "updated": "2026-12-29T23:45:16.748Z",
+  "updated": "2026-12-29T23:46:55.940Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "eYfk80s8aIne3nPaZR3qLgo08kx61Mxg87WqfEv4DjirQV9Hz9B5tG2WJ3EAGV3HEHq3DaLXwr4SHuuFJSv7Ag=="
+  "signature": "/8TEWY+Ik/4WfzaNIapXB8Q/Ef/cebflvX3b+xG6ccAdVOxkiaOiUsMTfLd+w0+8PTWR/EpyNW//hyIo0OgdAA=="
 }
