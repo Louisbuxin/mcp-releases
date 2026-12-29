@@ -382,31 +382,52 @@
     },
     "scope": {
       "name": "MCP-CAM-SCOPE",
-      "version": "0.5.1",
-      "date": "2026-12-27",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.5.1",
-      "notes": "- Electron 45.8.2 (correctifs de sécurité). Versions des outils de construction figées (`package-lock.json`).",
+      "version": "0.7.0",
+      "date": "2026-12-29",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.7.0",
+      "notes": "- **iPhone (app MCP Match)** comme instrument du Match des écrans : choisir « iPhone » dans « Mesurer avec », viser le QR code. L'iPhone mesure les écrans et commande mesure, correction et retour à l'origine.\n- La liaison (port 8480) n'est ouverte que pendant ce choix, et demande le mot de passe réseau s'il y en a un.\n- Pas encore essayé avec un vrai iPhone.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-0.5.1-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-0.5.1-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-0.5.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-0.7.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-0.7.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-0.7.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "b44c7812925fa31d1344e66d31e241792fc2e27e8e1b3574ea9f6fea0c300e2c",
-        "mac-x64": "0edd618122263093e2fd224cb7cebe0b6ee75ec50cd80c379811a9ac5c16d0b2",
-        "win-x64": "0c48e5d9b060152779f7172883c9fcee03025e9c8f4471776bbfc0cda00d6e41"
+        "mac-arm64": "e4524871e875dec3b41edf91d0bd205c3e7bf3dfae5150025c1015792f0b4e60",
+        "mac-x64": "7a82c7eee8a150c83f1e3af64d4847f769a3df2087cdf52ded64b5efaa1906bd",
+        "win-x64": "8bd0e02d0da5f5879d4285f82d3cf6a74bea1b2afa8329d83cb2d34f8b239d72"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.5.1/MCP-CAM-SCOPE-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-Manual-EN.pdf"
         }
       },
       "history": [
+        {
+          "version": "0.7.0",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.7.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-0.7.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-0.7.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-0.7.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "e4524871e875dec3b41edf91d0bd205c3e7bf3dfae5150025c1015792f0b4e60",
+            "mac-x64": "7a82c7eee8a150c83f1e3af64d4847f769a3df2087cdf52ded64b5efaa1906bd",
+            "win-x64": "8bd0e02d0da5f5879d4285f82d3cf6a74bea1b2afa8329d83cb2d34f8b239d72"
+          },
+          "notes": "- **iPhone (app MCP Match)** comme instrument du Match des écrans : choisir « iPhone » dans « Mesurer avec », viser le QR code. L'iPhone mesure les écrans et commande mesure, correction et retour à l'origine.\n- La liaison (port 8480) n'est ouverte que pendant ce choix, et demande le mot de passe réseau s'il y en a un.\n- Pas encore essayé avec un vrai iPhone."
+        },
         {
           "version": "0.5.1",
           "date": "2026-12-27",
@@ -1622,7 +1643,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T22:18:06.583Z",
+  "updated": "2026-12-29T22:43:25.424Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "VAK/HRpnZRFeyIPZbx2Gjmmaz7dxhfPoAazvv6LNAT8h8DTK+oExeAHUwpEGXXSvhpdY/l4ET2s/eSM+a4H8AA=="
+  "signature": "y0PXHsx4aTpODwyl4QqJ65OyZDEuggjmg51xNP+6T9d9yH5HoCBD9pqjgE5q5xgaQRcn1v+IM3AYtD2/9ot4Aw=="
 }
