@@ -1349,19 +1349,37 @@
     },
     "pa-design": {
       "name": "MCP PA Design",
-      "version": "0.16.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.16.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.16.0) : importer un plan, chercher une enceinte, placer ou déplacer scène, solides, zones d'écoute, enceintes et micros. Chaque demande s'annule avec **Annuler**.",
+      "version": "0.17.0",
+      "date": "2026-12-29",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.17.0",
+      "notes": "- **MCP-CAD** : importer un plan `.mcpcad` ajoute ses volumes en un modèle 3D, et ses enceintes, zones d'écoute et micros en objets de l'étude, à leur place.\n- MCP-CAD ouvre les études `.mcppa` et les renvoie sans perdre de réglage.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.16.0/MCP-PA-Design-0.16.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.16.0/MCP-PA-Design-Setup-0.16.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.17.0/MCP-PA-Design-0.17.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.17.0/MCP-PA-Design-Setup-0.17.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "b9d1f8a74fef26efa0f83b2e33193e5da69d7f50fccffe1d43afa7b83a84b92c",
-        "win-x64": "68943ba47ec7440dec6d031b50f16029746450971c103c1725d3f8ed18297178"
+        "mac-arm64": "98902c3ac4ac295386837af595f5bc5e102581513e3b574056c8391211924114",
+        "win-x64": "37ebe89f9f4321f90fba9bcf1d4aed9b2c52ace351cc6e3c97064f3eeeecbd8d"
       },
       "history": [
+        {
+          "version": "0.17.0",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.17.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.17.0/MCP-PA-Design-0.17.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.17.0/MCP-PA-Design-Setup-0.17.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "98902c3ac4ac295386837af595f5bc5e102581513e3b574056c8391211924114",
+            "win-x64": "37ebe89f9f4321f90fba9bcf1d4aed9b2c52ace351cc6e3c97064f3eeeecbd8d"
+          },
+          "notes": "- **MCP-CAD** : importer un plan `.mcpcad` ajoute ses volumes en un modèle 3D, et ses enceintes, zones d'écoute et micros en objets de l'étude, à leur place.\n- MCP-CAD ouvre les études `.mcppa` et les renvoie sans perdre de réglage."
+        },
         {
           "version": "0.16.0",
           "date": "2026-12-28",
@@ -1777,7 +1795,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T23:35:43.785Z",
+  "updated": "2026-12-29T23:40:36.396Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "33cadyevEURLw2m1A05y2RKEx4UZJaq4CUsjPro1qEIG3kSGPbTHDQO77mEL0GoHLJqg1OIssuKZgoyiClMnCQ=="
+  "signature": "wfHSgZ6QxDFexvx8XtLuXoqK2Zjo7e5UsPm2JBZWY9aBe/n4/L5Z9B7c1NkcprjhSJ9QHNWa3a4EJcqj+LkoBg=="
 }
