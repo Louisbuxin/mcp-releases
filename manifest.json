@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.18.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.18.0",
-      "notes": "- **Fichier de show** : **Enregistrer un show…** met le projet en cours de onze apps dans un seul fichier `.mcpshow` ; **Ouvrir un show…** le remet en place et relance les apps. Les boutons sont sur la ligne Spectacles.\n- Les réglages du poste ne changent pas : ports, contrôleurs, sorties, identités. Une copie de sécurité est faite avant chaque ouverture.\n- Les allumages programmés de MCP-Proj reviennent à l'arrêt, à réactiver. Les projecteurs GDTF de MCP-DMX et les shows de MCP-COM s'ajoutent à ceux du poste.\n- Le fichier contient les mots de passe des caméras et des projecteurs : un mot de passe peut le protéger.\n- MCP-Prez : le conducteur revient en entier sur le même Control. Sur un autre, seul celui de la première salle apparaît, avec les postes à rechoisir.\n- Pas inclus : MCP-MATRIX et MCP-CAM-SCOPE, les salles de MCP-Prez, ses présentations, et les sons de MCP-Jingle rangés ailleurs.",
+      "version": "0.19.0",
+      "date": "2026-12-29",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.19.0",
+      "notes": "- Nouveau dossier **Production**, avec la nouvelle app **MCP-WIRE** : plans de câblage, sous-plans, catalogue d'équipements, listes de matériel et de câbles.\n- Préparation par IA : neuf outils pour MCP-WIRE (lire, chercher au catalogue, créer une fiche, poser, relier, modifier, regrouper, ranger, sortir les listes). Aucune suppression ; LIVE les bloque comme les autres.\n- Fichier de show : le projet MCP-WIRE en cours est compris.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.18.0/MCP-Launcher-0.18.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.18.0/MCP-Launcher-0.18.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.18.0/MCP-Launcher-0.18.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.0/MCP-Launcher-0.19.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.0/MCP-Launcher-0.19.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.0/MCP-Launcher-0.19.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "aa4deaa27efe3ee55bfe1e982b40495bc90f29158fcaf0cdcce15694cc754274",
-        "mac-x64": "afb4e23f297c3eb0fa257a2fa22102b743e77b53a8a3ac73cd8a83b74ffa98e0",
-        "win-x64": "1dd38cccbcde2bb49c216e271e729cb447dce10588343268dda855e2ad6659b8"
+        "mac-arm64": "f9ba1022fbb29deac01c6bddf29709717046c6fcaf15e38362070dff7f571479",
+        "mac-x64": "3b4d7303bfd0bee911404f73b67be00f7f4aed3758524dc915b904ed08f64cce",
+        "win-x64": "221c2b04bb244bdcfdff9a8fc7acc5cf48e79d96099144aa94f93e9ceac1d2a3"
       },
       "history": [
+        {
+          "version": "0.19.0",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.19.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.0/MCP-Launcher-0.19.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.0/MCP-Launcher-0.19.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.19.0/MCP-Launcher-0.19.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "f9ba1022fbb29deac01c6bddf29709717046c6fcaf15e38362070dff7f571479",
+            "mac-x64": "3b4d7303bfd0bee911404f73b67be00f7f4aed3758524dc915b904ed08f64cce",
+            "win-x64": "221c2b04bb244bdcfdff9a8fc7acc5cf48e79d96099144aa94f93e9ceac1d2a3"
+          },
+          "notes": "- Nouveau dossier **Production**, avec la nouvelle app **MCP-WIRE** : plans de câblage, sous-plans, catalogue d'équipements, listes de matériel et de câbles.\n- Préparation par IA : neuf outils pour MCP-WIRE (lire, chercher au catalogue, créer une fiche, poser, relier, modifier, regrouper, ranger, sortir les listes). Aucune suppression ; LIVE les bloque comme les autres.\n- Fichier de show : le projet MCP-WIRE en cours est compris."
+        },
         {
           "version": "0.18.0",
           "date": "2026-12-28",
@@ -1601,7 +1622,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T17:14:44.820Z",
+  "updated": "2026-12-29T22:18:06.583Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "5nnkM0+K+QF0x6Q8tUU6oiyZqjvZhqr/2CyZz6GbVYqRcEgJeZMCsKQucl5HPEq19WA++/EwiV8vXAEkriVAAA=="
+  "signature": "VAK/HRpnZRFeyIPZbx2Gjmmaz7dxhfPoAazvv6LNAT8h8DTK+oExeAHUwpEGXXSvhpdY/l4ET2s/eSM+a4H8AA=="
 }
