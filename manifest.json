@@ -1707,19 +1707,37 @@
     },
     "wire": {
       "name": "MCP-WIRE",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.2.0",
-      "notes": "- **Catalogue simplifié** : 13 catégories au lieu d'une longue liste, aucune à un seul élément. Dans une catégorie, les appareils sont rangés par marque, à déplier. Une ligne par appareil.\n- **Favoris et étiquettes** : une étoile garde un appareil en tête ; les étiquettes sont libres, et un appareil peut en porter plusieurs.\n- **Formes libres** : rectangle, rond, losange, triangle, hexagone, trait et image (plan de salle). Les connecteurs se posent où l'on veut sur le contour ; déposer un câble sur une forme en crée un.\n- **Signaux différents** : un câble HDMI vers SDI est refusé. MCP-WIRE propose les convertisseurs du catalogue et relie celui choisi. Un câble déjà posé dans un ancien projet reste, signalé en rouge.\n- **Couleur par type de câble** (SDI, HDMI, XLR, Ethernet…) dans la page Projet, ou depuis un câble.\n- **Style des câbles et des traits** : épaisseur, cinq types de trait, terminaisons (flèche, triangle, rond, carré, losange, barre), couleur au choix.\n- **Alt + glisser** duplique la sélection. L'aimantation se coupe maintenant avec Ctrl/Cmd.\n- **Calques** : afficher, masquer, verrouiller, renommer.\n- **Affichage** : images des appareils, ID, adresse IP, emplacement, type, fournisseur, poids, puissance ou remarque sous le nom. Chaque appareil reçoit un ID (CAM-01, SON-02…).\n- **Mètres ou pieds**, avec les longueurs de cordons courantes de chaque unité.\n- **Export** : choix des plans, des listes et des colonnes ; Letter, Legal, Tabloid, ARCH C et D, A4 à A1, en paysage ou portrait ; étiquettes de câbles à découper ; plusieurs images dans un ZIP.\n- **Version anglaise** : bouton FR / EN en haut.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.3.0",
+      "notes": "- **Racks** : nouvelle page. Glisser les appareils des plans sur un rack, avant et arrière, pleine largeur ou demi-largeur ; une place prise est refusée. Panneaux, tablettes, tiroirs, passe-câbles. Remplissage automatique, les plus lourds en bas.\n- **Totaux par rack** : U occupés, poids, puissance, ampères à 120 V, à 208 V et par phase en triphasé. Un appareil sans poids ou puissance connus est signalé.\n- **Export DXF** (AutoCAD et autres logiciels de CAO) : plans et racks, un calque par genre d'élément, racks aux dimensions réelles en millimètres. Les racks sortent aussi en PDF, SVG, PNG, et dans une liste.\n- **Exemples dessinés** à côté des choix d'épaisseur, de trait, de départ et d'arrivée.\n- **Électricité nord-américaine** : distributions 120/208 V, Cam-Lok, L21-30, L6-20, L6-30, 14-50, Edison, Socapex, CS6365. Les armoires et prises européennes (CEE 16, 32, 63 A) sortent du catalogue ; les anciens projets les gardent.\n- **Contrôle du secteur** : relier du 120 V à un appareil 208 V, ou une prise à plusieurs circuits à un seul appareil, est signalé.\n- La fiche 208 V des projecteurs est donnée « à vérifier » : les manuels consultés ne la nomment pas.\n- Un projet enregistré avec cette version ne s'ouvre plus dans la 0.2.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.2.0/MCP-WIRE-0.2.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.2.0/MCP-WIRE-Setup-0.2.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.3.0/MCP-WIRE-0.3.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.3.0/MCP-WIRE-Setup-0.3.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "6484293e13b8d382d7afac130010890ee38c8749ef3f5b726f6e4caf57a90acc",
-        "win-x64": "39d8c416c5165eb91e1883fc22d6c08059533cceb6aa09e1513cb1d6512cf1dc"
+        "mac-arm64": "bf14611bdca0670487608508c981c6a2aeac2c29d934b33454b52d58be6b84fe",
+        "win-x64": "5dd4ac12c06316ec1b2dcc9fd1fe611d2d77991bffa0c95e5b753c373990433f"
       },
       "history": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-29",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.3.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.3.0/MCP-WIRE-0.3.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.3.0/MCP-WIRE-Setup-0.3.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "bf14611bdca0670487608508c981c6a2aeac2c29d934b33454b52d58be6b84fe",
+            "win-x64": "5dd4ac12c06316ec1b2dcc9fd1fe611d2d77991bffa0c95e5b753c373990433f"
+          },
+          "notes": "- **Racks** : nouvelle page. Glisser les appareils des plans sur un rack, avant et arrière, pleine largeur ou demi-largeur ; une place prise est refusée. Panneaux, tablettes, tiroirs, passe-câbles. Remplissage automatique, les plus lourds en bas.\n- **Totaux par rack** : U occupés, poids, puissance, ampères à 120 V, à 208 V et par phase en triphasé. Un appareil sans poids ou puissance connus est signalé.\n- **Export DXF** (AutoCAD et autres logiciels de CAO) : plans et racks, un calque par genre d'élément, racks aux dimensions réelles en millimètres. Les racks sortent aussi en PDF, SVG, PNG, et dans une liste.\n- **Exemples dessinés** à côté des choix d'épaisseur, de trait, de départ et d'arrivée.\n- **Électricité nord-américaine** : distributions 120/208 V, Cam-Lok, L21-30, L6-20, L6-30, 14-50, Edison, Socapex, CS6365. Les armoires et prises européennes (CEE 16, 32, 63 A) sortent du catalogue ; les anciens projets les gardent.\n- **Contrôle du secteur** : relier du 120 V à un appareil 208 V, ou une prise à plusieurs circuits à un seul appareil, est signalé.\n- La fiche 208 V des projecteurs est donnée « à vérifier » : les manuels consultés ne la nomment pas.\n- Un projet enregistré avec cette version ne s'ouvre plus dans la 0.2."
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-29",
@@ -1759,7 +1777,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T23:31:17.467Z",
+  "updated": "2026-12-29T23:32:12.779Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "pucTJDaZXgShe43nM9cuj/WzPvySiIQYau4VPmILW+6cWPtxG95YNjdI1Se6F0v/j5F4iCGnBZktx9d5RO7QDw=="
+  "signature": "sh4RbW37472JyUNcCAITqBcRBiKuWHVs0EwiQwkjuSHcsQ3DRO9JbUMN/JvtrQeoaGDgdcIWqQ0NK2iVk5xRAw=="
 }
