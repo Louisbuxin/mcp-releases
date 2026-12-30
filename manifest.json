@@ -798,35 +798,56 @@
     },
     "prez": {
       "name": "MCP-Prez Control",
-      "version": "1.4.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.4.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : compléter le conducteur (heures, orateurs, fichiers de la médiathèque, ordre). Un passage lancé ou terminé ne change pas, et rien n'est ouvert sur les postes.\n- Le mot de passe du dashboard n'est pas donné à l'IA : le Control crée une clé à part (`ai-access.key`, dans son dossier de données), lue par MCP-Launcher sur ce poste et limitée au conducteur.",
+      "version": "1.4.1",
+      "date": "2026-12-30",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.4.1",
+      "notes": "- **Windows** : les programmes Control et Agent portent enfin leur vrai numéro de version. Ils indiquaient toujours 1.0.0, et MCP-Launcher proposait la mise à jour sans fin alors qu'elle était bien installée.",
       "assets": {
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.0/MCP-Prez_Control-Setup.exe",
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.0/MCP-Prez_Control-macOS-arm64.pkg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.0/MCP-Prez_Control-macOS-x64.pkg"
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez_Control-Setup.exe",
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez_Control-macOS-arm64.pkg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez_Control-macOS-x64.pkg"
       },
       "sha256": {
-        "win-x64": "342cf9f8158de2927ecd20fd93cb5847cb7ee17c4adac4fd43be115992a89c38",
-        "mac-arm64": "eae7fbbafced06714ba7a6131821cd7a165eb0b9dd9c1a414c341bdea63e1542",
-        "mac-x64": "11c8b16b0c94a4abf850c6ca93e0a64adddf97fbd4f8fa427e58e6ac4b5cd972"
+        "win-x64": "e4ea82e498786f27a7c0cf5a66ba0efd6e9845d8ed434b9d5e4f6257d6a41c0d",
+        "mac-arm64": "9241495f840f4958e546d8d183f321cc5eaed685892304b1ad81c986ef07cbda",
+        "mac-x64": "7adfe823b563e4505e00c9fea9f1a996accc3c66476dd691b0c4c36f13ca5cf7"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.0/MCP-Prez-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.0/MCP-Prez-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.0/MCP-Prez-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.0/MCP-Prez-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.0/monochrome-mcp-prez-1.0.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/monochrome-mcp-prez-1.0.0.tgz",
         "sha256": "bd5d363cae783759236ab43793cb7d11aae6596f0623f9e94d7975a7d3551ec1"
       },
       "history": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-30",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.4.1",
+          "platforms": [
+            "win-x64",
+            "mac-arm64",
+            "mac-x64"
+          ],
+          "assets": {
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez_Control-Setup.exe",
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez_Control-macOS-arm64.pkg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez_Control-macOS-x64.pkg"
+          },
+          "sha256": {
+            "win-x64": "e4ea82e498786f27a7c0cf5a66ba0efd6e9845d8ed434b9d5e4f6257d6a41c0d",
+            "mac-arm64": "9241495f840f4958e546d8d183f321cc5eaed685892304b1ad81c986ef07cbda",
+            "mac-x64": "7adfe823b563e4505e00c9fea9f1a996accc3c66476dd691b0c4c36f13ca5cf7"
+          },
+          "notes": "- **Windows** : les programmes Control et Agent portent enfin leur vrai numéro de version. Ils indiquaient toujours 1.0.0, et MCP-Launcher proposait la mise à jour sans fin alors qu'elle était bien installée."
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-28",
@@ -1849,7 +1870,7 @@
       ]
     }
   },
-  "updated": "2026-12-29T23:49:01.376Z",
+  "updated": "2026-12-30T19:05:09.042Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "nqiS99gTLNBwBzER3eK2t8FCbcwgUTL0HoECaq55RRJDuQtHMrWdgC52r2hq6oAYQkeoLdwa18tJ9cD48nWJBw=="
+  "signature": "b+bG2QxPzaRY5RJ1O68lmvIS8xpXbUGAq9Zuu9TWGzcVi4yNtnRGfFL39ngoJBbvD6a5CwcIeG71lCjQ/HCxDA=="
 }
