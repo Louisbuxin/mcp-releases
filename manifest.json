@@ -1859,18 +1859,37 @@
     },
     "cad": {
       "name": "MCP-CAD",
-      "version": "0.1.1",
-      "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cad-v0.1.1",
+      "version": "0.2.0",
+      "date": "2026-12-30",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cad-v0.2.0",
+      "notes": "- **Pieds-pouces ou mètres** : la bascule **pi-po | m**, en haut de l'écran, change tout le plan d'un clic. Les éléments posés gardent leur taille réelle.\n- Un nouveau projet démarre en **pieds et pouces**, sur papier 11 × 17, puis reprend la dernière unité choisie. Les projets déjà enregistrés gardent la leur.\n- Longueurs en fractions, au 1/16 de pouce. Saisies acceptées : `12'-6 1/2\"`, `12 pi 6 po`, `12.5` (pieds), `6 1/2\"`, ou `3.5 m`.\n- **Tailles nord-américaines** en pieds : scène 24' × 16', praticable 4' × 8', ponts de 12\" et 16\" en éléments de 10', semi-remorque de 53', table de 6'.\n- **Planches** : échelles d'architecture (1/4\" = 1'-0\"), papiers Letter, Tabloid, ARCH C, D et E. Barre d'échelle et grille en pieds.\n- Poids en livres, surfaces en pieds carrés, implantation en pieds-pouces. Le DXF d'un projet en pieds sort en pouces.\n- Espaces et lettres passent maintenant dans une longueur tapée pendant un tracé (`6 ft`).",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.1.1/MCP-CAD-0.1.1-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.1.1/MCP-CAD-Setup-0.1.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.2.0/MCP-CAD-0.2.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.2.0/MCP-CAD-Setup-0.2.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "d8e9da1ca56cc1426d538c9c234784cd4ae7e20588560adb945fb1f2fe27368f",
-        "win-x64": "29839842ed9ec3cae484275eb3d2b57135c998f36f92c6af944e3872139a7ce3"
+        "mac-arm64": "a13d53fb7b0677a252a1554b0749520de0c647ac3a3bbf525e76b0582433b6dc",
+        "win-x64": "f871d79fe269e546c76e0768c42251478236e877e394f42c4205416e8646de7d"
       },
       "history": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-30",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cad-v0.2.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.2.0/MCP-CAD-0.2.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.2.0/MCP-CAD-Setup-0.2.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "a13d53fb7b0677a252a1554b0749520de0c647ac3a3bbf525e76b0582433b6dc",
+            "win-x64": "f871d79fe269e546c76e0768c42251478236e877e394f42c4205416e8646de7d"
+          },
+          "notes": "- **Pieds-pouces ou mètres** : la bascule **pi-po | m**, en haut de l'écran, change tout le plan d'un clic. Les éléments posés gardent leur taille réelle.\n- Un nouveau projet démarre en **pieds et pouces**, sur papier 11 × 17, puis reprend la dernière unité choisie. Les projets déjà enregistrés gardent la leur.\n- Longueurs en fractions, au 1/16 de pouce. Saisies acceptées : `12'-6 1/2\"`, `12 pi 6 po`, `12.5` (pieds), `6 1/2\"`, ou `3.5 m`.\n- **Tailles nord-américaines** en pieds : scène 24' × 16', praticable 4' × 8', ponts de 12\" et 16\" en éléments de 10', semi-remorque de 53', table de 6'.\n- **Planches** : échelles d'architecture (1/4\" = 1'-0\"), papiers Letter, Tabloid, ARCH C, D et E. Barre d'échelle et grille en pieds.\n- Poids en livres, surfaces en pieds carrés, implantation en pieds-pouces. Le DXF d'un projet en pieds sort en pouces.\n- Espaces et lettres passent maintenant dans une longueur tapée pendant un tracé (`6 ft`)."
+        },
         {
           "version": "0.1.1",
           "date": "2026-12-29",
@@ -1891,7 +1910,7 @@
       ]
     }
   },
-  "updated": "2026-12-30T19:06:30.123Z",
+  "updated": "2026-12-30T19:07:37.218Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "H/Nl/+z0gkKo2k5qq8Qz85rdkr0GaHiJ3cfmbwsUFMvNI3EPfMHhqlEv3yzq5EZ3sDSllfAYERAP7CqdPV5nCA=="
+  "signature": "O3LTgw/BaTQS6dSiPHTY/0z+MWXhgV7rngtugI+Q+YQl7J7Rs7AKie0YA2xEhfsCxH9ycU8uFEVKGBlTVKcABQ=="
 }
