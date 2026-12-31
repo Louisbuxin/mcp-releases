@@ -1069,35 +1069,56 @@
     },
     "prompt": {
       "name": "MCP-Prompt",
-      "version": "0.6.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.6.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : ajouter un texte à la liste ou corriger un texte, avec sa durée ou son heure de fin. Le texte en lecture ne change pas ; ta version est gardée en copie (« avant IA »).",
+      "version": "0.8.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.8.0",
+      "notes": "- **Conducteur commun** (onglet MCP-Prez › Suivre le conducteur) : le passage lancé dans MCP-Prez amène son texte, celui noté dans sa fiche ou celui du même titre. Une lecture en cours n'est jamais coupée : le texte suivant attend la pause.\n- « Passage suivant » fait avancer MCP-Prez, MCP-Prompt et MCP-Jingle ensemble, par le bouton ou un contrôleur (LEARN).\n- **Écran allégé** : les cinq boutons d'insertion (section, slide, indication, arrêt, gras) deviennent une liste « Insérer… ».",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.6.0/MCP-Prompt-0.6.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.6.0/MCP-Prompt-0.6.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.6.0/MCP-Prompt-0.6.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-0.8.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-0.8.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-0.8.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "d1124c8364fff95b450c34044d713e9ec09b93df5be0e869d5aec5ccc5c15747",
-        "mac-x64": "96ccfd1c91f03296e4d08bf963bb45230ac32c1d543be1a012a3a68d558e718e",
-        "win-x64": "c21e3e81b6db5b035def4210d565e3c94166ffd6914f2ba6399acf39b29c1c37"
+        "mac-arm64": "fc7fc1c16f4ab66797d357b631d97e4fa3257dea28c5c123ae8994e81e9924e9",
+        "mac-x64": "4c9516f6ee018a57b430dcb4cae3b443fda4490c48a5e3ebe266ac2aa5537607",
+        "win-x64": "3d22f8539c21f2d427634489551ef1936fa14f7a2249b72fb6fad463a3c64edb"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.6.0/MCP-Prompt-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.6.0/MCP-Prompt-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.6.0/MCP-Prompt-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.6.0/MCP-Prompt-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.6.0/monochrome-mcp-prompt-1.0.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/monochrome-mcp-prompt-1.0.0.tgz",
         "sha256": "d3aa896b6f760dd31c145ccd888d85c04471a31109418ee732a64a5881aced66"
       },
       "history": [
+        {
+          "version": "0.8.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prompt-v0.8.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-0.8.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-0.8.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prompt-v0.8.0/MCP-Prompt-0.8.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "fc7fc1c16f4ab66797d357b631d97e4fa3257dea28c5c123ae8994e81e9924e9",
+            "mac-x64": "4c9516f6ee018a57b430dcb4cae3b443fda4490c48a5e3ebe266ac2aa5537607",
+            "win-x64": "3d22f8539c21f2d427634489551ef1936fa14f7a2249b72fb6fad463a3c64edb"
+          },
+          "notes": "- **Conducteur commun** (onglet MCP-Prez › Suivre le conducteur) : le passage lancé dans MCP-Prez amène son texte, celui noté dans sa fiche ou celui du même titre. Une lecture en cours n'est jamais coupée : le texte suivant attend la pause.\n- « Passage suivant » fait avancer MCP-Prez, MCP-Prompt et MCP-Jingle ensemble, par le bouton ou un contrôleur (LEARN).\n- **Écran allégé** : les cinq boutons d'insertion (section, slide, indication, arrêt, gras) deviennent une liste « Insérer… »."
+        },
         {
           "version": "0.6.0",
           "date": "2026-12-28",
@@ -1973,7 +1994,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:09:27.657Z",
+  "updated": "2026-12-31T17:11:37.067Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "W/HRd6W81D/rNLSBK9vYzOEpgGIX575/UGTAVuceBGL5FKyC89/56srZqu6jwVMyh+XuBwmUA2ZgCrXuZ7OOCQ=="
+  "signature": "5D3zbpqWoS78ZIWO+Igtkw0uca3t4nYjgil3LmlhzZ9KSh7/6aBW5dYMifXEicRTsUyrmsx2EhktPy88TPRjDg=="
 }
