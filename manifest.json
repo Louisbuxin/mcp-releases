@@ -1634,19 +1634,37 @@
     },
     "pa-design": {
       "name": "MCP PA Design",
-      "version": "0.17.0",
-      "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.17.0",
-      "notes": "- **MCP-CAD** : importer un plan `.mcpcad` ajoute ses volumes en un modèle 3D, et ses enceintes, zones d'écoute et micros en objets de l'étude, à leur place.\n- MCP-CAD ouvre les études `.mcppa` et les renvoie sans perdre de réglage.",
+      "version": "0.19.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.19.0",
+      "notes": "- **Amplification** (page Rapport) : ampli de chaque groupe, boîtes par sortie, longueur des câbles, liste des amplis et de leurs départs. L'impédance n'est pas contrôlée : la vérifier dans la notice.\n- **Envoyer vers MCP-WIRE** : amplis, enceintes et câbles haut-parleur, boîte par boîte.\n- **Écran allégé** : vue, outil, poignée et carte en petites listes. Sommation, pas, rendu, échelle, échelon et obstacles passent dans Réglages › Étude ouverte.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.17.0/MCP-PA-Design-0.17.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.17.0/MCP-PA-Design-Setup-0.17.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.19.0/MCP-PA-Design-0.19.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.19.0/MCP-PA-Design-Setup-0.19.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "98902c3ac4ac295386837af595f5bc5e102581513e3b574056c8391211924114",
-        "win-x64": "37ebe89f9f4321f90fba9bcf1d4aed9b2c52ace351cc6e3c97064f3eeeecbd8d"
+        "mac-arm64": "29c739d29a7e310a51e2b647e9e974064a41b8328c2dd0336e7429467541200a",
+        "win-x64": "56dd5722d8cff9da4057dcf643bc864cb04068d3ad4e5171e21c527a8f05b602"
       },
       "history": [
+        {
+          "version": "0.19.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.19.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.19.0/MCP-PA-Design-0.19.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.19.0/MCP-PA-Design-Setup-0.19.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "29c739d29a7e310a51e2b647e9e974064a41b8328c2dd0336e7429467541200a",
+            "win-x64": "56dd5722d8cff9da4057dcf643bc864cb04068d3ad4e5171e21c527a8f05b602"
+          },
+          "notes": "- **Amplification** (page Rapport) : ampli de chaque groupe, boîtes par sortie, longueur des câbles, liste des amplis et de leurs départs. L'impédance n'est pas contrôlée : la vérifier dans la notice.\n- **Envoyer vers MCP-WIRE** : amplis, enceintes et câbles haut-parleur, boîte par boîte.\n- **Écran allégé** : vue, outil, poignée et carte en petites listes. Sommation, pas, rendu, échelle, échelon et obstacles passent dans Réglages › Étude ouverte."
+        },
         {
           "version": "0.17.0",
           "date": "2026-12-29",
@@ -2153,7 +2171,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:28:53.668Z",
+  "updated": "2026-12-31T17:30:06.589Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "ABfiTUj5SdurqacMvtKoho0a4Kin/VNudVGmtn8+Quhy5jrob/OzTqjDzyPu4w22nBPtAOyZA/VjalLGAy8kCQ=="
+  "signature": "0GpN9aXAOCAtXrTtUcZBHC07/Me7F6mnzWHb2wfSug2M/wyp9ttPMx/UPxqdK9YBrOCiAzGiDZtJkhzEnsCDCQ=="
 }
