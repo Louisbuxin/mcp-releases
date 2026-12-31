@@ -801,31 +801,52 @@
     },
     "pattern": {
       "name": "MCP-Pattern",
-      "version": "0.5.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pattern-v0.5.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : calculs de projection avec fondus, canvas, surfaces LED, projection et écran, informations du rapport. La page ouverte se met à jour seule, et **Annuler** rend l'état d'avant. Impossible quand une image est affichée sur une sortie.",
+      "version": "0.7.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pattern-v0.7.0",
+      "notes": "- Les mires, pixel maps et aplats se lancent aussi depuis MCP-Proj, projecteur par projecteur.\n- **Écran allégé** : calcul affiché, vue, orientation, optique, blend et quadrillage en petites listes de choix.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.5.0/MCP-Pattern-0.5.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.5.0/MCP-Pattern-0.5.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.5.0/MCP-Pattern-0.5.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-0.7.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-0.7.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-0.7.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "575435d0d9a22e017c9de7fb6d9a06083e7fc50e1936106d222304c48345c336",
-        "mac-x64": "b57bc5725d5fe4595f7b1fe0f123ba1a257b6f32e7a8638595db5798775b477f",
-        "win-x64": "3b9622c7564868d6b9a32dddcf940e8ee9bebb08355349cadd5cf09be7e699a2"
+        "mac-arm64": "283cc1dd9e1f380738e9717bae15a9838ad8abfed8d01071add3193550b0ac2d",
+        "mac-x64": "f253449cd2261eaca3c0932d16f734463ce360df6ff44cbbea40e35f48ef4320",
+        "win-x64": "d20e961b6377c40b4136a36155afe9be44dec5202d059b683e8d53c42cef23f8"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.5.0/MCP-Pattern-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.5.0/MCP-Pattern-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.5.0/MCP-Pattern-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.5.0/MCP-Pattern-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-Manual-EN.pdf"
         }
       },
       "history": [
+        {
+          "version": "0.7.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pattern-v0.7.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-0.7.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-0.7.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pattern-v0.7.0/MCP-Pattern-0.7.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "283cc1dd9e1f380738e9717bae15a9838ad8abfed8d01071add3193550b0ac2d",
+            "mac-x64": "f253449cd2261eaca3c0932d16f734463ce360df6ff44cbbea40e35f48ef4320",
+            "win-x64": "d20e961b6377c40b4136a36155afe9be44dec5202d059b683e8d53c42cef23f8"
+          },
+          "notes": "- Les mires, pixel maps et aplats se lancent aussi depuis MCP-Proj, projecteur par projecteur.\n- **Écran allégé** : calcul affiché, vue, orientation, optique, blend et quadrillage en petites listes de choix."
+        },
         {
           "version": "0.5.0",
           "date": "2026-12-28",
@@ -2057,7 +2078,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:19:53.697Z",
+  "updated": "2026-12-31T17:21:30.220Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "sJurp/FVPrmMZOTCKoGPofkP8wRC7HAhwCCoJh/AjHV/gtGB6MLMBRm55tSjPLcsr70nnj3EDRenFKiAlQcJDg=="
+  "signature": "145G+pbxvTVOXHTwz3M6maftYBR+E3fRvuxnoNWqecxncHFnY7AjQ2bh/sz0QxwSSXQOt7hhMlOIpiZ8mahvBQ=="
 }
