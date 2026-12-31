@@ -819,35 +819,56 @@
     },
     "prez": {
       "name": "MCP-Prez Control",
-      "version": "1.4.1",
-      "date": "2026-12-30",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.4.1",
-      "notes": "- **Windows** : les programmes Control et Agent portent enfin leur vrai numéro de version. Ils indiquaient toujours 1.0.0, et MCP-Launcher proposait la mise à jour sans fin alors qu'elle était bien installée.",
+      "version": "1.6.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.6.0",
+      "notes": "- **Conducteur commun** : chaque passage peut nommer un texte de MCP-Prompt et un jingle de MCP-Jingle. Au lancement, les deux apps suivent, si le suivi y est activé (MCP-Prompt 0.8.0, MCP-Jingle 0.9.0).\n- **Prêt pour le show** : le Launcher peut lire l'état des machines et le nombre de passages du conducteur.\n- **Écran allégé** : logiciel PowerPoint, écrans, cadrage du fond d'écran, timers et mosaïque en petites listes de choix.",
       "assets": {
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez_Control-Setup.exe",
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez_Control-macOS-arm64.pkg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez_Control-macOS-x64.pkg"
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez_Control-Setup.exe",
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez_Control-macOS-arm64.pkg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez_Control-macOS-x64.pkg"
       },
       "sha256": {
-        "win-x64": "e4ea82e498786f27a7c0cf5a66ba0efd6e9845d8ed434b9d5e4f6257d6a41c0d",
-        "mac-arm64": "9241495f840f4958e546d8d183f321cc5eaed685892304b1ad81c986ef07cbda",
-        "mac-x64": "7adfe823b563e4505e00c9fea9f1a996accc3c66476dd691b0c4c36f13ca5cf7"
+        "win-x64": "9dd3dcfcfd87c2f05b962623a643ba8dd53c93aaa6ffc5f164a2822d678b7d99",
+        "mac-arm64": "06c7c92de87fca8a66232b0dfa0f9434d242f597a7a9d112856376e5124c64c0",
+        "mac-x64": "7dd5eda2b99aa7ceda060837620d7e0eda61e913be83be7427a61139b62a299a"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/MCP-Prez-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.4.1/monochrome-mcp-prez-1.0.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/monochrome-mcp-prez-1.0.0.tgz",
         "sha256": "bd5d363cae783759236ab43793cb7d11aae6596f0623f9e94d7975a7d3551ec1"
       },
       "history": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/prez-v1.6.0",
+          "platforms": [
+            "win-x64",
+            "mac-arm64",
+            "mac-x64"
+          ],
+          "assets": {
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez_Control-Setup.exe",
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez_Control-macOS-arm64.pkg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/prez-v1.6.0/MCP-Prez_Control-macOS-x64.pkg"
+          },
+          "sha256": {
+            "win-x64": "9dd3dcfcfd87c2f05b962623a643ba8dd53c93aaa6ffc5f164a2822d678b7d99",
+            "mac-arm64": "06c7c92de87fca8a66232b0dfa0f9434d242f597a7a9d112856376e5124c64c0",
+            "mac-x64": "7dd5eda2b99aa7ceda060837620d7e0eda61e913be83be7427a61139b62a299a"
+          },
+          "notes": "- **Conducteur commun** : chaque passage peut nommer un texte de MCP-Prompt et un jingle de MCP-Jingle. Au lancement, les deux apps suivent, si le suivi y est activé (MCP-Prompt 0.8.0, MCP-Jingle 0.9.0).\n- **Prêt pour le show** : le Launcher peut lire l'état des machines et le nombre de passages du conducteur.\n- **Écran allégé** : logiciel PowerPoint, écrans, cadrage du fond d'écran, timers et mosaïque en petites listes de choix."
+        },
         {
           "version": "1.4.1",
           "date": "2026-12-30",
@@ -1931,7 +1952,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:02:41.890Z",
+  "updated": "2026-12-31T17:08:24.090Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "ZZUSLS/BcS2gyUtjyz0L0AJJ09CccpFo1u69bhcdRXi3/y84s1sQ5gY5dZX78K3kD0NdRPaUapDOXY22KTh2CA=="
+  "signature": "0oe4Wg5vJa2C8C57cAadESfXeEAnXzFJs83h8yGON1ESuka2kDA0Rxmkt5QAdtMTtH0KfHEUiAOuNNuCQzcXCg=="
 }
