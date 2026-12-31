@@ -1634,19 +1634,37 @@
     },
     "pa-design": {
       "name": "MCP PA Design",
-      "version": "0.19.0",
+      "version": "0.20.0",
       "date": "2026-12-31",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.19.0",
-      "notes": "- **Amplification** (page Rapport) : ampli de chaque groupe, boîtes par sortie, longueur des câbles, liste des amplis et de leurs départs. L'impédance n'est pas contrôlée : la vérifier dans la notice.\n- **Envoyer vers MCP-WIRE** : amplis, enceintes et câbles haut-parleur, boîte par boîte.\n- **Écran allégé** : vue, outil, poignée et carte en petites listes. Sommation, pas, rendu, échelle, échelon et obstacles passent dans Réglages › Étude ouverte.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.20.0",
+      "notes": "- **Snapshots** (page Mesure) : le bouton « Snapshot » (ou la barre d'espace) garde la courbe affichée ; « Un par micro » en garde un pour chaque micro. Chaque snapshot a une pastille de couleur : cliquer dessus choisit sa couleur, sur l'écran comme dans le rapport.\n- **Groupes de micros** : ranger les micros dans des groupes, avec un nom et une couleur au choix. Les micros d'un groupe prennent des nuances de sa couleur ; un micro seul garde la sienne. Dans l'étude (liste, vue 3D, courbes) et dans la page Mesure, où une case suspend tout le groupe.\n- Une couleur trop sombre ou trop claire pour le fond est éclaircie ou foncée à l'affichage, pour rester lisible.\n- Correction : l'envoi vers MCP-WIRE perdait des câbles haut-parleur avec les Powersoft X4 et X8 et le Crown I-Tech 4x3500HDS, depuis MCP-WIRE 0.6.0.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.19.0/MCP-PA-Design-0.19.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.19.0/MCP-PA-Design-Setup-0.19.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.20.0/MCP-PA-Design-0.20.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.20.0/MCP-PA-Design-Setup-0.20.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "29c739d29a7e310a51e2b647e9e974064a41b8328c2dd0336e7429467541200a",
-        "win-x64": "56dd5722d8cff9da4057dcf643bc864cb04068d3ad4e5171e21c527a8f05b602"
+        "mac-arm64": "23e53c0350063494e26db75a8a9d8e069469a7b5b3b39ef8cc9bd811458309dc",
+        "win-x64": "166a29387bc2cd420b5a6c7303eed707e1f36cdff332e14b4d5edba92fd8735e"
       },
       "history": [
+        {
+          "version": "0.20.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/pa-design-v0.20.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.20.0/MCP-PA-Design-0.20.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/pa-design-v0.20.0/MCP-PA-Design-Setup-0.20.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "23e53c0350063494e26db75a8a9d8e069469a7b5b3b39ef8cc9bd811458309dc",
+            "win-x64": "166a29387bc2cd420b5a6c7303eed707e1f36cdff332e14b4d5edba92fd8735e"
+          },
+          "notes": "- **Snapshots** (page Mesure) : le bouton « Snapshot » (ou la barre d'espace) garde la courbe affichée ; « Un par micro » en garde un pour chaque micro. Chaque snapshot a une pastille de couleur : cliquer dessus choisit sa couleur, sur l'écran comme dans le rapport.\n- **Groupes de micros** : ranger les micros dans des groupes, avec un nom et une couleur au choix. Les micros d'un groupe prennent des nuances de sa couleur ; un micro seul garde la sienne. Dans l'étude (liste, vue 3D, courbes) et dans la page Mesure, où une case suspend tout le groupe.\n- Une couleur trop sombre ou trop claire pour le fond est éclaircie ou foncée à l'affichage, pour rester lisible.\n- Correction : l'envoi vers MCP-WIRE perdait des câbles haut-parleur avec les Powersoft X4 et X8 et le Crown I-Tech 4x3500HDS, depuis MCP-WIRE 0.6.0."
+        },
         {
           "version": "0.19.0",
           "date": "2026-12-31",
@@ -2267,7 +2285,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T20:27:28.243Z",
+  "updated": "2026-12-31T23:12:27.179Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "FvY6KVRWIR2g34RuhhkKFveOhFhTw4i/GHKZr2QNIQ6LtyfxNuYczh50bjZi4mgdeg6RNepfh4xJ9tSn+potAw=="
+  "signature": "jkRDdM0r5HoXiobwvp2xL3aauidAmtXX/P8I8uz/6UM45Btrms4sIAQQ9L+8r6Ej8tmxjxloTx9nXRYhP8QxBg=="
 }
