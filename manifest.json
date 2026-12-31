@@ -2130,19 +2130,37 @@
     },
     "wire": {
       "name": "MCP-WIRE",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "date": "2026-12-31",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.6.0",
-      "notes": "- **Prises au bon endroit dans les racks** : sur les photos, chaque prise est posée sur la vraie. 14 188 prises relevées sur 564 appareils, avant et arrière ; une façade prise en plongée est cadrée pour rester lisible. Une prise non repérée apparaît en pointillés, en bas : « Placer les prises » permet de la poser. Les prises déjà placées à la main sont gardées.\n- **Feuilles de patch par équipement** : une feuille pour un Yamaha Rio, un panneau SDI, une matrice… avec la façade, les numéros de câbles, l'appareil et la prise d'en face, l'emplacement et la longueur. Un panneau se lit point par point, arrivée et départ. PDF, Excel ou CSV, pour un appareil ou plusieurs.\n- **1 543 photos officielles** : 977 appareils vus de face, 566 vus de l'arrière.\n- **Petit schéma** à la place de la photo quand il n'en existe pas, sur les plans, dans les racks et dans le catalogue.\n- Nombres de prises corrigés d'après les photos (Crown I-Tech 4x3500HDS, Martin Audio iK42, NEXO NXAMP4x4 MK2, Clear-Com Arcadia, LumiNode 12, Kramer VP-440X et d'autres). Les appareils déjà posés gardent leurs prises.\n- Photos fausses retirées (UniFi 16 PoE Gen2). Un projet enregistré avec cette version ne s'ouvre plus dans une version antérieure.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.7.0",
+      "notes": "- Racks : profondeur utile du rack et profondeur de chaque appareil, en mm ou en pouces selon l'unité du projet. Un appareil trop profond, trop juste pour les câbles, ou qui touche celui monté à l'arrière, est signalé dans le rack et dans Listes › Contrôle. Rien n'est retiré du rack.\n- Racks › 3D : le rack en volume et à l'échelle, avec les photos avant et arrière. Glisser pour tourner, cliquer pour choisir ; vues toutes faites (trois quarts, avant, arrière, côté, dessus) et parois pleines ou transparentes.\n- Rack roulant de tournée : roulettes et caisse, dimensions hors tout pour le camion. Sans mesure saisie, elles sont estimées et marquées comme telles.\n- La vue 3D s'exporte en PDF, PNG, JPEG et SVG ; en DXF, ce sont de vrais volumes en mm.\n- Profondeur officielle relevée pour 185 fiches (Barco, d&b, Modulo Pi, Yamaha, NETGEAR, Luminex, AJA, MikroTik…). Pour les autres, la saisir une fois sur un appareil : elle vaut pour tout le modèle et reste au catalogue. Tant qu'elle manque, l'appareil est dessiné en pointillés.\n- Listes : profondeur des appareils et dimensions des racks.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.6.0/MCP-WIRE-0.6.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.6.0/MCP-WIRE-Setup-0.6.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.7.0/MCP-WIRE-0.7.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.7.0/MCP-WIRE-Setup-0.7.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "7794f61b29a99dcf27de99fda9031116c4c30f15b2b6db91883b639a641ad5bb",
-        "win-x64": "8a51386e1ce54854ac13e4cf6cb68aab4d577c23bcd791b4eaa026f34ca59ef3"
+        "mac-arm64": "4f8e02fdcf86d1e901faae320a200240ab4d871cf9189f6e84b8edaec1181579",
+        "win-x64": "60640f8cf10b50bf5b673c6cecb9d41bc6e9e9792e2b730b64eb00a7f2337a0f"
       },
       "history": [
+        {
+          "version": "0.7.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.7.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.7.0/MCP-WIRE-0.7.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.7.0/MCP-WIRE-Setup-0.7.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "4f8e02fdcf86d1e901faae320a200240ab4d871cf9189f6e84b8edaec1181579",
+            "win-x64": "60640f8cf10b50bf5b673c6cecb9d41bc6e9e9792e2b730b64eb00a7f2337a0f"
+          },
+          "notes": "- Racks : profondeur utile du rack et profondeur de chaque appareil, en mm ou en pouces selon l'unité du projet. Un appareil trop profond, trop juste pour les câbles, ou qui touche celui monté à l'arrière, est signalé dans le rack et dans Listes › Contrôle. Rien n'est retiré du rack.\n- Racks › 3D : le rack en volume et à l'échelle, avec les photos avant et arrière. Glisser pour tourner, cliquer pour choisir ; vues toutes faites (trois quarts, avant, arrière, côté, dessus) et parois pleines ou transparentes.\n- Rack roulant de tournée : roulettes et caisse, dimensions hors tout pour le camion. Sans mesure saisie, elles sont estimées et marquées comme telles.\n- La vue 3D s'exporte en PDF, PNG, JPEG et SVG ; en DXF, ce sont de vrais volumes en mm.\n- Profondeur officielle relevée pour 185 fiches (Barco, d&b, Modulo Pi, Yamaha, NETGEAR, Luminex, AJA, MikroTik…). Pour les autres, la saisir une fois sur un appareil : elle vaut pour tout le modèle et reste au catalogue. Tant qu'elle manque, l'appareil est dessiné en pointillés.\n- Listes : profondeur des appareils et dimensions des racks."
+        },
         {
           "version": "0.6.0",
           "date": "2026-12-31",
@@ -2306,7 +2324,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T23:14:28.015Z",
+  "updated": "2026-12-31T23:16:00.962Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "b8uKPYga19RDPi5aOpAlv9AE1tCBj0LzI8WJLntc+5PL57Ae1EGr7RmAYedCjBuNHWL41r/29wz33gW5905bAw=="
+  "signature": "emBMhTuC4ZgyTs9DHB0MuzO3E4QS0HDd4xwzWEnTnj0ktzeO3rfjypaw3RxCSd000vaqN0vMIqz88RHPnPj3Dg=="
 }
