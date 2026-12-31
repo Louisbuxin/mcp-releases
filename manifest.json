@@ -2091,19 +2091,37 @@
     },
     "wire": {
       "name": "MCP-WIRE",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "date": "2026-12-31",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.5.0",
-      "notes": "- **Cartes interchangeables** : choisir la carte de chaque emplacement et l'ordre des cartes (Barco E2, Analog Way, NovaStar, consoles, cadres de brassage…). 211 cartes pour 205 appareils ; un emplacement dont le nombre n'a pas été relevé est marqué « à vérifier ». Les câbles suivent.\n- **Modulo Pi** : toute la gamme de décembre 2026, une fiche par référence (Kinetic, Kinetic XT, Player Pro, Standard, Mini, Nano, SDM, Bridge, châssis renforcés), avec ses photos et ses cartes d'entrée.\n- **Réseau réel** : comparer les adresses du plan avec les appareils vus par MCP-NET, ou avec sa liste CSV.\n- **Étiquettes de câbles et d'appareils**, en planches à imprimer.\n- **Bilan électrique par phase** et **poids par rack**.\n- **Matériel reçu des autres apps** : MCP-CAD, MCP PA Design et MCP-LED envoient leurs appareils, et leurs câbles, dans un sous-plan. Un second envoi met à jour les mêmes blocs ; rien n'est retiré.\n- 1 295 photos officielles.\n- **Vos propres photos** : dans la Bibliothèque, chaque fiche a sa photo avant et sa photo arrière, à choisir ou à glisser dessus. Les appareils déjà posés sur le plan la prennent aussi. « Retirer » remet celle du catalogue.\n- **Écran allégé** : les neuf boutons d'alignement deviennent une liste « Aligner… » ; l'affichage des plans est regroupé dans Réglages, la case Photos reste au-dessus du plan. 13 photos DiGiCo ajoutées.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.6.0",
+      "notes": "- **Prises au bon endroit dans les racks** : sur les photos, chaque prise est posée sur la vraie. 14 188 prises relevées sur 564 appareils, avant et arrière ; une façade prise en plongée est cadrée pour rester lisible. Une prise non repérée apparaît en pointillés, en bas : « Placer les prises » permet de la poser. Les prises déjà placées à la main sont gardées.\n- **Feuilles de patch par équipement** : une feuille pour un Yamaha Rio, un panneau SDI, une matrice… avec la façade, les numéros de câbles, l'appareil et la prise d'en face, l'emplacement et la longueur. Un panneau se lit point par point, arrivée et départ. PDF, Excel ou CSV, pour un appareil ou plusieurs.\n- **1 543 photos officielles** : 977 appareils vus de face, 566 vus de l'arrière.\n- **Petit schéma** à la place de la photo quand il n'en existe pas, sur les plans, dans les racks et dans le catalogue.\n- Nombres de prises corrigés d'après les photos (Crown I-Tech 4x3500HDS, Martin Audio iK42, NEXO NXAMP4x4 MK2, Clear-Com Arcadia, LumiNode 12, Kramer VP-440X et d'autres). Les appareils déjà posés gardent leurs prises.\n- Photos fausses retirées (UniFi 16 PoE Gen2). Un projet enregistré avec cette version ne s'ouvre plus dans une version antérieure.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.5.0/MCP-WIRE-0.5.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.5.0/MCP-WIRE-Setup-0.5.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.6.0/MCP-WIRE-0.6.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.6.0/MCP-WIRE-Setup-0.6.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "b55e3119b49f4d5b7f5d0644783feb2c52465f441632f71a731f8fde2cda6fad",
-        "win-x64": "2dfc74a8352a0bc4faa00f41495fe283630025301282ace00eef13f86770f354"
+        "mac-arm64": "7794f61b29a99dcf27de99fda9031116c4c30f15b2b6db91883b639a641ad5bb",
+        "win-x64": "8a51386e1ce54854ac13e4cf6cb68aab4d577c23bcd791b4eaa026f34ca59ef3"
       },
       "history": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.6.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.6.0/MCP-WIRE-0.6.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.6.0/MCP-WIRE-Setup-0.6.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "7794f61b29a99dcf27de99fda9031116c4c30f15b2b6db91883b639a641ad5bb",
+            "win-x64": "8a51386e1ce54854ac13e4cf6cb68aab4d577c23bcd791b4eaa026f34ca59ef3"
+          },
+          "notes": "- **Prises au bon endroit dans les racks** : sur les photos, chaque prise est posée sur la vraie. 14 188 prises relevées sur 564 appareils, avant et arrière ; une façade prise en plongée est cadrée pour rester lisible. Une prise non repérée apparaît en pointillés, en bas : « Placer les prises » permet de la poser. Les prises déjà placées à la main sont gardées.\n- **Feuilles de patch par équipement** : une feuille pour un Yamaha Rio, un panneau SDI, une matrice… avec la façade, les numéros de câbles, l'appareil et la prise d'en face, l'emplacement et la longueur. Un panneau se lit point par point, arrivée et départ. PDF, Excel ou CSV, pour un appareil ou plusieurs.\n- **1 543 photos officielles** : 977 appareils vus de face, 566 vus de l'arrière.\n- **Petit schéma** à la place de la photo quand il n'en existe pas, sur les plans, dans les racks et dans le catalogue.\n- Nombres de prises corrigés d'après les photos (Crown I-Tech 4x3500HDS, Martin Audio iK42, NEXO NXAMP4x4 MK2, Clear-Com Arcadia, LumiNode 12, Kramer VP-440X et d'autres). Les appareils déjà posés gardent leurs prises.\n- Photos fausses retirées (UniFi 16 PoE Gen2). Un projet enregistré avec cette version ne s'ouvre plus dans une version antérieure."
+        },
         {
           "version": "0.5.0",
           "date": "2026-12-31",
@@ -2249,7 +2267,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:39:21.742Z",
+  "updated": "2026-12-31T20:27:28.243Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "3Zbr3IygVlQ+DSWGUtRHArrDEmjUdA3SpkMjCaGQ8jnUaZIqUkQ5nCFDl3n+z+8240biSEClbB20C4UkqjW+Dg=="
+  "signature": "FvY6KVRWIR2g34RuhhkKFveOhFhTw4i/GHKZr2QNIQ6LtyfxNuYczh50bjZi4mgdeg6RNepfh4xJ9tSn+potAw=="
 }
