@@ -1296,33 +1296,51 @@
     },
     "com": {
       "name": "MCP-COM",
-      "version": "0.4.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/com-v0.4.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : créer et nommer les groupes, préparer un panneau web et ses touches. Un panneau en ligne ne change pas, aucun micro n'est ouvert, et les liens des panneaux ne sont jamais transmis.",
+      "version": "0.6.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/com-v0.6.0",
+      "notes": "- **Batteries** : niveau de chaque ordinateur portable et téléphone, à côté de son état ; alerte en haut de la régie à 20 %. Safari et Firefox ne donnent pas ce niveau : rien n'est affiché pour un iPhone.\n- **Heure de la dernière coupure** d'un poste ou d'un panneau web.\n- **Comparer deux shows**, ou un show et la configuration actuelle : groupes, membres, touches, volumes, VOX, retour programme.\n- **Réglages recopiés d'un poste à l'autre** : un avis prévient quand deux HUB ou deux postes ont la même identité, ce qui les faisait se couper l'un l'autre. Les postes s'annoncent sur le port UDP 8449.\n- **Écran allégé** : le mode sombre ou clair se choisit dans une petite liste.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-0.4.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Setup-0.4.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.6.0/MCP-COM-0.6.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.6.0/MCP-COM-Setup-0.6.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "230cdc76f8c1518020038ad5c70c524ed7fd7248aceda7086dc4421a2ac92365",
-        "win-x64": "3f8c3af544447d0516a34aed67d98ae4dff55c2d5e4fa6c4a4c940bbc6684036"
+        "mac-arm64": "e65b33fa1f8357d9031a7ebd807a148ff3aaeb7b646ac9a6087bbabb7b2014d0",
+        "win-x64": "1f642cfa4eab5e15ef96f2577d631ff4b76f12520f9d71284e0955afc52cf9c2"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.6.0/MCP-COM-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.6.0/MCP-COM-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/MCP-COM-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.6.0/MCP-COM-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.6.0/MCP-COM-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.4.0/monochrome-mcp-com-0.1.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.6.0/monochrome-mcp-com-0.1.0.tgz",
         "sha256": "0b80af686c9a74ea311421e33896b38990c05e46a85e98599a78a0bf28c6d85b"
       },
       "history": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/com-v0.6.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.6.0/MCP-COM-0.6.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/com-v0.6.0/MCP-COM-Setup-0.6.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "e65b33fa1f8357d9031a7ebd807a148ff3aaeb7b646ac9a6087bbabb7b2014d0",
+            "win-x64": "1f642cfa4eab5e15ef96f2577d631ff4b76f12520f9d71284e0955afc52cf9c2"
+          },
+          "notes": "- **Batteries** : niveau de chaque ordinateur portable et téléphone, à côté de son état ; alerte en haut de la régie à 20 %. Safari et Firefox ne donnent pas ce niveau : rien n'est affiché pour un iPhone.\n- **Heure de la dernière coupure** d'un poste ou d'un panneau web.\n- **Comparer deux shows**, ou un show et la configuration actuelle : groupes, membres, touches, volumes, VOX, retour programme.\n- **Réglages recopiés d'un poste à l'autre** : un avis prévient quand deux HUB ou deux postes ont la même identité, ce qui les faisait se couper l'un l'autre. Les postes s'annoncent sur le port UDP 8449.\n- **Écran allégé** : le mode sombre ou clair se choisit dans une petite liste."
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-28",
@@ -2078,7 +2096,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:21:30.220Z",
+  "updated": "2026-12-31T17:23:49.200Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "145G+pbxvTVOXHTwz3M6maftYBR+E3fRvuxnoNWqecxncHFnY7AjQ2bh/sz0QxwSSXQOt7hhMlOIpiZ8mahvBQ=="
+  "signature": "KA22mJXLPP/BiNdO7FPn4ec6dk4roeF3/Lj0NEekF/muLGg+5q6neW71EwK5AUQyn/JGMWctT+ZKows2hiZKCQ=="
 }
