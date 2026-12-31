@@ -2180,19 +2180,37 @@
     },
     "cad": {
       "name": "MCP-CAD",
-      "version": "0.2.0",
-      "date": "2026-12-30",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cad-v0.2.0",
-      "notes": "- **Pieds-pouces ou mètres** : la bascule **pi-po | m**, en haut de l'écran, change tout le plan d'un clic. Les éléments posés gardent leur taille réelle.\n- Un nouveau projet démarre en **pieds et pouces**, sur papier 11 × 17, puis reprend la dernière unité choisie. Les projets déjà enregistrés gardent la leur.\n- Longueurs en fractions, au 1/16 de pouce. Saisies acceptées : `12'-6 1/2\"`, `12 pi 6 po`, `12.5` (pieds), `6 1/2\"`, ou `3.5 m`.\n- **Tailles nord-américaines** en pieds : scène 24' × 16', praticable 4' × 8', ponts de 12\" et 16\" en éléments de 10', semi-remorque de 53', table de 6'.\n- **Planches** : échelles d'architecture (1/4\" = 1'-0\"), papiers Letter, Tabloid, ARCH C, D et E. Barre d'échelle et grille en pieds.\n- Poids en livres, surfaces en pieds carrés, implantation en pieds-pouces. Le DXF d'un projet en pieds sort en pouces.\n- Espaces et lettres passent maintenant dans une longueur tapée pendant un tracé (`6 ft`).",
+      "version": "0.4.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cad-v0.4.0",
+      "notes": "- **Points d'accroche** : poser les palans sur un pont donne la charge au crochet, à la charpente, et le taux d'utilisation. Le pont est calculé comme une poutre continue. Un poids inconnu, un point qui se soulève ou une capacité dépassée est signalé. Charges statiques, à faire valider par le responsable de l'accroche.\n- Poids du pont au mètre, câbles et accessoires, poids de chaque élément ; porteur automatique ou choisi à la main.\n- **Tableau des charges** dans la page Matériel et dans Excel ; la charge s'affiche à côté de chaque point sur le plan et les planches.\n- **Envoyer vers MCP-WIRE** (page Matériel) : murs LED, vidéoprojecteurs, moniteurs, caméras, projecteurs et enceintes.\n- **Marque, modèle et patch DMX** d'un projecteur : MCP-DMX lit directement le plan.\n- **Écran allégé** : vue, mesures, dessin et unité en petites listes ; Noms et Filaire sont dans Réglages.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.2.0/MCP-CAD-0.2.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.2.0/MCP-CAD-Setup-0.2.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.4.0/MCP-CAD-0.4.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.4.0/MCP-CAD-Setup-0.4.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "a13d53fb7b0677a252a1554b0749520de0c647ac3a3bbf525e76b0582433b6dc",
-        "win-x64": "f871d79fe269e546c76e0768c42251478236e877e394f42c4205416e8646de7d"
+        "mac-arm64": "833d873a813e85ff6cea35fb0bba910d821e32adb3990049df5586d0f21f1d41",
+        "win-x64": "3ffcf34d9f20785f935fe0bf9aec679a2f37c3cdc800a87bbf7779538092ed19"
       },
       "history": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cad-v0.4.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.4.0/MCP-CAD-0.4.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cad-v0.4.0/MCP-CAD-Setup-0.4.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "833d873a813e85ff6cea35fb0bba910d821e32adb3990049df5586d0f21f1d41",
+            "win-x64": "3ffcf34d9f20785f935fe0bf9aec679a2f37c3cdc800a87bbf7779538092ed19"
+          },
+          "notes": "- **Points d'accroche** : poser les palans sur un pont donne la charge au crochet, à la charpente, et le taux d'utilisation. Le pont est calculé comme une poutre continue. Un poids inconnu, un point qui se soulève ou une capacité dépassée est signalé. Charges statiques, à faire valider par le responsable de l'accroche.\n- Poids du pont au mètre, câbles et accessoires, poids de chaque élément ; porteur automatique ou choisi à la main.\n- **Tableau des charges** dans la page Matériel et dans Excel ; la charge s'affiche à côté de chaque point sur le plan et les planches.\n- **Envoyer vers MCP-WIRE** (page Matériel) : murs LED, vidéoprojecteurs, moniteurs, caméras, projecteurs et enceintes.\n- **Marque, modèle et patch DMX** d'un projecteur : MCP-DMX lit directement le plan.\n- **Écran allégé** : vue, mesures, dessin et unité en petites listes ; Noms et Filaire sont dans Réglages."
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-30",
@@ -2231,7 +2249,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:38:21.009Z",
+  "updated": "2026-12-31T17:39:21.742Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "EiF8L+Oq2XJiufzOJifxfRjCGvJw6oR/Q4/gJKnNHTFUGFTfBDkTVR01Zkpt47Sc52R5FlyOTXp50LJpJtR7CQ=="
+  "signature": "3Zbr3IygVlQ+DSWGUtRHArrDEmjUdA3SpkMjCaGQ8jnUaZIqUkQ5nCFDl3n+z+8240biSEClbB20C4UkqjW+Dg=="
 }
