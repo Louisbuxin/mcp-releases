@@ -1769,21 +1769,42 @@
     },
     "matrix": {
       "name": "MCP-MATRIX",
-      "version": "0.4.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.4.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : labels, fonction des ports libres, touches des postes, membres des party lines et groupes. Seulement dans la configuration ouverte, annulable : l'envoi à la matrice reste ton geste.\n- L'app de bureau prend l'adresse locale 127.0.0.1:8734 (une autre si elle est déjà prise).",
+      "version": "0.6.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.6.0",
+      "notes": "- **Comparer avec un .cfg** (Lire et envoyer) : chaque réglage différent entre la configuration ouverte et un autre fichier, en clair, avec un filtre par zone et un export CSV. Rien n'est ouvert ni modifié.\n- **Écran allégé** : les filtres (postes, interfaces, party lines, groupes…) deviennent de petites listes de choix.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.4.0/MCP-MATRIX-0.4.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.4.0/MCP-MATRIX-0.4.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.4.0/MCP-MATRIX-Setup-0.4.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.6.0/MCP-MATRIX-0.6.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.6.0/MCP-MATRIX-0.6.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.6.0/MCP-MATRIX-Setup-0.6.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "4a04b7e9170c4f03345a267ff84252784c861b581e185622efc6babd230bb6fe",
-        "mac-x64": "325f75bd025edf4884692afc5f191bd05afa1a00e4426ecfd94df161748b314c",
-        "win-x64": "e57e6c9a5edfa09d9fab74105086e842bc4045a098fb41d51ad608480505d46b"
+        "mac-arm64": "c3abcd02417cae736256f7c00633cb291b63345ab79adeb29d26023d3187dfad",
+        "mac-x64": "52e9d1e932b29b86db371a2a27aca3ab2ea1e258144c55bb7fca283f887f0c6a",
+        "win-x64": "3743125d2d36e70d61a471be91e521d952810b50c6708d8dea5318e682612dfa"
       },
       "history": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/matrix-v0.6.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.6.0/MCP-MATRIX-0.6.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.6.0/MCP-MATRIX-0.6.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/matrix-v0.6.0/MCP-MATRIX-Setup-0.6.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "c3abcd02417cae736256f7c00633cb291b63345ab79adeb29d26023d3187dfad",
+            "mac-x64": "52e9d1e932b29b86db371a2a27aca3ab2ea1e258144c55bb7fca283f887f0c6a",
+            "win-x64": "3743125d2d36e70d61a471be91e521d952810b50c6708d8dea5318e682612dfa"
+          },
+          "notes": "- **Comparer avec un .cfg** (Lire et envoyer) : chaque réglage différent entre la configuration ouverte et un autre fichier, en clair, avec un filtre par zone et un export CSV. Rien n'est ouvert ni modifié.\n- **Écran allégé** : les filtres (postes, interfaces, party lines, groupes…) deviennent de petites listes de choix."
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-28",
@@ -2132,7 +2153,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:27:12.053Z",
+  "updated": "2026-12-31T17:28:53.668Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "p0X/tKQQ7STOYgVX0GUE2G9ELkhMBZZ3O0Ri70tN6mciGdz53a4Ok1xQ3lRlGAJ1m8t8rUqDWyL/dTGyZj24BA=="
+  "signature": "ABfiTUj5SdurqacMvtKoho0a4Kin/VNudVGmtn8+Quhy5jrob/OzTqjDzyPu4w22nBPtAOyZA/VjalLGAy8kCQ=="
 }
