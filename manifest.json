@@ -637,35 +637,56 @@
     },
     "proj": {
       "name": "MCP-Proj",
-      "version": "0.8.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.8.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.16.0) : ajouter ou corriger la liste des projecteurs (nom, protocole, adresse IP, groupe). Une adresse ou un nom en double est refusé. Aucune commande aux projecteurs, aucun mot de passe lu ou écrit.",
+      "version": "0.10.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.10.0",
+      "notes": "- **Mires de MCP-Pattern** (menu Mire…) : à chaque projecteur sa sortie, puis l'image à y montrer ; toutes les mires d'un calcul d'un coup, et tout éteindre. La sortie de chaque projecteur est retenue.\n- **Durée de vie de la source**, projecteur par projecteur : heures restantes, en semaines au rythme des 7 derniers jours, et alerte à la fin. Sans durée propre, le seuil commun s'applique.\n- **Heures en CSV** : modèle, numéro de série, heures, durée de vie et reste.\n- **Plusieurs postes sur le même réseau** : si un autre MCP-Proj pilote le même projecteur, un avis le dit en bas de l'écran, avec le nom du poste. Rien n'est bloqué. Les postes s'annoncent sur le port UDP 8449, sans adresse ni mot de passe.\n- **Écran allégé** : groupe, méthode de géométrie et langue en petites listes de choix ; la langue est dans Réglages. Allumer, éteindre et obturateur restent des boutons.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-0.8.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-0.8.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-0.8.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-0.10.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-0.10.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-0.10.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "6e1e3b6d38c9f7acbb57456ef145f9c0e4370c8fa211c584808af126f08ad2c3",
-        "mac-x64": "fe06d4d7419e1edf7f0696faddf37c2329a30ba917ce8d149ca9a06777538c25",
-        "win-x64": "756e8a464643125d42e6700eea4eb43f652f77cbfb845d2fb3e488d6240f4c66"
+        "mac-arm64": "226f785a94198983ad60c3c2882bdae3205e3297ac1c4b77e72c077f41f2fe62",
+        "mac-x64": "94bdca27c0fd6ee7f78af27f138aba300a701e148ada7fa3539bc50659670316",
+        "win-x64": "9e9acf648ef0deee71535404a7c9952ca722d1cab7d33b3f3554c6b84dd78a98"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/MCP-Proj-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.8.0/monochrome-mcp-proj-1.0.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/monochrome-mcp-proj-1.0.0.tgz",
         "sha256": "0546e7f4847c77854a58371298997a46d4f2ee14e266ed1327c3e2c19627f05d"
       },
       "history": [
+        {
+          "version": "0.10.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/proj-v0.10.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-0.10.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-0.10.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/proj-v0.10.0/MCP-Proj-0.10.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "226f785a94198983ad60c3c2882bdae3205e3297ac1c4b77e72c077f41f2fe62",
+            "mac-x64": "94bdca27c0fd6ee7f78af27f138aba300a701e148ada7fa3539bc50659670316",
+            "win-x64": "9e9acf648ef0deee71535404a7c9952ca722d1cab7d33b3f3554c6b84dd78a98"
+          },
+          "notes": "- **Mires de MCP-Pattern** (menu Mire…) : à chaque projecteur sa sortie, puis l'image à y montrer ; toutes les mires d'un calcul d'un coup, et tout éteindre. La sortie de chaque projecteur est retenue.\n- **Durée de vie de la source**, projecteur par projecteur : heures restantes, en semaines au rythme des 7 derniers jours, et alerte à la fin. Sans durée propre, le seuil commun s'applique.\n- **Heures en CSV** : modèle, numéro de série, heures, durée de vie et reste.\n- **Plusieurs postes sur le même réseau** : si un autre MCP-Proj pilote le même projecteur, un avis le dit en bas de l'écran, avec le nom du poste. Rien n'est bloqué. Les postes s'annoncent sur le port UDP 8449, sans adresse ni mot de passe.\n- **Écran allégé** : groupe, méthode de géométrie et langue en petites listes de choix ; la langue est dans Réglages. Allumer, éteindre et obturateur restent des boutons."
+        },
         {
           "version": "0.8.0",
           "date": "2026-12-28",
@@ -2036,7 +2057,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:16:46.550Z",
+  "updated": "2026-12-31T17:19:53.697Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "0icHNHM4Vh5pH7WZzvVwJCAJs/K5MLwEzBkY7PRD8xZLEnEUvcrmP+U+/0WLIHk2A7vvfBYyUlXzCojCtpHmAw=="
+  "signature": "sJurp/FVPrmMZOTCKoGPofkP8wRC7HAhwCCoJh/AjHV/gtGB6MLMBRm55tSjPLcsr70nnj3EDRenFKiAlQcJDg=="
 }
