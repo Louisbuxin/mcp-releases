@@ -1901,25 +1901,46 @@
     },
     "jingle": {
       "name": "MCP-Jingle",
-      "version": "0.7.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.7.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : ajouter des sons ou un dossier, régler nom, repère, niveau et fondus, créer des pages, compléter la cue list. Annulable. Rien n'est joué, et aucun départ à l'heure ou au timecode n'est créé.",
+      "version": "0.9.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.9.0",
+      "notes": "- **Conducteur commun** (Réglages › Conducteur MCP-Prez) : quand un passage est lancé dans MCP-Prez, le jingle noté dans sa fiche part tout seul. Éteint au départ. Rien n'est joué au branchement ni après une coupure du réseau.\n- Action « Passage suivant du conducteur » pour les contrôleurs.\n- **Prêt pour le show** : le Launcher peut lire la vérification des sons, des sorties et des contrôleurs.\n- **Écran allégé** : le mode sombre ou clair se choisit dans une petite liste.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/MCP-Jingle-0.7.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/MCP-Jingle-0.7.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/MCP-Jingle-Setup-0.7.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/MCP-Jingle-0.9.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/MCP-Jingle-0.9.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/MCP-Jingle-Setup-0.9.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "473f53a01cee16c62e92aa4316eb569225f1ddd23b9f7d179da05a0366065ab7",
-        "mac-x64": "047e8c46ee115e0143261dcfa6636db1113a6b21167d7610d41326edd9a9715b",
-        "win-x64": "b1d97f82df16c61f3df780ca62a1b93425932ea0559071251dca82d1cbfeb6ab"
+        "mac-arm64": "2948690be77aeb1e8755ca47b9192c042d14abced1a0ecafdc328b2915ed60ff",
+        "mac-x64": "47583b8ca2aac46c319d60c8a22ca57c8f3e651d452c4a610f2199d0ce0afcac",
+        "win-x64": "b819c1523b1c6209c4b9a85b11492c335c88f67bbcb43590b4a788951e4c9d8d"
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.7.0/monochrome-mcp-jingle-1.0.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/monochrome-mcp-jingle-1.0.0.tgz",
         "sha256": "ed8ed34682751704bd4d5c998187b3a01f6a94d0f95d116380bbab00e50dc28f"
       },
       "history": [
+        {
+          "version": "0.9.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.9.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/MCP-Jingle-0.9.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/MCP-Jingle-0.9.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/MCP-Jingle-Setup-0.9.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "2948690be77aeb1e8755ca47b9192c042d14abced1a0ecafdc328b2915ed60ff",
+            "mac-x64": "47583b8ca2aac46c319d60c8a22ca57c8f3e651d452c4a610f2199d0ce0afcac",
+            "win-x64": "b819c1523b1c6209c4b9a85b11492c335c88f67bbcb43590b4a788951e4c9d8d"
+          },
+          "notes": "- **Conducteur commun** (Réglages › Conducteur MCP-Prez) : quand un passage est lancé dans MCP-Prez, le jingle noté dans sa fiche part tout seul. Éteint au départ. Rien n'est joué au branchement ni après une coupure du réseau.\n- Action « Passage suivant du conducteur » pour les contrôleurs.\n- **Prêt pour le show** : le Launcher peut lire la vérification des sons, des sorties et des contrôleurs.\n- **Écran allégé** : le mode sombre ou clair se choisit dans une petite liste."
+        },
         {
           "version": "0.7.0",
           "date": "2026-12-28",
@@ -2171,7 +2192,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:30:06.589Z",
+  "updated": "2026-12-31T17:34:00.874Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "0GpN9aXAOCAtXrTtUcZBHC07/Me7F6mnzWHb2wfSug2M/wyp9ttPMx/UPxqdK9YBrOCiAzGiDZtJkhzEnsCDCQ=="
+  "signature": "bOFmUcqUmE3ivgjGNLwdFHxuhv2HWqWBdiujCvTa2mt4KCtHLkvkmVaGvYrPvJallyA96TQAZF5SgjzjzoaxAw=="
 }
