@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.22.0",
-      "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.22.0",
-      "notes": "- Dossier **Production** : nouvelle app **MCP-CAD**, plans 2D et 3D pour l'audiovisuel (ouvrir un DWG ou un MVR, mesurer, poser des éléments, exporter), en échange avec MCP PA Design.\n- Fichier de show : le plan MCP-CAD en cours est compris.",
+      "version": "0.25.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.25.0",
+      "notes": "- **Prêt pour le show** : un bouton relit toutes les apps ouvertes et liste ce qui reste à corriger : caméra ou projecteur muet, mire affichée, obturateur fermé, sortie DMX arrêtée, batterie faible, disque plein. Lecture seule : rien n'est commandé.\n- **Même appareil piloté par deux postes** : signalé dans cette liste.\n- **Place libérée après une mise à jour** : les installeurs des versions précédentes sont supprimés, et les anciens builds locaux vont à la corbeille. Pour revenir en arrière, la version voulue est téléchargée à nouveau.\n- **Supprimer les anciennes versions** : le bouton oubliait les installeurs téléchargés.\n- **Écran allégé** : la vue Grille ou Liste, la langue et le mode sont ensemble dans Réglages.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.22.0/MCP-Launcher-0.22.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.22.0/MCP-Launcher-0.22.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.22.0/MCP-Launcher-0.22.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.25.0/MCP-Launcher-0.25.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.25.0/MCP-Launcher-0.25.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.25.0/MCP-Launcher-0.25.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "02c9556a8b23085b9a98f2aa51cb65f3502b659ed420e1548a021d0fb73b73be",
-        "mac-x64": "4b4d991de50846431afa212458c7d8f900e7570887e7e6fc81ebec3fac5cec38",
-        "win-x64": "1bb49420e4f8f163e79359ee08f355dee2e7e15719b174a28c82d01a9dc2f464"
+        "mac-arm64": "21a646cebcf934a64fa43f6986b1beed8855d64e905af1920340e3c5e886fb36",
+        "mac-x64": "c6c0b9682381de7348716292ab04c9949a1da6b534f0cb8d11508e2c5c50c70a",
+        "win-x64": "b8a63536fd73ca4bbdc100fb177c2a9b6e08dcb6e2c02781b1a58a6ad875ae90"
       },
       "history": [
+        {
+          "version": "0.25.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.25.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.25.0/MCP-Launcher-0.25.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.25.0/MCP-Launcher-0.25.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.25.0/MCP-Launcher-0.25.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "21a646cebcf934a64fa43f6986b1beed8855d64e905af1920340e3c5e886fb36",
+            "mac-x64": "c6c0b9682381de7348716292ab04c9949a1da6b534f0cb8d11508e2c5c50c70a",
+            "win-x64": "b8a63536fd73ca4bbdc100fb177c2a9b6e08dcb6e2c02781b1a58a6ad875ae90"
+          },
+          "notes": "- **Prêt pour le show** : un bouton relit toutes les apps ouvertes et liste ce qui reste à corriger : caméra ou projecteur muet, mire affichée, obturateur fermé, sortie DMX arrêtée, batterie faible, disque plein. Lecture seule : rien n'est commandé.\n- **Même appareil piloté par deux postes** : signalé dans cette liste.\n- **Place libérée après une mise à jour** : les installeurs des versions précédentes sont supprimés, et les anciens builds locaux vont à la corbeille. Pour revenir en arrière, la version voulue est téléchargée à nouveau.\n- **Supprimer les anciennes versions** : le bouton oubliait les installeurs téléchargés.\n- **Écran allégé** : la vue Grille ou Liste, la langue et le mode sont ensemble dans Réglages."
+        },
         {
           "version": "0.22.0",
           "date": "2026-12-29",
@@ -1910,7 +1931,7 @@
       ]
     }
   },
-  "updated": "2026-12-30T19:07:37.218Z",
+  "updated": "2026-12-31T17:02:41.890Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "O3LTgw/BaTQS6dSiPHTY/0z+MWXhgV7rngtugI+Q+YQl7J7Rs7AKie0YA2xEhfsCxH9ycU8uFEVKGBlTVKcABQ=="
+  "signature": "ZZUSLS/BcS2gyUtjyz0L0AJJ09CccpFo1u69bhcdRXi3/y84s1sQ5gY5dZX78K3kD0NdRPaUapDOXY22KTh2CA=="
 }
