@@ -1410,23 +1410,41 @@
     },
     "led": {
       "name": "MCP-LED",
-      "version": "0.7.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.7.0",
-      "notes": "- **NovaStar COEX : choix de l'entrée** depuis la page Processeurs. La liste indique les entrées sans signal ; rien ne change avant l'appui sur **Passer**. S'il y a plusieurs calques ou écrans, chacun a sa ligne.\n- **Module Companion 0.4.0** : action pour changer d'entrée, et entrée affichée en variable.\n- Suit la documentation officielle NovaStar ; pas encore essayé sur du matériel.",
+      "version": "0.9.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.9.0",
+      "notes": "- **Envoyer vers MCP-WIRE** (page Câbles) : processeurs, distribution, câbles data et courant. Au choix : chaque module à sa place, ou le mur en un seul bloc.\n- **Plusieurs postes sur le même réseau** : si un autre MCP-LED pilote le même processeur, un avis le dit en bas de l'écran, avec le nom du poste. Rien n'est bloqué. Les postes s'annoncent sur le port UDP 8449, sans adresse ni mot de passe.\n- **Écran allégé** : 12 onglets ramenés à 4 et deux listes : Câblage (données, charge, câbles) et Processeurs (surveillance, envoi, colorimétrie, scènes). Le mur affiché aussi.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.7.0/MCP-LED-0.7.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.7.0/MCP-LED-Setup-0.7.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.9.0/MCP-LED-0.9.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.9.0/MCP-LED-Setup-0.9.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "50a8caf4e34618a38c1792a62384644bb847f62c15a74d78187e3d36e6167cf9",
-        "win-x64": "958c87eba2948afa4312d67105ca499d24ab99c6e589d03e7dec076488eed4db"
+        "mac-arm64": "02b5a668af42674ba15664ae500f53daf772b5f2912f53846ab6203c91d0bcc2",
+        "win-x64": "386f1a679605857bd8c5eef5defb5d0bec3864ae9f00da11383e4861861ea454"
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.7.0/monochrome-mcp-led-0.1.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.9.0/monochrome-mcp-led-0.1.0.tgz",
         "sha256": "f2f51b95742da8b47dc32f09290b634093d98a94def7f481992a719f0bcd340e"
       },
       "history": [
+        {
+          "version": "0.9.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.9.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.9.0/MCP-LED-0.9.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.9.0/MCP-LED-Setup-0.9.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "02b5a668af42674ba15664ae500f53daf772b5f2912f53846ab6203c91d0bcc2",
+            "win-x64": "386f1a679605857bd8c5eef5defb5d0bec3864ae9f00da11383e4861861ea454"
+          },
+          "notes": "- **Envoyer vers MCP-WIRE** (page Câbles) : processeurs, distribution, câbles data et courant. Au choix : chaque module à sa place, ou le mur en un seul bloc.\n- **Plusieurs postes sur le même réseau** : si un autre MCP-LED pilote le même processeur, un avis le dit en bas de l'écran, avec le nom du poste. Rien n'est bloqué. Les postes s'annoncent sur le port UDP 8449, sans adresse ni mot de passe.\n- **Écran allégé** : 12 onglets ramenés à 4 et deux listes : Câblage (données, charge, câbles) et Processeurs (surveillance, envoi, colorimétrie, scènes). Le mur affiché aussi."
+        },
         {
           "version": "0.7.0",
           "date": "2026-12-28",
@@ -2096,7 +2114,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:23:49.200Z",
+  "updated": "2026-12-31T17:25:30.379Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "KA22mJXLPP/BiNdO7FPn4ec6dk4roeF3/Lj0NEekF/muLGg+5q6neW71EwK5AUQyn/JGMWctT+ZKows2hiZKCQ=="
+  "signature": "lBbl4WNgp4UbTc0chVs/nzoinULt6ILSU18kcfFVRuw6avJuUKaW08WR00KuJsSbyCD3BtfAngay83HOVPBQDw=="
 }
