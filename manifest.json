@@ -508,31 +508,52 @@
     },
     "scope": {
       "name": "MCP-CAM-SCOPE",
-      "version": "0.7.0",
-      "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.7.0",
-      "notes": "- **iPhone (app MCP Match)** comme instrument du Match des écrans : choisir « iPhone » dans « Mesurer avec », viser le QR code. L'iPhone mesure les écrans et commande mesure, correction et retour à l'origine.\n- La liaison (port 8480) n'est ouverte que pendant ce choix, et demande le mot de passe réseau s'il y en a un.\n- Pas encore essayé avec un vrai iPhone.",
+      "version": "0.9.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.9.0",
+      "notes": "- **Rapport d'un appairage à la main** : « À la main : mesurer avant », régler les caméras dans MCP-Cam ou au RCP, puis « Mesurer après ». Le rapport PDF donne les images, les écarts et tous les réglages changés, comme pour l'appairage automatique.\n- **Résumé en tête du rapport** : mesures hors tolérance avant et après, caméra par caméra.\n- **Écran allégé** : persistance, cadence, langue, mode et options des scopes passent en petites listes de choix.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-0.7.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-0.7.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-0.7.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-0.9.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-0.9.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-0.9.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "e4524871e875dec3b41edf91d0bd205c3e7bf3dfae5150025c1015792f0b4e60",
-        "mac-x64": "7a82c7eee8a150c83f1e3af64d4847f769a3df2087cdf52ded64b5efaa1906bd",
-        "win-x64": "8bd0e02d0da5f5879d4285f82d3cf6a74bea1b2afa8329d83cb2d34f8b239d72"
+        "mac-arm64": "9309de4b81160c97adb9fe46ffd92055fa59b870a1b18ac806544aa509593e4f",
+        "mac-x64": "86659db31137bcd29db2803760af3ce0534c22eaba6556c6a48931547984ba49",
+        "win-x64": "9bfe29f4d63cd6ec3c4190f74bb053b839b57492a8950a2687c1bbd7054cfd50"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.7.0/MCP-CAM-SCOPE-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-Manual-EN.pdf"
         }
       },
       "history": [
+        {
+          "version": "0.9.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/scope-v0.9.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-0.9.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-0.9.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/scope-v0.9.0/MCP-CAM-SCOPE-0.9.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "9309de4b81160c97adb9fe46ffd92055fa59b870a1b18ac806544aa509593e4f",
+            "mac-x64": "86659db31137bcd29db2803760af3ce0534c22eaba6556c6a48931547984ba49",
+            "win-x64": "9bfe29f4d63cd6ec3c4190f74bb053b839b57492a8950a2687c1bbd7054cfd50"
+          },
+          "notes": "- **Rapport d'un appairage à la main** : « À la main : mesurer avant », régler les caméras dans MCP-Cam ou au RCP, puis « Mesurer après ». Le rapport PDF donne les images, les écarts et tous les réglages changés, comme pour l'appairage automatique.\n- **Résumé en tête du rapport** : mesures hors tolérance avant et après, caméra par caméra.\n- **Écran allégé** : persistance, cadence, langue, mode et options des scopes passent en petites listes de choix."
+        },
         {
           "version": "0.7.0",
           "date": "2026-12-29",
@@ -2015,7 +2036,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:14:29.018Z",
+  "updated": "2026-12-31T17:16:46.550Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "HokFlwRyjQ/11IrzL0iPqZqUjf1+B5kqo0T6QyYDbbqAl+ylFwjt//pNPpwh7ULf2crF4MDJGyd9W8pkaKLVAA=="
+  "signature": "0icHNHM4Vh5pH7WZzvVwJCAJs/K5MLwEzBkY7PRD8xZLEnEUvcrmP+U+/0WLIHk2A7vvfBYyUlXzCojCtpHmAw=="
 }
