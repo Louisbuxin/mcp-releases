@@ -2,21 +2,42 @@
   "apps": {
     "launcher": {
       "name": "MCP-Launcher",
-      "version": "0.26.0",
+      "version": "0.26.1",
       "date": "2026-12-31",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.26.0",
-      "notes": "- **Installer et mettre à jour** : dès que deux apps ou plus sont à installer ou à mettre à jour, un bouton en haut ouvre la liste. Tout, mises à jour seulement ou nouvelles apps seulement, à cocher. Les apps s'installent l'une après l'autre, le Launcher en dernier ; une app qui échoue n'arrête pas les autres. Une app ouverte n'est fermée que si elle est cochée. En mode développeur, les builds de ce poste y sont aussi.\n- **Mise à jour des sources bloquée par un conflit git** : le message nomme les fichiers en conflit et le journal donne les lignes à coller dans le Terminal, copie de sécurité comprise. GitHub n'est plus mis en cause que lorsqu'il ne répond pas.\n- **Préparation par IA, MCP-WIRE** : profondeur des racks et des appareils, rack roulant de tournée ; les appareils trop profonds sont rendus en avertissement.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.26.1",
+      "notes": "- Préparation par IA, MCP-WIRE : racks doubles, avec le choix de la baie.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.26.0/MCP-Launcher-0.26.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.26.0/MCP-Launcher-0.26.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.26.0/MCP-Launcher-0.26.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.26.1/MCP-Launcher-0.26.1-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.26.1/MCP-Launcher-0.26.1-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.26.1/MCP-Launcher-0.26.1-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "58a45da40f28969259b68c7fe032ca9aca2458b66d4fecf1d336545c50bbce72",
-        "mac-x64": "d15a882036b85d2302e82a54190588b496f42a3b96448c5e9415282e0895e3be",
-        "win-x64": "28c520d226db1f82da901bdd2af7131023ec5d0923024622b8fcd2be0967df88"
+        "mac-arm64": "ca80c40e6e8491839c683cd21fbc25d72f56eca3fcfc9002a39a0c1ca90d2999",
+        "mac-x64": "bd4b8145cd37e1ba24932eff52d97d41587e08e2fe7682638d4a621fb2067809",
+        "win-x64": "611d3c5a00167ca9724203557cb323d9a8f8ca8b6aee153feeaef4e1ce9ed08b"
       },
       "history": [
+        {
+          "version": "0.26.1",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/launcher-v0.26.1",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.26.1/MCP-Launcher-0.26.1-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.26.1/MCP-Launcher-0.26.1-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/launcher-v0.26.1/MCP-Launcher-0.26.1-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "ca80c40e6e8491839c683cd21fbc25d72f56eca3fcfc9002a39a0c1ca90d2999",
+            "mac-x64": "bd4b8145cd37e1ba24932eff52d97d41587e08e2fe7682638d4a621fb2067809",
+            "win-x64": "611d3c5a00167ca9724203557cb323d9a8f8ca8b6aee153feeaef4e1ce9ed08b"
+          },
+          "notes": "- Préparation par IA, MCP-WIRE : racks doubles, avec le choix de la baie."
+        },
         {
           "version": "0.26.0",
           "date": "2026-12-31",
@@ -2324,7 +2345,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T23:16:00.962Z",
+  "updated": "2026-12-31T23:20:29.367Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "emBMhTuC4ZgyTs9DHB0MuzO3E4QS0HDd4xwzWEnTnj0ktzeO3rfjypaw3RxCSd000vaqN0vMIqz88RHPnPj3Dg=="
+  "signature": "1VzP4YcDtYZMoeY1G0pbyGKPqDE3MLiNcySoK/H8O3N/pEHBI+NW1J9Gb3oLFD6MfZjP12RKZXFFtPGz2+1YCA=="
 }
