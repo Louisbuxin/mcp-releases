@@ -381,35 +381,56 @@
     },
     "cam": {
       "name": "MCP-Cam",
-      "version": "0.6.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.6.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : ajouter des caméras à la liste, corriger leur nom, leur protocole ou leur adresse IP. Aucun réglage d'image, et rien sur une caméra à l'antenne. Les mots de passe restent dans MCP-Cam et ne sont jamais transmis.\n- Caméra virtuelle retirée ou corrigée pendant sa connexion : elle s'arrête vraiment.",
+      "version": "0.8.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.8.0",
+      "notes": "- **Plusieurs MCP-Cam sur le même réseau** : si un autre poste règle la même caméra, un avis le dit en bas de l'écran, avec le nom du poste. Rien n'est bloqué. Les postes s'annoncent sur le port UDP 8449, sans adresse ni mot de passe.\n- **Écran allégé** : la langue se choisit dans Réglages, avec le mode sombre ou clair ; plus de bouton de langue sur chaque page.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.6.0/MCP-Cam-0.6.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.6.0/MCP-Cam-0.6.0-x64.exe",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.6.0/MCP-Cam-0.6.0.dmg"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-0.8.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-0.8.0-x64.exe",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-0.8.0.dmg"
       },
       "sha256": {
-        "mac-arm64": "be981edd41a3f84cf7fea6d4f4f1d66cefffc1d3bbfd3c9367a19ef6ab1224b5",
-        "win-x64": "c291bbbdde6201e132de134ffbbd97dae705c8cad9d9354caf23faf5ce28edeb",
-        "mac-x64": "d73525cede463c72d1eab8940cce4bcc070af9a21a5033a33b95d34cf577c960"
+        "mac-arm64": "df52902e2fbaad57f66e4dfe36a3cad6e219e9e35e00670f4918aede85a74ebd",
+        "win-x64": "64c0253ad2f293cf403eb87e1395371c567bb7c4c7f2f91426b131c00e47d3c2",
+        "mac-x64": "dc524f49c927b0499f126ddd79e1883e7ad4b06d6532c76db8af1c418266ee7a"
       },
       "docs": {
         "presentation": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.6.0/MCP-Cam-Presentation-FR.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.6.0/MCP-Cam-Presentation-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-Presentation-FR.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-Presentation-EN.pdf"
         },
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.6.0/MCP-Cam-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.6.0/MCP-Cam-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-Manual-EN.pdf"
         }
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.6.0/monochrome-mcp-cam-1.0.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/monochrome-mcp-cam-1.0.0.tgz",
         "sha256": "ca3adf78ab380c06a47ad4b0db70a3b4323cc383ddd7317bc7084b2fdaa8ba5a"
       },
       "history": [
+        {
+          "version": "0.8.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/cam-v0.8.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64",
+            "mac-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-0.8.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-0.8.0-x64.exe",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/cam-v0.8.0/MCP-Cam-0.8.0.dmg"
+          },
+          "sha256": {
+            "mac-arm64": "df52902e2fbaad57f66e4dfe36a3cad6e219e9e35e00670f4918aede85a74ebd",
+            "win-x64": "64c0253ad2f293cf403eb87e1395371c567bb7c4c7f2f91426b131c00e47d3c2",
+            "mac-x64": "dc524f49c927b0499f126ddd79e1883e7ad4b06d6532c76db8af1c418266ee7a"
+          },
+          "notes": "- **Plusieurs MCP-Cam sur le même réseau** : si un autre poste règle la même caméra, un avis le dit en bas de l'écran, avec le nom du poste. Rien n'est bloqué. Les postes s'annoncent sur le port UDP 8449, sans adresse ni mot de passe.\n- **Écran allégé** : la langue se choisit dans Réglages, avec le mode sombre ou clair ; plus de bouton de langue sur chaque page."
+        },
         {
           "version": "0.6.0",
           "date": "2026-12-28",
@@ -1994,7 +2015,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:11:37.067Z",
+  "updated": "2026-12-31T17:14:29.018Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "5D3zbpqWoS78ZIWO+Igtkw0uca3t4nYjgil3LmlhzZ9KSh7/6aBW5dYMifXEicRTsUyrmsx2EhktPy88TPRjDg=="
+  "signature": "HokFlwRyjQ/11IrzL0iPqZqUjf1+B5kqo0T6QyYDbbqAl+ylFwjt//pNPpwh7ULf2crF4MDJGyd9W8pkaKLVAA=="
 }
