@@ -1504,19 +1504,37 @@
     },
     "net": {
       "name": "MCP-NET",
-      "version": "0.7.1",
-      "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.7.1",
-      "notes": "- **Adressage IP, caméras Panasonic** : l'AW-UE150 n'apparaît plus comme « Sony IPCARD ». Elle répond aussi au protocole Sony, mais son protocole Panasonic (Easy IP) fait maintenant foi : bon fabricant, bon modèle, et changement d'IP sans l'erreur « Nom Sony ».\n- Caméras Sony : le nom n'est contrôlé que si tu le changes.\n- Changer de plage vide l'ancienne passerelle, qui faisait refuser le changement.\n- L'adresse en cours de saisie n'est plus effacée quand la page se met à jour.",
+      "version": "0.9.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.9.0",
+      "notes": "- **Écran allégé** : 14 onglets ramenés à 6 et deux listes, Protocoles (Art-Net, sACN, OSC, NDI, Dante / PTP) et Performances (charge, latence, Internet). Le filtre des appareils est une liste.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.1/MCP-NET-0.7.1-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.7.1/MCP-NET-Setup-0.7.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.9.0/MCP-NET-0.9.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.9.0/MCP-NET-Setup-0.9.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "672788241f9a4cf3b36baf6f9952851a4c4827e28a594d88a58049b0fe614862",
-        "win-x64": "8d85503aa74db95efd9fbaf9d7642e792084bb77278dbacfa51aee00e7035f4b"
+        "mac-arm64": "2236360bfbfee89671facfa278e0ff9a68683215d4c1051ec32bcbc3314a9076",
+        "win-x64": "e6188b28eda3da3068f4d7794407fbf4912122645066138100356d27b8449d71"
       },
       "history": [
+        {
+          "version": "0.9.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/net-v0.9.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.9.0/MCP-NET-0.9.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/net-v0.9.0/MCP-NET-Setup-0.9.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "2236360bfbfee89671facfa278e0ff9a68683215d4c1051ec32bcbc3314a9076",
+            "win-x64": "e6188b28eda3da3068f4d7794407fbf4912122645066138100356d27b8449d71"
+          },
+          "notes": "- **Écran allégé** : 14 onglets ramenés à 6 et deux listes, Protocoles (Art-Net, sACN, OSC, NDI, Dante / PTP) et Performances (charge, latence, Internet). Le filtre des appareils est une liste."
+        },
         {
           "version": "0.7.1",
           "date": "2026-12-29",
@@ -2114,7 +2132,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:25:30.379Z",
+  "updated": "2026-12-31T17:27:12.053Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "lBbl4WNgp4UbTc0chVs/nzoinULt6ILSU18kcfFVRuw6avJuUKaW08WR00KuJsSbyCD3BtfAngay83HOVPBQDw=="
+  "signature": "p0X/tKQQ7STOYgVX0GUE2G9ELkhMBZZ3O0Ri70tN6mciGdz53a4Ok1xQ3lRlGAJ1m8t8rUqDWyL/dTGyZj24BA=="
 }
