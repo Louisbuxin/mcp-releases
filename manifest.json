@@ -2003,27 +2003,48 @@
     },
     "dmx": {
       "name": "MCP-DMX",
-      "version": "0.7.0",
-      "date": "2026-12-28",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/dmx-v0.7.0",
-      "notes": "- **Préparation par IA** (avec MCP-Launcher 0.17.0) : chercher un projecteur, importer un fichier GDTF, préparer le patch. Une adresse ou un numéro déjà pris est refusé. Impossible quand la sortie DMX est allumée.",
+      "version": "0.9.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/dmx-v0.9.0",
+      "notes": "- **Patch depuis MCP-CAD** : « Importer » lit directement un plan `.mcpcad` (modèle, mode, univers, adresse, circuit).\n- **Place** de chaque projecteur (nom du pont), dans le patch, le CSV et la feuille de patch PDF.\n- **Plusieurs postes sur le même réseau** : si un autre MCP-DMX pilote le même univers, un avis le dit en bas de l'écran, avec le nom du poste. Rien n'est bloqué. Les postes s'annoncent sur le port UDP 8449, sans adresse ni mot de passe.\n- **Réglages recopiés d'un poste à l'autre** : les deux consoles avaient la même identité sACN et leurs signaux se mélangeaient. Chacune en reçoit une nouvelle, prise en compte au prochain lancement.\n- **Écran allégé** : le mode sombre ou clair se choisit dans une petite liste.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-0.7.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-0.7.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-Setup-0.7.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.9.0/MCP-DMX-0.9.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.9.0/MCP-DMX-0.9.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.9.0/MCP-DMX-Setup-0.9.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "3d78fc6bd0340280c9719d0e1a05e311eba9f8921c43be9906d89dece60817fe",
-        "mac-x64": "251f56f0857d0b4dec23237dcc953e3f42eab6633d5106e6f78df7f9d85ca3d8",
-        "win-x64": "a5009f53072a197c27791a637e4a56369b32f319feb6c9673f4de3ca4c6fbc12"
+        "mac-arm64": "0298a7701fa5753b7d4c99c362841ed284ba06c14a238deccf0a1c2f757b813b",
+        "mac-x64": "5036ccc1563071e1f340bbe2e34aaeec01758015e05e3ac08a58f1e881c1dd56",
+        "win-x64": "f947de747975f8733532f0c04be82e46e85f0ffe3a817e065a922fd83c16f3bb"
       },
       "docs": {
         "manual": {
-          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-Manuel.pdf",
-          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.7.0/MCP-DMX-Manual-EN.pdf"
+          "fr": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.9.0/MCP-DMX-Manuel.pdf",
+          "en": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.9.0/MCP-DMX-Manual-EN.pdf"
         }
       },
       "history": [
+        {
+          "version": "0.9.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/dmx-v0.9.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.9.0/MCP-DMX-0.9.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.9.0/MCP-DMX-0.9.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/dmx-v0.9.0/MCP-DMX-Setup-0.9.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "0298a7701fa5753b7d4c99c362841ed284ba06c14a238deccf0a1c2f757b813b",
+            "mac-x64": "5036ccc1563071e1f340bbe2e34aaeec01758015e05e3ac08a58f1e881c1dd56",
+            "win-x64": "f947de747975f8733532f0c04be82e46e85f0ffe3a817e065a922fd83c16f3bb"
+          },
+          "notes": "- **Patch depuis MCP-CAD** : « Importer » lit directement un plan `.mcpcad` (modèle, mode, univers, adresse, circuit).\n- **Place** de chaque projecteur (nom du pont), dans le patch, le CSV et la feuille de patch PDF.\n- **Plusieurs postes sur le même réseau** : si un autre MCP-DMX pilote le même univers, un avis le dit en bas de l'écran, avec le nom du poste. Rien n'est bloqué. Les postes s'annoncent sur le port UDP 8449, sans adresse ni mot de passe.\n- **Réglages recopiés d'un poste à l'autre** : les deux consoles avaient la même identité sACN et leurs signaux se mélangeaient. Chacune en reçoit une nouvelle, prise en compte au prochain lancement.\n- **Écran allégé** : le mode sombre ou clair se choisit dans une petite liste."
+        },
         {
           "version": "0.7.0",
           "date": "2026-12-28",
@@ -2192,7 +2213,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:34:00.874Z",
+  "updated": "2026-12-31T17:37:09.953Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "bOFmUcqUmE3ivgjGNLwdFHxuhv2HWqWBdiujCvTa2mt4KCtHLkvkmVaGvYrPvJallyA96TQAZF5SgjzjzoaxAw=="
+  "signature": "dPkYVO5x16gdmjir45AuSwrSgYAHfHHp3r37T+lAnze069k32bbI9lcXG3Tpjci1q2Pg/QFJJj1rPRIuKLcjAg=="
 }
