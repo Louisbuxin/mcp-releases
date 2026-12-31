@@ -2091,19 +2091,37 @@
     },
     "wire": {
       "name": "MCP-WIRE",
-      "version": "0.3.0",
-      "date": "2026-12-29",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.3.0",
-      "notes": "- **Racks** : nouvelle page. Glisser les appareils des plans sur un rack, avant et arrière, pleine largeur ou demi-largeur ; une place prise est refusée. Panneaux, tablettes, tiroirs, passe-câbles. Remplissage automatique, les plus lourds en bas.\n- **Totaux par rack** : U occupés, poids, puissance, ampères à 120 V, à 208 V et par phase en triphasé. Un appareil sans poids ou puissance connus est signalé.\n- **Export DXF** (AutoCAD et autres logiciels de CAO) : plans et racks, un calque par genre d'élément, racks aux dimensions réelles en millimètres. Les racks sortent aussi en PDF, SVG, PNG, et dans une liste.\n- **Exemples dessinés** à côté des choix d'épaisseur, de trait, de départ et d'arrivée.\n- **Électricité nord-américaine** : distributions 120/208 V, Cam-Lok, L21-30, L6-20, L6-30, 14-50, Edison, Socapex, CS6365. Les armoires et prises européennes (CEE 16, 32, 63 A) sortent du catalogue ; les anciens projets les gardent.\n- **Contrôle du secteur** : relier du 120 V à un appareil 208 V, ou une prise à plusieurs circuits à un seul appareil, est signalé.\n- La fiche 208 V des projecteurs est donnée « à vérifier » : les manuels consultés ne la nomment pas.\n- Un projet enregistré avec cette version ne s'ouvre plus dans la 0.2.",
+      "version": "0.5.0",
+      "date": "2026-12-31",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.5.0",
+      "notes": "- **Cartes interchangeables** : choisir la carte de chaque emplacement et l'ordre des cartes (Barco E2, Analog Way, NovaStar, consoles, cadres de brassage…). 211 cartes pour 205 appareils ; un emplacement dont le nombre n'a pas été relevé est marqué « à vérifier ». Les câbles suivent.\n- **Modulo Pi** : toute la gamme de décembre 2026, une fiche par référence (Kinetic, Kinetic XT, Player Pro, Standard, Mini, Nano, SDM, Bridge, châssis renforcés), avec ses photos et ses cartes d'entrée.\n- **Réseau réel** : comparer les adresses du plan avec les appareils vus par MCP-NET, ou avec sa liste CSV.\n- **Étiquettes de câbles et d'appareils**, en planches à imprimer.\n- **Bilan électrique par phase** et **poids par rack**.\n- **Matériel reçu des autres apps** : MCP-CAD, MCP PA Design et MCP-LED envoient leurs appareils, et leurs câbles, dans un sous-plan. Un second envoi met à jour les mêmes blocs ; rien n'est retiré.\n- 1 295 photos officielles.\n- **Vos propres photos** : dans la Bibliothèque, chaque fiche a sa photo avant et sa photo arrière, à choisir ou à glisser dessus. Les appareils déjà posés sur le plan la prennent aussi. « Retirer » remet celle du catalogue.\n- **Écran allégé** : les neuf boutons d'alignement deviennent une liste « Aligner… » ; l'affichage des plans est regroupé dans Réglages, la case Photos reste au-dessus du plan. 13 photos DiGiCo ajoutées.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.3.0/MCP-WIRE-0.3.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.3.0/MCP-WIRE-Setup-0.3.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.5.0/MCP-WIRE-0.5.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.5.0/MCP-WIRE-Setup-0.5.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "bf14611bdca0670487608508c981c6a2aeac2c29d934b33454b52d58be6b84fe",
-        "win-x64": "5dd4ac12c06316ec1b2dcc9fd1fe611d2d77991bffa0c95e5b753c373990433f"
+        "mac-arm64": "b55e3119b49f4d5b7f5d0644783feb2c52465f441632f71a731f8fde2cda6fad",
+        "win-x64": "2dfc74a8352a0bc4faa00f41495fe283630025301282ace00eef13f86770f354"
       },
       "history": [
+        {
+          "version": "0.5.0",
+          "date": "2026-12-31",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.5.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.5.0/MCP-WIRE-0.5.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.5.0/MCP-WIRE-Setup-0.5.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "b55e3119b49f4d5b7f5d0644783feb2c52465f441632f71a731f8fde2cda6fad",
+            "win-x64": "2dfc74a8352a0bc4faa00f41495fe283630025301282ace00eef13f86770f354"
+          },
+          "notes": "- **Cartes interchangeables** : choisir la carte de chaque emplacement et l'ordre des cartes (Barco E2, Analog Way, NovaStar, consoles, cadres de brassage…). 211 cartes pour 205 appareils ; un emplacement dont le nombre n'a pas été relevé est marqué « à vérifier ». Les câbles suivent.\n- **Modulo Pi** : toute la gamme de décembre 2026, une fiche par référence (Kinetic, Kinetic XT, Player Pro, Standard, Mini, Nano, SDM, Bridge, châssis renforcés), avec ses photos et ses cartes d'entrée.\n- **Réseau réel** : comparer les adresses du plan avec les appareils vus par MCP-NET, ou avec sa liste CSV.\n- **Étiquettes de câbles et d'appareils**, en planches à imprimer.\n- **Bilan électrique par phase** et **poids par rack**.\n- **Matériel reçu des autres apps** : MCP-CAD, MCP PA Design et MCP-LED envoient leurs appareils, et leurs câbles, dans un sous-plan. Un second envoi met à jour les mêmes blocs ; rien n'est retiré.\n- 1 295 photos officielles.\n- **Vos propres photos** : dans la Bibliothèque, chaque fiche a sa photo avant et sa photo arrière, à choisir ou à glisser dessus. Les appareils déjà posés sur le plan la prennent aussi. « Retirer » remet celle du catalogue.\n- **Écran allégé** : les neuf boutons d'alignement deviennent une liste « Aligner… » ; l'affichage des plans est regroupé dans Réglages, la case Photos reste au-dessus du plan. 13 photos DiGiCo ajoutées."
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-29",
@@ -2213,7 +2231,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T17:37:09.953Z",
+  "updated": "2026-12-31T17:38:21.009Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "dPkYVO5x16gdmjir45AuSwrSgYAHfHHp3r37T+lAnze069k32bbI9lcXG3Tpjci1q2Pg/QFJJj1rPRIuKLcjAg=="
+  "signature": "EiF8L+Oq2XJiufzOJifxfRjCGvJw6oR/Q4/gJKnNHTFUGFTfBDkTVR01Zkpt47Sc52R5FlyOTXp50LJpJtR7CQ=="
 }
