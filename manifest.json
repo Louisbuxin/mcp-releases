@@ -2151,19 +2151,37 @@
     },
     "wire": {
       "name": "MCP-WIRE",
-      "version": "0.8.0",
-      "date": "2026-12-31",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.8.0",
-      "notes": "- Rack double : deux baies de 19 pouces côte à côte dans la même caisse, comme certaines coques de tournée. À choisir dans la fiche du rack, à Largeur. Chaque baie reçoit ses appareils, avant et arrière, dans les vues Montage, Câblage et 3D et dans les exports.\n- Remplir ce rack répartit le poids entre les deux baies. Les listes, les étiquettes et l'emplacement des appareils indiquent la baie, gauche ou droite vue de l'avant.",
+      "version": "0.8.1",
+      "date": "2027-01-01",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.8.1",
+      "notes": "- Bilan des racks : la colonne Baies est affichée d'office, pour que les U libres d'un rack double se comprennent.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.8.0/MCP-WIRE-0.8.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.8.0/MCP-WIRE-Setup-0.8.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.8.1/MCP-WIRE-0.8.1-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.8.1/MCP-WIRE-Setup-0.8.1-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "d5b150a89487a9eefc4b7780098a21f95893db79deb29439f7d54123ee1e1708",
-        "win-x64": "5a3c3f8c4119fd09721141576a808a44b031e0caec269d7d3e3a6071fa50e529"
+        "mac-arm64": "f1d55597d8525f6f2e10dec5ba0c3b3e12c23b0b0d4840cf1d44a15f5ec068d7",
+        "win-x64": "de49dbc66bee389aa4a735b3e57ea2c4a0667b4a1c7fa48c96b3011f0109d670"
       },
       "history": [
+        {
+          "version": "0.8.1",
+          "date": "2027-01-01",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.8.1",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.8.1/MCP-WIRE-0.8.1-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.8.1/MCP-WIRE-Setup-0.8.1-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "f1d55597d8525f6f2e10dec5ba0c3b3e12c23b0b0d4840cf1d44a15f5ec068d7",
+            "win-x64": "de49dbc66bee389aa4a735b3e57ea2c4a0667b4a1c7fa48c96b3011f0109d670"
+          },
+          "notes": "- Bilan des racks : la colonne Baies est affichée d'office, pour que les U libres d'un rack double se comprennent."
+        },
         {
           "version": "0.8.0",
           "date": "2026-12-31",
@@ -2363,7 +2381,7 @@
       ]
     }
   },
-  "updated": "2026-12-31T23:22:01.195Z",
+  "updated": "2027-01-01T00:18:28.916Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "OE9XZeX9nj4VpmpoKWdM3o+LELA7pRRbbTkKkt0dCAn8o5TBA6v854ONWv+b/oalQcUa5v6ODkWMitQ+/x1tCg=="
+  "signature": "iG0STE1i0KJxqsConnJiRL+l6EZJKIfOsxhBogEiTg1K8iZPfcAZMKZx2jrLx6hmioC5teKXBcynf/11c6MjAg=="
 }
