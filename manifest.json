@@ -1452,23 +1452,41 @@
     },
     "led": {
       "name": "MCP-LED",
-      "version": "0.9.0",
-      "date": "2026-12-31",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.9.0",
-      "notes": "- **Envoyer vers MCP-WIRE** (page Câbles) : processeurs, distribution, câbles data et courant. Au choix : chaque module à sa place, ou le mur en un seul bloc.\n- **Plusieurs postes sur le même réseau** : si un autre MCP-LED pilote le même processeur, un avis le dit en bas de l'écran, avec le nom du poste. Rien n'est bloqué. Les postes s'annoncent sur le port UDP 8449, sans adresse ni mot de passe.\n- **Écran allégé** : 12 onglets ramenés à 4 et deux listes : Câblage (données, charge, câbles) et Processeurs (surveillance, envoi, colorimétrie, scènes). Le mur affiché aussi.",
+      "version": "0.10.0",
+      "date": "2027-01-01",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.10.0",
+      "notes": "- **Déplacer librement les modules** (page Mur, outil « Déplacer librement ») : glisser un module ou plusieurs n'importe où, au pixel près, comme l'écran complexe de SmartLCT.\n  - Aimant sur les bords des autres modules (Alt pour s'en passer), flèches du clavier (1 px, Maj 10 px), position X / Y au clavier, choix au cadre ou avec Maj.\n  - Annuler, retour sur la grille (la sélection ou tout), double-clic pour retirer ou remettre un module, molette pour zoomer.\n  - Les modules qui se recouvrent sont en rouge, et signalés dans la page Données.\n- Résolution, taille, mires, sortie plein écran, câblage manuel, longueurs de câbles, accroche, envoi vers MCP-WIRE et disposition envoyée au processeur NovaStar suivent les vraies positions. Le CSV de patch donne X et Y.\n- Un mur resté sur sa grille donne les mêmes résultats qu'avant.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.9.0/MCP-LED-0.9.0-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.9.0/MCP-LED-Setup-0.9.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.10.0/MCP-LED-0.10.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.10.0/MCP-LED-Setup-0.10.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "02b5a668af42674ba15664ae500f53daf772b5f2912f53846ab6203c91d0bcc2",
-        "win-x64": "386f1a679605857bd8c5eef5defb5d0bec3864ae9f00da11383e4861861ea454"
+        "mac-arm64": "b28d7d96e5c2870c8af8697e1d5d07bf85c339eae372b45a957e0f8f23c710c6",
+        "win-x64": "ffb63bebdfaf5f9804d07dfb239ed94c9893d89f78948af8f7e18bdf98112baa"
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.9.0/monochrome-mcp-led-0.1.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.10.0/monochrome-mcp-led-0.1.0.tgz",
         "sha256": "f2f51b95742da8b47dc32f09290b634093d98a94def7f481992a719f0bcd340e"
       },
       "history": [
+        {
+          "version": "0.10.0",
+          "date": "2027-01-01",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/led-v0.10.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.10.0/MCP-LED-0.10.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/led-v0.10.0/MCP-LED-Setup-0.10.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "b28d7d96e5c2870c8af8697e1d5d07bf85c339eae372b45a957e0f8f23c710c6",
+            "win-x64": "ffb63bebdfaf5f9804d07dfb239ed94c9893d89f78948af8f7e18bdf98112baa"
+          },
+          "notes": "- **Déplacer librement les modules** (page Mur, outil « Déplacer librement ») : glisser un module ou plusieurs n'importe où, au pixel près, comme l'écran complexe de SmartLCT.\n  - Aimant sur les bords des autres modules (Alt pour s'en passer), flèches du clavier (1 px, Maj 10 px), position X / Y au clavier, choix au cadre ou avec Maj.\n  - Annuler, retour sur la grille (la sélection ou tout), double-clic pour retirer ou remettre un module, molette pour zoomer.\n  - Les modules qui se recouvrent sont en rouge, et signalés dans la page Données.\n- Résolution, taille, mires, sortie plein écran, câblage manuel, longueurs de câbles, accroche, envoi vers MCP-WIRE et disposition envoyée au processeur NovaStar suivent les vraies positions. Le CSV de patch donne X et Y.\n- Un mur resté sur sa grille donne les mêmes résultats qu'avant."
+        },
         {
           "version": "0.9.0",
           "date": "2026-12-31",
@@ -2381,7 +2399,7 @@
       ]
     }
   },
-  "updated": "2027-01-01T00:18:28.916Z",
+  "updated": "2027-01-01T18:05:10.659Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "iG0STE1i0KJxqsConnJiRL+l6EZJKIfOsxhBogEiTg1K8iZPfcAZMKZx2jrLx6hmioC5teKXBcynf/11c6MjAg=="
+  "signature": "RquxglH52Umv/5Hhj2ZEJxR1ydW1Zbhm45FiBYik6ig/BTdsThzgEPIHfSxe+eZANrP+eKI/mmC7G9DRZT7WAg=="
 }
