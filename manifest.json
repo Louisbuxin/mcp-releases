@@ -2190,19 +2190,37 @@
     },
     "wire": {
       "name": "MCP-WIRE",
-      "version": "0.8.1",
+      "version": "0.10.0",
       "date": "2027-01-01",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.8.1",
-      "notes": "- Bilan des racks : la colonne Baies est affichée d'office, pour que les U libres d'un rack double se comprennent.",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.10.0",
+      "notes": "- Catalogue : 508 appareils de scène et de plateau de plus : consoles lumière, nodes et répartiteurs DMX, gradateurs, serveurs média, caméras, CCU et caméras PTZ, amplis audio, mélangeurs caméras, serveurs de ralentis, processeurs LED, moniteurs et levage.\n- Nouvelles marques au catalogue, dont Lumens, RED, Z CAM, Ikegami, Hitachi, EVS, PIXERA (AV Stumpfl), VYV, Linea Research, Dynacord, Linsn, Chain Master, Kinesys, Zero 88, Strand et Pathway. Les gammes MA Lighting, ETC, ChamSys, Avolites, Obsidian et Luminex sont complétées.\n- 233 photos officielles de plus.\n- Une trentaine de fiches corrigées d'après les pages des fabricants : poids, prises et alimentation (amplis L-Acoustics, d&b, Lab.gruppen et NEXO, serveurs disguise, switches et nodes Luminex).\n- Prises européennes CEE 16, 32, 63 et 125 A de nouveau admises au catalogue, pour les palans, gradateurs, racks d'amplis et distributions qui en portent. Relier une prise européenne à une prise nord-américaine donne un avertissement. Le bilan électrique calcule toujours en 120/208 V : sur du 230/400 V, il surestime les ampères.\n- Les fiches dont la connectique n'a pas été lue chez le fabricant restent marquées « à vérifier ».",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.8.1/MCP-WIRE-0.8.1-arm64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.8.1/MCP-WIRE-Setup-0.8.1-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.10.0/MCP-WIRE-0.10.0-arm64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.10.0/MCP-WIRE-Setup-0.10.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "f1d55597d8525f6f2e10dec5ba0c3b3e12c23b0b0d4840cf1d44a15f5ec068d7",
-        "win-x64": "de49dbc66bee389aa4a735b3e57ea2c4a0667b4a1c7fa48c96b3011f0109d670"
+        "mac-arm64": "b7012131ee9feeb5d25c2f9c3d7288ebac7cefe60584a870c76a00ee25ebb687",
+        "win-x64": "f4efcf38506487e8aec6895baa5c1f9129fa490b32593f625c82091a0841daf0"
       },
       "history": [
+        {
+          "version": "0.10.0",
+          "date": "2027-01-01",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/wire-v0.10.0",
+          "platforms": [
+            "mac-arm64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.10.0/MCP-WIRE-0.10.0-arm64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/wire-v0.10.0/MCP-WIRE-Setup-0.10.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "b7012131ee9feeb5d25c2f9c3d7288ebac7cefe60584a870c76a00ee25ebb687",
+            "win-x64": "f4efcf38506487e8aec6895baa5c1f9129fa490b32593f625c82091a0841daf0"
+          },
+          "notes": "- Catalogue : 508 appareils de scène et de plateau de plus : consoles lumière, nodes et répartiteurs DMX, gradateurs, serveurs média, caméras, CCU et caméras PTZ, amplis audio, mélangeurs caméras, serveurs de ralentis, processeurs LED, moniteurs et levage.\n- Nouvelles marques au catalogue, dont Lumens, RED, Z CAM, Ikegami, Hitachi, EVS, PIXERA (AV Stumpfl), VYV, Linea Research, Dynacord, Linsn, Chain Master, Kinesys, Zero 88, Strand et Pathway. Les gammes MA Lighting, ETC, ChamSys, Avolites, Obsidian et Luminex sont complétées.\n- 233 photos officielles de plus.\n- Une trentaine de fiches corrigées d'après les pages des fabricants : poids, prises et alimentation (amplis L-Acoustics, d&b, Lab.gruppen et NEXO, serveurs disguise, switches et nodes Luminex).\n- Prises européennes CEE 16, 32, 63 et 125 A de nouveau admises au catalogue, pour les palans, gradateurs, racks d'amplis et distributions qui en portent. Relier une prise européenne à une prise nord-américaine donne un avertissement. Le bilan électrique calcule toujours en 120/208 V : sur du 230/400 V, il surestime les ampères.\n- Les fiches dont la connectique n'a pas été lue chez le fabricant restent marquées « à vérifier »."
+        },
         {
           "version": "0.8.1",
           "date": "2027-01-01",
@@ -2420,7 +2438,7 @@
       ]
     }
   },
-  "updated": "2027-01-01T18:11:14.160Z",
+  "updated": "2027-01-01T18:14:00.271Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "CTHT33fMskMVkBFJKS8j2l5rSmxrF3uNHXbqXOCVQpNGg8c7uQ0rgybJZNofff/g6lPuykREbP9ho9sXfW40DQ=="
+  "signature": "qn6fR5hJQfo0uyqS7FnCLrx9f5UfIZZoPe58I+nweGWZhCIYHB+mJdwZ8ylfKDkwpjCcTO7CBN/2S9ICs7cTBw=="
 }
