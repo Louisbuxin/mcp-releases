@@ -1979,25 +1979,46 @@
     },
     "jingle": {
       "name": "MCP-Jingle",
-      "version": "0.9.0",
-      "date": "2026-12-31",
-      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.9.0",
-      "notes": "- **Conducteur commun** (Réglages › Conducteur MCP-Prez) : quand un passage est lancé dans MCP-Prez, le jingle noté dans sa fiche part tout seul. Éteint au départ. Rien n'est joué au branchement ni après une coupure du réseau.\n- Action « Passage suivant du conducteur » pour les contrôleurs.\n- **Prêt pour le show** : le Launcher peut lire la vérification des sons, des sorties et des contrôleurs.\n- **Écran allégé** : le mode sombre ou clair se choisit dans une petite liste.",
+      "version": "0.10.0",
+      "date": "2027-01-01",
+      "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.10.0",
+      "notes": "- **Boucle à la volée** : bouton *Boucle* sur chaque son en lecture, dans la colonne de droite. Mise ou retirée sans coupure ; retirée, le son finit son passage et s'arrête. Le réglage du jingle ne change pas. Aussi sur les contrôleurs : « Boucle du dernier lancé ».\n- **Retrouver les sons manquants** (menu Show) : recherche sur tout l'ordinateur ou dans un dossier, par nom, ou par taille exacte si le fichier a été renommé. Rien n'est relié sans validation, et tous les réglages des jingles sont gardés.\n- **Emplacement du fichier** : chemin complet dans l'éditeur, avec *Ouvrir le dossier*.",
       "assets": {
-        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/MCP-Jingle-0.9.0-arm64.dmg",
-        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/MCP-Jingle-0.9.0-x64.dmg",
-        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/MCP-Jingle-Setup-0.9.0-x64.exe"
+        "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.10.0/MCP-Jingle-0.10.0-arm64.dmg",
+        "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.10.0/MCP-Jingle-0.10.0-x64.dmg",
+        "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.10.0/MCP-Jingle-Setup-0.10.0-x64.exe"
       },
       "sha256": {
-        "mac-arm64": "2948690be77aeb1e8755ca47b9192c042d14abced1a0ecafdc328b2915ed60ff",
-        "mac-x64": "47583b8ca2aac46c319d60c8a22ca57c8f3e651d452c4a610f2199d0ce0afcac",
-        "win-x64": "b819c1523b1c6209c4b9a85b11492c335c88f67bbcb43590b4a788951e4c9d8d"
+        "mac-arm64": "af569359ee1e48908c4526db5f1154c9aa4a9d93e08b422684ea2af25822dbe6",
+        "mac-x64": "82a2440cdf28edca6439becc51d5d5afcc8e740962d3d267381dd0d61b7e5382",
+        "win-x64": "0b11a74e15204309ad746961f7a23719785abb100ffbf5b2947be71811cbe19a"
       },
       "companion": {
-        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.9.0/monochrome-mcp-jingle-1.0.0.tgz",
+        "url": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.10.0/monochrome-mcp-jingle-1.0.0.tgz",
         "sha256": "ed8ed34682751704bd4d5c998187b3a01f6a94d0f95d116380bbab00e50dc28f"
       },
       "history": [
+        {
+          "version": "0.10.0",
+          "date": "2027-01-01",
+          "page": "https://github.com/Louisbuxin/mcp-releases/releases/tag/jingle-v0.10.0",
+          "platforms": [
+            "mac-arm64",
+            "mac-x64",
+            "win-x64"
+          ],
+          "assets": {
+            "mac-arm64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.10.0/MCP-Jingle-0.10.0-arm64.dmg",
+            "mac-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.10.0/MCP-Jingle-0.10.0-x64.dmg",
+            "win-x64": "https://github.com/Louisbuxin/mcp-releases/releases/download/jingle-v0.10.0/MCP-Jingle-Setup-0.10.0-x64.exe"
+          },
+          "sha256": {
+            "mac-arm64": "af569359ee1e48908c4526db5f1154c9aa4a9d93e08b422684ea2af25822dbe6",
+            "mac-x64": "82a2440cdf28edca6439becc51d5d5afcc8e740962d3d267381dd0d61b7e5382",
+            "win-x64": "0b11a74e15204309ad746961f7a23719785abb100ffbf5b2947be71811cbe19a"
+          },
+          "notes": "- **Boucle à la volée** : bouton *Boucle* sur chaque son en lecture, dans la colonne de droite. Mise ou retirée sans coupure ; retirée, le son finit son passage et s'arrête. Le réglage du jingle ne change pas. Aussi sur les contrôleurs : « Boucle du dernier lancé ».\n- **Retrouver les sons manquants** (menu Show) : recherche sur tout l'ordinateur ou dans un dossier, par nom, ou par taille exacte si le fichier a été renommé. Rien n'est relié sans validation, et tous les réglages des jingles sont gardés.\n- **Emplacement du fichier** : chemin complet dans l'éditeur, avec *Ouvrir le dossier*."
+        },
         {
           "version": "0.9.0",
           "date": "2026-12-31",
@@ -2399,7 +2420,7 @@
       ]
     }
   },
-  "updated": "2027-01-01T18:05:10.659Z",
+  "updated": "2027-01-01T18:11:14.160Z",
   "signer": "MCowBQYDK2VwAyEAfg2EhGKt3cvdTx+Hp7n641pFpXst7CkGGhBPHNZDBr0=",
-  "signature": "RquxglH52Umv/5Hhj2ZEJxR1ydW1Zbhm45FiBYik6ig/BTdsThzgEPIHfSxe+eZANrP+eKI/mmC7G9DRZT7WAg=="
+  "signature": "CTHT33fMskMVkBFJKS8j2l5rSmxrF3uNHXbqXOCVQpNGg8c7uQ0rgybJZNofff/g6lPuykREbP9ho9sXfW40DQ=="
 }
